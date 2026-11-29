@@ -12,7 +12,7 @@
    "transparent-assets",
    "illustration-characters"
   ],
-  "updatedAt": "2026-11-14",
+  "updatedAt": "2026-11-29",
   "cover": "/imgs/prompts/seedream-5-5-prompts.jpg"
  },
  "featured": [
@@ -29,7 +29,7 @@
    "h1": "Seedream 5.5 Prompts",
    "description": "Seedream 5.5 prompts: {n} examples with the images they made, from ByteDance Seed, BytePlus and creators: photos, posters, transparent PNGs, characters.",
    "eyebrow": "Image prompt examples · {n}",
-   "subtitle": "Every result on this page was made with Seedream 5.5. Copy a prompt, or send it to the playground and change the details.",
+   "subtitle": "Seedream 5.5 prompts that each come with the image the model made from them. Copy one, or send it to the playground and change the details.",
    "ctaPrimary": {
     "label": "Run Seedream 5.5",
     "href": "/models/seedream-5.5"
@@ -167,7 +167,7 @@
    "h1": "Seedream 5.5 提示词",
    "description": "Seedream 5.5 提示词：{n} 条附效果图的示例，来自字节跳动 Seed、BytePlus 和创作者实测，涵盖摄影、海报文字、透明底素材和角色插画。",
    "eyebrow": "图像提示词示例 · {n}",
-   "subtitle": "本页每张效果图都由 Seedream 5.5 生成。直接复制提示词，或发送到试用台改几处细节再跑。",
+   "subtitle": "这些 Seedream 5.5 提示词都附上了模型生成的原图。直接复制，或发送到试用台改几处细节再跑。",
    "ctaPrimary": {
     "label": "试用 Seedream 5.5",
     "href": "/models/seedream-5.5"
@@ -305,7 +305,7 @@
    "h1": "Seedream 5.5 提示詞",
    "description": "Seedream 5.5 提示詞：{n} 則附效果圖的範例，來自字節跳動 Seed、BytePlus 和創作者實測，涵蓋攝影、海報文字、透明底素材和角色插畫。",
    "eyebrow": "圖像提示詞範例 · {n}",
-   "subtitle": "本頁每張效果圖都由 Seedream 5.5 生成。直接複製提示詞，或送到試用台改幾處細節再跑。",
+   "subtitle": "這些 Seedream 5.5 提示詞都附上了模型生成的原圖。直接複製，或送到試用台改幾處細節再跑。",
    "ctaPrimary": {
     "label": "試用 Seedream 5.5",
     "href": "/models/seedream-5.5"
@@ -443,7 +443,7 @@
    "h1": "Seedream 5.5 프롬프트",
    "description": "Seedream 5.5 프롬프트: ByteDance Seed, BytePlus, 크리에이터 실사용 예시 {n}개와 결과 이미지. 사진, 포스터 글자, 투명 PNG, 캐릭터 일러스트까지.",
    "eyebrow": "이미지 프롬프트 예시 · {n}",
-   "subtitle": "이 페이지의 모든 결과 이미지는 Seedream 5.5로 만들었습니다. 그대로 복사하거나 플레이그라운드로 보내 세부만 바꿔 보세요.",
+   "subtitle": "모든 Seedream 5.5 프롬프트에 모델이 만든 결과 이미지가 함께 있습니다. 그대로 복사하거나 플레이그라운드로 보내 세부만 바꿔 보세요.",
    "ctaPrimary": {
     "label": "Seedream 5.5 실행",
     "href": "/models/seedream-5.5"
@@ -575,6 +575,144 @@
      }
     ]
    }
+  },
+  "ja": {
+   "metaTitle": "Seedream 5.5 プロンプト集：生成結果付きの作例{n}件",
+   "h1": "Seedream 5.5 プロンプト集",
+   "description": "Seedream 5.5 のプロンプト集。ByteDance Seed、BytePlus、クリエイターによる写真、ポスター、透過 PNG、キャラクターの作例を、生成された画像付きで{n}件掲載しています。",
+   "eyebrow": "画像プロンプト例 · {n}",
+   "subtitle": "Seedream 5.5 のプロンプトを、モデルがそこから生成した画像と一緒に掲載しています。コピーするか、プレイグラウンドに送って細部を変えてください。",
+   "ctaPrimary": {
+    "label": "Seedream 5.5 を試す",
+    "href": "/models/seedream-5.5"
+   },
+   "ctaSecondary": {
+    "label": "Seedream 5.5 API ドキュメント",
+    "href": "/docs/api-manual/image-series/seedream-5.5/images"
+   },
+   "credit": "プロンプトと生成結果の権利は、各カードに記載した出典に帰属します。出典は ByteDance Seed（Seedream 5.5 のモデルページ）、BytePlus ModelArk（Seedream 5.5 のドキュメント）、本人の投稿や記事で Seedream 5.5 と明記している制作者です。各カードから出典へ移動できます。",
+   "featured": "注目の Seedream 5.5 プロンプト",
+   "badge": "Seedream 5.5 プロンプト",
+   "imageAlt": "{title} – Seedream 5.5 プロンプトの生成結果",
+   "categories": {
+    "photography": {
+     "name": "写真",
+     "intro": "光、肌、素材の表現を試すストリート、ドキュメンタリー、ポートレート、スマホスナップのプロンプト。"
+    },
+    "text-design": {
+     "name": "文字・ポスター・デザイン",
+     "intro": "新聞、インフォグラフィック、表紙、ラベル、アイコンなど、文言を正確に出す必要がある画像。"
+    },
+    "transparent-assets": {
+     "name": "透過 PNG・編集",
+     "intro": "RGBA で直接出力したステッカー、商品の切り抜き、半透明のガラスに加え、画像のほかの部分を保つ編集。"
+    },
+    "illustration-characters": {
+     "name": "イラスト・キャラクター",
+     "intro": "絵本、キャラクターシート、絵コンテ、ミーム表、おもちゃのデザイン。"
+    }
+   },
+   "guide": {
+    "title": "Seedream 5.5 のプロンプトの書き方",
+    "intro": "このページのプロンプトに繰り返し出てくる4つの型です。",
+    "items": [
+     {
+      "h": "カメラで撮るように書く",
+      "formula": "フォーマット + アングル + 光源 + フィルムかレンズ + あえて残す不完全さ",
+      "t": "リアル系のプロンプトは、フレーム（縦3:4、超広角、25°の傾き）、光（フラッシュ、窓光、ナトリウム灯）、ほしい粒子感や露出不足を指定します。"
+     },
+     {
+      "h": "文言はすべて引用する",
+      "formula": "レイアウト + 「引用符で囲んだ正確な文言」 + 階層 + 「余計な文字なし」",
+      "t": "ポスター、ラベル、インフォグラフィックは各行を引用符で囲んで配置を指定し、勝手な文字の追加を禁止します。"
+     },
+     {
+      "h": "透過はプロンプトと設定の両方で指定する",
+      "formula": "被写体 + 「透明な背景」 + どの部分を半透明にするか",
+      "t": "素材向けのプロンプトは、どこを空にし、どこを半透明にし、どこを不透明に残すかを書きます。あわせて Background を transparent に設定してください。"
+     },
+     {
+      "h": "変えるのは1つ、保つものを列挙する",
+      "formula": "X を変える + A、B、C はそのまま保つ",
+      "t": "編集プロンプトは変更点を1つだけ書き、動かしてはいけないものを列挙します。こうして Seedream 5.5 は、何度編集しても触れていないピクセルを保ちます。"
+     }
+    ]
+   },
+   "tips": {
+    "title": "作例からわかること",
+    "items": [
+     {
+      "h": "スナップなら短いプロンプトで十分です。",
+      "t": "「phone snapshot, ultra-real, a Beijing hutong, snowing」のような1行だけで、カメラ設定なしでもそれらしい街角写真ができました。"
+     },
+     {
+      "h": "中国語の文字は小さくても崩れにくいです。",
+      "t": "チョウのインフォグラフィック、絵コンテ、ミーム表には細かい中国語のラベルが描かれています。印刷前には1文字ずつ確認してください。"
+     },
+     {
+      "h": "グリッドで同じキャラクターを保てます。",
+      "t": "三面図、6コマ絵コンテ、3×3のミーム表は、すべてのコマで同じ顔、服、光を指定しています。"
+     },
+     {
+      "h": "参照画像でスタイルが決まります。",
+      "t": "毛糸のレタリングとフクロウの切り抜きは、アップロード画像から質感と構図を取り込んでいます。参照画像が必要と表示されたカードでは自分の画像をアップロードしてください。"
+     }
+    ]
+   },
+   "faq": {
+    "title": "よくある質問",
+    "items": [
+     {
+      "question": "これらは本当にすべて Seedream 5.5 の生成結果ですか？",
+      "answer": "はい。各カードは ByteDance Seed の Seedream 5.5 のページ、BytePlus の Seedream 5.5 のドキュメント、またはその画像の横に Seedream 5.5 と明記したクリエイターの投稿や記事から取っています。比較テストの場合は、Seedream 5.5 と表示された画像だけを使っています。"
+     },
+     {
+      "question": "これらのプロンプトは使えますか？",
+      "answer": "どのプロンプトもコピー、編集、実行できます。生成結果の権利は記載した出典にあるため、画像を再利用する前に元のページや投稿を確認してください。"
+     },
+     {
+      "question": "カードの「使う」ボタンは何をしますか？",
+      "answer": "プロンプトを入力し、対応するアスペクト比のうち最も近いものを設定した状態で Seedream 5.5 のモデルページを開きます。参照画像は添付されないため、参照画像が必要なカードでは自分の画像をアップロードしてください。"
+     },
+     {
+      "question": "透過 PNG を作るには？",
+      "answer": "プロンプトで透明にする部分を書き、Background を transparent、出力を PNG に設定します。API のフィールドは background: \"transparent\" と output_format: \"png\" です。"
+     },
+     {
+      "question": "Seedream 5.5 はどのサイズと比率に対応していますか？",
+      "answer": "10種類のアスペクト比（1:1、4:3、3:4、16:9、9:16、3:2、2:3、21:9、2:1、1:2）に、1K、1.5K、2K の解像度で対応しています。参照画像は1リクエストあたり最大10枚まで渡せます。"
+     },
+     {
+      "question": "コードから Seedream 5.5 を呼び出すには？",
+      "answer": "model を \"seedream-5.5\" にし、APIKO の API キーを付けて、プロンプトを POST /v1/images/generations に送ります。すべてのフィールドは API ドキュメントに、現在の料金はモデルページに掲載しています。"
+     }
+    ]
+   },
+   "links": {
+    "title": "関連ページ",
+    "items": [
+     {
+      "label": "Seedream 5.5",
+      "href": "/models/seedream-5.5"
+     },
+     {
+      "label": "Seedream 5.0 Pro",
+      "href": "/models/doubao-seedream-5-0-pro"
+     },
+     {
+      "label": "Nano Banana 2.1 プロンプト集",
+      "href": "/nano-banana-2-1-prompts"
+     },
+     {
+      "label": "GPT Image 2.6 プロンプト集",
+      "href": "/gpt-image-2-6-prompts"
+     },
+     {
+      "label": "GitHub の Seedream 5.5 プロンプト集",
+      "href": "https://github.com/tong0619453646-dev/awesome-seedream-5.5-prompts/blob/main/README_ja.md"
+     }
+    ]
+   }
   }
  },
  "cards": [
@@ -628,6 +766,13 @@
      "tags": [
       "동물",
       "필름 룩"
+     ]
+    },
+    "ja": {
+     "title": "夜のバーの白猫、フラッシュと Provia フィルム",
+     "tags": [
+      "動物",
+      "フィルム調"
      ]
     }
    }
@@ -683,6 +828,13 @@
       "인물",
       "사진"
      ]
+    },
+    "ja": {
+     "title": "窓光の中で赤ちゃんと昼寝する父親",
+     "tags": [
+      "ポートレート",
+      "写真"
+     ]
     }
    }
   },
@@ -736,6 +888,13 @@
      "tags": [
       "거리",
       "사진"
+     ]
+    },
+    "ja": {
+     "title": "南欧の街角、レモン色の壁と紫の扉",
+     "tags": [
+      "ストリート",
+      "写真"
      ]
     }
    }
@@ -791,6 +950,13 @@
       "거리",
       "인물"
      ]
+    },
+    "ja": {
+     "title": "25度傾けた構図で風に吹かれる女性",
+     "tags": [
+      "ストリート",
+      "ポートレート"
+     ]
     }
    }
   },
@@ -844,6 +1010,13 @@
      "tags": [
       "사진",
       "필름 룩"
+     ]
+    },
+    "ja": {
+     "title": "夏の夜、ヨーロッパのビストロで食事する年配客",
+     "tags": [
+      "写真",
+      "フィルム調"
      ]
     }
    }
@@ -899,6 +1072,13 @@
       "거리",
       "사진"
      ]
+    },
+    "ja": {
+     "title": "雨の水たまりに映る金色の建物",
+     "tags": [
+      "ストリート",
+      "写真"
+     ]
     }
    }
   },
@@ -952,6 +1132,13 @@
      "tags": [
       "거리",
       "사진"
+     ]
+    },
+    "ja": {
+     "title": "地下鉄のホームでブレて写る通勤客",
+     "tags": [
+      "ストリート",
+      "写真"
      ]
     }
    }
@@ -1007,6 +1194,13 @@
       "동물",
       "사진"
      ]
+    },
+    "ja": {
+     "title": "柵のすき間からのぞくロバ、超広角",
+     "tags": [
+      "動物",
+      "写真"
+     ]
     }
    }
   },
@@ -1060,6 +1254,13 @@
      "tags": [
       "초현실",
       "이미지 속 글자"
+     ]
+    },
+    "ja": {
+     "title": "プールの上で水滴が綴る「seedream」",
+     "tags": [
+      "シュール",
+      "画像内テキスト"
      ]
     }
    }
@@ -1115,6 +1316,13 @@
       "패션",
       "인물"
      ]
+    },
+    "ja": {
+     "title": "特大のキングを置いた屋上チェスのローアングル",
+     "tags": [
+      "ファッション",
+      "ポートレート"
+     ]
     }
    }
   },
@@ -1168,6 +1376,13 @@
      "tags": [
       "다국어",
       "야경"
+     ]
+    },
+    "ja": {
+     "title": "3言語の看板が並ぶ夜のロンドンの店先",
+     "tags": [
+      "多言語",
+      "夜景"
      ]
     }
    }
@@ -1223,6 +1438,13 @@
       "매크로",
       "이미지 속 글자"
      ]
+    },
+    "ja": {
+     "title": "涙と小さなガラスの文字を写した片目のマクロ",
+     "tags": [
+      "マクロ",
+      "画像内テキスト"
+     ]
     }
    }
   },
@@ -1276,6 +1498,13 @@
      "tags": [
       "인물",
       "시네마틱"
+     ]
+    },
+    "ja": {
+     "title": "ブルーアワーに網を繕う老漁師",
+     "tags": [
+      "ポートレート",
+      "シネマティック"
      ]
     }
    }
@@ -1331,6 +1560,13 @@
       "패션",
       "필름 룩"
      ]
+    },
+    "ja": {
+     "title": "1990年代のソ連製バスのそばで冬のエディトリアル",
+     "tags": [
+      "ファッション",
+      "フィルム調"
+     ]
     }
    }
   },
@@ -1384,6 +1620,13 @@
      "tags": [
       "인물",
       "시네마틱"
+     ]
+    },
+    "ja": {
+     "title": "地下鉄のエスカレーターで肩越しに振り返る",
+     "tags": [
+      "ポートレート",
+      "シネマティック"
      ]
     }
    }
@@ -1439,6 +1682,13 @@
       "폰 스냅",
       "눈 풍경"
      ]
+    },
+    "ja": {
+     "title": "雪の北京の胡同をスマホでスナップ",
+     "tags": [
+      "スマホスナップ",
+      "雪景色"
+     ]
     }
    }
   },
@@ -1492,6 +1742,13 @@
      "tags": [
       "폰 스냅",
       "눈 풍경"
+     ]
+    },
+    "ja": {
+     "title": "北京郊外で雪かきをする清掃員",
+     "tags": [
+      "スマホスナップ",
+      "雪景色"
      ]
     }
    }
@@ -1547,6 +1804,13 @@
       "폰 스냅",
       "눈 풍경"
      ]
+    },
+    "ja": {
+     "title": "天津・海河に降る雪",
+     "tags": [
+      "スマホスナップ",
+      "雪景色"
+     ]
     }
    }
   },
@@ -1600,6 +1864,13 @@
      "tags": [
       "그리드",
       "매크로"
+     ]
+    },
+    "ja": {
+     "title": "60分かけて溶ける氷に閉じ込めたデイジー",
+     "tags": [
+      "グリッド",
+      "マクロ"
      ]
     }
    }
@@ -1655,6 +1926,13 @@
       "편집 디자인",
       "이미지 속 글자"
      ]
+    },
+    "ja": {
+     "title": "新聞紙面「The Shakespeare Chronicle」",
+     "tags": [
+      "エディトリアル",
+      "画像内テキスト"
+     ]
     }
    }
   },
@@ -1708,6 +1986,13 @@
      "tags": [
       "포스터",
       "이미지 속 글자"
+     ]
+    },
+    "ja": {
+     "title": "ストリート印刷がテーマのグラフィティコラージュポスター",
+     "tags": [
+      "ポスター",
+      "画像内テキスト"
      ]
     }
    }
@@ -1763,6 +2048,13 @@
       "인포그래픽",
       "이미지 속 글자"
      ]
+    },
+    "ja": {
+     "title": "インフォグラフィックポスター「From Seed to Salad」",
+     "tags": [
+      "インフォグラフィック",
+      "画像内テキスト"
+     ]
     }
    }
   },
@@ -1816,6 +2108,13 @@
      "tags": [
       "인포그래픽",
       "다국어"
+     ]
+    },
+    "ja": {
+     "title": "2言語のモルフォチョウのインフォグラフィック",
+     "tags": [
+      "インフォグラフィック",
+      "多言語"
      ]
     }
    }
@@ -1871,6 +2170,13 @@
       "편집 디자인",
       "이미지 속 글자"
      ]
+    },
+    "ja": {
+     "title": "小見出しをぎっしり詰めた雑誌の表紙",
+     "tags": [
+      "エディトリアル",
+      "画像内テキスト"
+     ]
     }
    }
   },
@@ -1924,6 +2230,13 @@
      "tags": [
       "제품 사진",
       "이미지 속 글자"
+     ]
+    },
+    "ja": {
+     "title": "細かい表示まで入った美容液ラベルのモックアップ",
+     "tags": [
+      "商品写真",
+      "画像内テキスト"
      ]
     }
    }
@@ -1979,6 +2292,13 @@
       "포스터",
       "이미지 속 글자"
      ]
+    },
+    "ja": {
+     "title": "スイススタイルのライブポスター「Night Signal」",
+     "tags": [
+      "ポスター",
+      "画像内テキスト"
+     ]
     }
    }
   },
@@ -2032,6 +2352,13 @@
      "tags": [
       "인포그래픽",
       "일러스트"
+     ]
+    },
+    "ja": {
+     "title": "架空の深海ウナギの図鑑プレート",
+     "tags": [
+      "インフォグラフィック",
+      "イラスト"
      ]
     }
    }
@@ -2087,6 +2414,13 @@
       "아이콘",
       "디자인 소스"
      ]
+    },
+    "ja": {
+     "title": "画面録画アプリのアイコン10スタイル",
+     "tags": [
+      "アイコン",
+      "デザイン素材"
+     ]
     }
    }
   },
@@ -2140,6 +2474,13 @@
      "tags": [
       "숏드라마",
       "포스터"
+     ]
+    },
+    "ja": {
+     "title": "暗い廊下のショートドラマ表紙「第13层」",
+     "tags": [
+      "ショートドラマ",
+      "ポスター"
      ]
     }
    }
@@ -2195,6 +2536,13 @@
       "3D 레터링",
       "이미지 속 글자"
      ]
+    },
+    "ja": {
+     "title": "ふくらんだ立体文字「夯爆了」",
+     "tags": [
+      "立体文字",
+      "画像内テキスト"
+     ]
     }
    }
   },
@@ -2248,6 +2596,13 @@
      "tags": [
       "투명 PNG",
       "레이어"
+     ]
+    },
+    "ja": {
+     "title": "走る少女、1フレームごとに透過レイヤー",
+     "tags": [
+      "透過 PNG",
+      "レイヤー分け"
      ]
     }
    }
@@ -2303,6 +2658,13 @@
       "스티커",
       "투명 PNG"
      ]
+    },
+    "ja": {
+     "title": "透過背景のカートゥーンステッカー2セット",
+     "tags": [
+      "ステッカー",
+      "透過 PNG"
+     ]
     }
    }
   },
@@ -2357,6 +2719,13 @@
       "참고 이미지",
       "3D 레터링"
      ]
+    },
+    "ja": {
+     "title": "青い毛糸のレタリングで「Seedream 5.5」",
+     "tags": [
+      "参照画像",
+      "立体文字"
+     ]
     }
    }
   },
@@ -2410,6 +2779,13 @@
      "tags": [
       "3D 렌더",
       "투명 PNG"
+     ]
+    },
+    "ja": {
+     "title": "4体のぬいぐるみキャラクターを個別の PNG で",
+     "tags": [
+      "3D レンダリング",
+      "透過 PNG"
      ]
     }
    }
@@ -2466,6 +2842,13 @@
       "이미지 편집",
       "참고 이미지"
      ]
+    },
+    "ja": {
+     "title": "編集：ピンクの風船ガムをふくらませ、他はそのまま",
+     "tags": [
+      "画像編集",
+      "参照画像"
+     ]
     }
    }
   },
@@ -2519,6 +2902,13 @@
      "tags": [
       "투명 PNG",
       "제품 사진"
+     ]
+    },
+    "ja": {
+     "title": "音楽プレーヤー UI 付きのクリスマスアクリルスタンド",
+     "tags": [
+      "透過 PNG",
+      "商品写真"
      ]
     }
    }
@@ -2576,6 +2966,13 @@
       "참고 이미지",
       "스티커"
      ]
+    },
+    "ja": {
+     "title": "2枚の写真からステッカーを切り出して1枚の透過シートに",
+     "tags": [
+      "参照画像",
+      "ステッカー"
+     ]
     }
    }
   },
@@ -2629,6 +3026,13 @@
      "tags": [
       "반투명",
       "투명 PNG"
+     ]
+    },
+    "ja": {
+     "title": "一部が透けるガラスのクラゲランプ",
+     "tags": [
+      "半透明",
+      "透過 PNG"
      ]
     }
    }
@@ -2684,6 +3088,13 @@
       "제품 사진",
       "투명 PNG"
      ]
+    },
+    "ja": {
+     "title": "透過素材にした琥珀色の香水瓶",
+     "tags": [
+      "商品写真",
+      "透過 PNG"
+     ]
     }
    }
   },
@@ -2737,6 +3148,13 @@
      "tags": [
       "패션",
       "투명 PNG"
+     ]
+    },
+    "ja": {
+     "title": "ストリートファッションの全身切り抜き",
+     "tags": [
+      "ファッション",
+      "透過 PNG"
      ]
     }
    }
@@ -2792,6 +3210,13 @@
       "반투명",
       "디자인 소스"
      ]
+    },
+    "ja": {
+     "title": "すりガラス調のアクリル板を持つ手",
+     "tags": [
+      "半透明",
+      "デザイン素材"
+     ]
     }
    }
   },
@@ -2845,6 +3270,13 @@
      "tags": [
       "디자인 소스",
       "3D 렌더"
+     ]
+    },
+    "ja": {
+     "title": "オーバーレイ用のクロームリボン型ロゴ",
+     "tags": [
+      "デザイン素材",
+      "3D レンダリング"
      ]
     }
    }
@@ -2900,6 +3332,13 @@
       "일러스트",
       "수공예"
      ]
+    },
+    "ja": {
+     "title": "ガッシュの絵本：雲海のグライダー工房",
+     "tags": [
+      "イラスト",
+      "ハンドメイド"
+     ]
     }
    }
   },
@@ -2953,6 +3392,13 @@
      "tags": [
       "캐릭터 시트",
       "이미지 속 글자"
+     ]
+    },
+    "ja": {
+     "title": "「Berry Club」ブルーベリーキャラクターボード",
+     "tags": [
+      "キャラクターシート",
+      "画像内テキスト"
      ]
     }
    }
@@ -3008,6 +3454,13 @@
       "수공예",
       "일러스트"
      ]
+    },
+    "ja": {
+     "title": "虹色の傘を持つペーパークイリングの踊り子",
+     "tags": [
+      "ハンドメイド",
+      "イラスト"
+     ]
     }
    }
   },
@@ -3061,6 +3514,13 @@
      "tags": [
       "캐릭터 시트",
       "일러스트"
+     ]
+    },
+    "ja": {
+     "title": "漢服を着た若い医師の三面図",
+     "tags": [
+      "キャラクターシート",
+      "イラスト"
      ]
     }
    }
@@ -3116,6 +3576,13 @@
       "캐릭터 시트",
       "애니메이션"
      ]
+    },
+    "ja": {
+     "title": "カラーパレット付きのアニメキャラクターカード",
+     "tags": [
+      "キャラクターシート",
+      "アニメ"
+     ]
     }
    }
   },
@@ -3169,6 +3636,13 @@
      "tags": [
       "스토리보드",
       "그리드"
+     ]
+    },
+    "ja": {
+     "title": "ショットサイズ入りの6コマ絵コンテ",
+     "tags": [
+      "絵コンテ",
+      "グリッド"
      ]
     }
    }
@@ -3224,6 +3698,13 @@
       "스토리보드",
       "숏드라마"
      ]
+    },
+    "ja": {
+     "title": "夕暮れの村の外と中を描く二連画",
+     "tags": [
+      "絵コンテ",
+      "ショートドラマ"
+     ]
     }
    }
   },
@@ -3278,6 +3759,13 @@
       "그리드",
       "애니메이션"
      ]
+    },
+    "ja": {
+     "title": "クジラのしっぽの少女の3×3ミーム表",
+     "tags": [
+      "グリッド",
+      "アニメ"
+     ]
     }
    }
   },
@@ -3331,6 +3819,1230 @@
      "tags": [
       "3D 렌더",
       "수공예"
+     ]
+    },
+    "ja": {
+     "title": "クジラのしっぽの少女のフェルトぬいぐるみ",
+     "tags": [
+      "3D レンダリング",
+      "ハンドメイド"
+     ]
+    }
+   }
+  },
+  {
+   "id": "photography-20",
+   "category": "photography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "photography-20.webp",
+     "photography-20-2.webp"
+    ],
+    "poster": "photography-20-sm.webp",
+    "width": 904,
+    "height": 1600
+   },
+   "ratio": "9:16",
+   "author": {
+    "name": "simonecanciello",
+    "url": "https://x.com/simonecanciello"
+   },
+   "sourceUrl": "https://x.com/simonecanciello/status/2122379633723068525",
+   "needsReference": true,
+   "preview": "Create a photorealistic vertical 9:16 smartphone photo using the three references. Use {image1} as the character sheet. Preserve the person’s exact identity, facial features, skin tone, body proportions, hairstyle, makeup, and outfit. Match all visible details, including jewelry",
+   "complete": false,
+   "prompt": "Create a photorealistic vertical 9:16 smartphone photo using the three references.\n\nUse {image1} as the character sheet. Preserve the person’s exact identity, facial features, skin tone, body proportions, hairstyle, makeup, and outfit. Match all visible details, including jewelry, piercings, and tattoos. Keep any areas shown without accessories in the character sheet bare wherever the featured product does not sit.\n\nUse {image2} as the featured product. Match its shape, proportions, colors, materials, and visible branding. Have the person wear, hold, or use it as intended. Keep the product clearly recognizable and give it realistic scale, contact shadows, and reflections.\n\nUse {image3} as the background. Preserve its layout, perspective, objects, and lighting. Position the person naturally within the scene and match the direction, softness, and color of the existing light on both the person and the product.\n\nUse a relaxed pose, a natural expression, realistic skin texture, and subtle smartphone grain. Frame the shot so the person, product, and setting are all recognizable. Make it feel like a casual photo taken on location.”\n\nstop paying $1k for UGC photos.",
+   "text": {
+    "en": {
+     "title": "UGC smartphone shot combining person, product, and scene",
+     "tags": [
+      "Reference image",
+      "Product shot",
+      "Phone snapshot"
+     ]
+    },
+    "zh": {
+     "title": "三图合成手机实拍：人物、产品与场景",
+     "tags": [
+      "参考图",
+      "商品图",
+      "手机随手拍"
+     ]
+    },
+    "zh-TW": {
+     "title": "三圖合成手機實拍：人物、產品與場景",
+     "tags": [
+      "參考圖",
+      "商品圖",
+      "手機隨手拍"
+     ]
+    },
+    "ko": {
+     "title": "인물·제품·배경을 합친 스마트폰 UGC 컷",
+     "tags": [
+      "참고 이미지",
+      "제품 사진",
+      "폰 스냅"
+     ]
+    },
+    "ja": {
+     "title": "人物・商品・背景を合わせるスマホ実写風UGC",
+     "tags": [
+      "参照画像",
+      "商品写真",
+      "スマホスナップ"
+     ]
+    }
+   }
+  },
+  {
+   "id": "photography-21",
+   "category": "photography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "photography-21.webp"
+    ],
+    "poster": "photography-21-sm.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "ratio": "16:9",
+   "author": {
+    "name": "anjmaxx",
+    "url": "https://x.com/anjmaxx"
+   },
+   "sourceUrl": "https://x.com/anjmaxx/status/2123691253896523931",
+   "needsReference": false,
+   "preview": "a gently low-angle medium-wide cinema still captures two Korean women, about 21 years old, sitting at a small white folding table under the awning outside a clean, brightly lit convenience store on a quiet, hillside Seoul street at midnight. The camera is precisely set at seated",
+   "complete": false,
+   "prompt": "a gently low-angle medium-wide cinema still captures two Korean women, about 21 years old, sitting at a small white folding table under the awning outside a clean, brightly lit convenience store on a quiet, hillside Seoul street at midnight. The camera is precisely set at seated eye-height (1.1 metres), locking the Canon K-35 35mm lens at T2. Both friends have a relaxed, authentic body language: the foreground woman is doubled over with laughter, eyes glistening, forehead nearly touching the table, while slapping the surface with one hand, her oversized grey hoodie and baggy light-wash jeans bunching at her knees, her slightly askew black bucket hat letting a few stray hairs escape. The other young woman, clad in a cropped cream cardigan over a white tee, short brown plaid skirt, cream leg warmers, and black Mary Janes, sits upright with a perfectly deadpan expression, mid-story and chopsticks raised to punctuate her point, one eyebrow arched for emphasis. Between them stand two steaming cups of instant ramyeon, two yellow banana milk bottles each with straws, and an open packet of crackers, steam rising and catching the shop's glow. Behind is a softly defocused glass storefront with clean bright lighting and neat shelves; to the right of frame, the quiet street drops steeply to a luminous scattering of city night lights below. The store's cool white light floods the rear as a broad backlight, outlining hair and making the rising steam glow, while a warm amber streetlamp from the left serves as a gentle key light, painting deep but readable shadows. The dominant color palette is bold blue-black and shop white, with 30% amber from the streetlight and a focused 10% butter yellow accent in the banana-milk bottles. Shot on ARRI ALEXA 35 with Tiffen Black Pro-Mist, the frame is finely layered, rich and premium in mood, expertly balanced in foreground, midground, and negative space, with natural skin texture, deep analog film grain, light halation, and a slight edge softness from the vintage lens. The overall cinematic mood is luminous, tender, and intimate.",
+   "text": {
+    "en": {
+     "title": "Two friends eating ramyeon outside a Seoul convenience store at night",
+     "tags": [
+      "Cinematic",
+      "Night",
+      "Street"
+     ]
+    },
+    "zh": {
+     "title": "深夜首尔便利店外吃泡面大笑的两个女生",
+     "tags": [
+      "电影感",
+      "夜景",
+      "街拍"
+     ]
+    },
+    "zh-TW": {
+     "title": "深夜首爾超商外吃泡麵大笑的兩個女生",
+     "tags": [
+      "電影感",
+      "夜景",
+      "街拍"
+     ]
+    },
+    "ko": {
+     "title": "서울 심야 편의점 앞 컵라면 먹다 웃는 두 친구",
+     "tags": [
+      "시네마틱",
+      "야경",
+      "거리"
+     ]
+    },
+    "ja": {
+     "title": "深夜のソウル、コンビニ前でラーメンを食べて笑う二人",
+     "tags": [
+      "シネマティック",
+      "夜景",
+      "ストリート"
+     ]
+    }
+   }
+  },
+  {
+   "id": "illustration-characters-10",
+   "category": "illustration-characters",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "illustration-characters-10.webp"
+    ],
+    "poster": "illustration-characters-10-sm.webp",
+    "width": 958,
+    "height": 1280
+   },
+   "ratio": "3:4",
+   "author": {
+    "name": "ojigombadavid",
+    "url": "https://x.com/ojigombadavid"
+   },
+   "sourceUrl": "https://x.com/ojigombadavid/status/2124813493144821979",
+   "needsReference": true,
+   "preview": "Full-body character design sheet of one mature, distinguished knight in his early 40s, lounging on a tall stone throne in a relaxed, regal, confident pose, front view with a slight low angle, head to toe and the whole throne fully in frame. POSE (copy this exactly, as in the",
+   "complete": false,
+   "prompt": "Full-body character design sheet of one mature, distinguished knight in his early 40s, lounging on a tall stone throne in a relaxed, regal, confident pose, front view with a slight low angle, head to toe and the whole throne fully in frame.\n\nPOSE (copy this exactly, as in the reference sketch): the knight sits on the throne seat with his back against the throne, legs crossed with the right knee over the left, the top foot pointing out to the right and the lower leg hanging straight down with the boot flat on the floor. His left arm (on the viewer's left) is raised and bent at the elbow, holding a shiny bronze wine goblet by its stem between his fingers, tilted slightly in a casual toast gesture, with a glint of red wine at the rim. His right arm (on the viewer's right) rests on the throne's armrest, with the forearm raised so his fist leans against his temple and head, giving a bored, cool, thoughtful look. The helmet is off and rests on the throne arm beside him, with the face visible: a calm, smug, half-lidded expression with a faint knowing smirk. The throne has a tall rectangular back with a slightly arched top, two thick armrests with round ends, and a cushioned seat on a low stone base.\n\nGoblet: a heavy medieval-style metal chalice in polished bronze, with a wide bowl, a slim stem, a round knob in the middle of the stem, a flared base, and fine engraved bands around the rim and foot. It has strong glossy highlights and a warm bronze glare, the same polished rose-bronze metal as his armor. Deep red wine shows just below the rim.\n\nFace and age: a man in his early 40s, with a strong jaw, light stubble or a neatly trimmed short beard with a few grey strands, faint smile lines and crow's feet, a slightly furrowed brow, short swept-back hair with silver at the temples. Mature, experienced and confident, not a youthful boy. The face is stylized and smooth in the feature-film animation look, with soft subsurface skin.\n\nStyle: smooth stylized 3D feature-film animation, clean sculpted forms with soft rounded edges, SHINY POLISHED ROSE-BRONZE METAL ARMOR with strong glossy specular highlights, bright glare streaks and soft bloom on the pauldrons, breastplate, knee plates and helmet, with gentle reflections and a warm rosy glow along the edges. Detailed woven fabric texture on the cloth parts, soft fabric folds. Faint loose sketch-like contour strokes just outside the silhouette. Exaggerated proportions: oversized shoulder plates, very long legs, slightly small head, big gauntlet hands and boots. No hard facets, no photorealism.\n\nDesign: ornate but clean polished rose-bronze plate armor with fine engraved edge trim and rivets, battle-worn with tiny scratches and a few small dents to show a veteran, chainmail at the joints, a short flowing crimson cape draped over one arm of the throne, a leather belt with a cream-wrapped sword grip at his hip and the sword sheathed. The helmet has a crimson plume. The throne is matte pale stone with soft carved details and a deep plum cushion.\n\nPalette (exactly four colors): deep plum-charcoal, polished rose-bronze, pearl cream, crimson red (used sparingly on the cape, plume, wine and cloth).\n\nLighting: soft studio key light from above with a strong bright rim glare on the metal, gentle grey contact shadow under the throne cast slightly to the right.\nBackground: pure clean white, no scenery apart from the throne.\n\nSheet graphics: in the top-left corner, four vertical rounded pill-shaped color bars showing the palette in order: deep plum-charcoal, polished rose-bronze, pearl cream, crimson red. In the top-right corner, a faint light-grey capital letter \"A\". No other text.",
+   "text": {
+    "en": {
+     "title": "Stylized 3D character sheet of a veteran knight on a stone throne",
+     "tags": [
+      "Character sheet",
+      "3D render"
+     ]
+    },
+    "zh": {
+     "title": "石座上的老练骑士 3D 角色设定稿",
+     "tags": [
+      "角色设定",
+      "3D 渲染"
+     ]
+    },
+    "zh-TW": {
+     "title": "石座上的老練騎士 3D 角色設定稿",
+     "tags": [
+      "角色設定",
+      "3D 算圖"
+     ]
+    },
+    "ko": {
+     "title": "석조 왕좌에 기댄 중년 기사 3D 캐릭터 시트",
+     "tags": [
+      "캐릭터 시트",
+      "3D 렌더"
+     ]
+    },
+    "ja": {
+     "title": "石の玉座にくつろぐ熟練騎士の3Dキャラシート",
+     "tags": [
+      "キャラクターシート",
+      "3D レンダリング"
+     ]
+    }
+   }
+  },
+  {
+   "id": "photography-22",
+   "category": "photography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "photography-22.webp",
+     "photography-22-2.webp"
+    ],
+    "poster": "photography-22-sm.webp",
+    "width": 1600,
+    "height": 1600
+   },
+   "ratio": "1:1",
+   "author": {
+    "name": "harboriis",
+    "url": "https://x.com/harboriis"
+   },
+   "sourceUrl": "https://x.com/harboriis/status/2125602367051796771",
+   "needsReference": false,
+   "preview": "Create an ultra-realistic candid vintage film photograph, vertical 9:16 composition. A beautiful young woman with a short, naturally messy dark brown bob haircut, soft bangs, fair skin, delicate facial features, and a warm genuine smile is sitting comfortably on a vintage brown",
+   "complete": false,
+   "prompt": "Create an ultra-realistic candid vintage film photograph, vertical 9:16 composition.\n\nA beautiful young woman with a short, naturally messy dark brown bob haircut, soft bangs, fair skin, delicate facial features, and a warm genuine smile is sitting comfortably on a vintage brown leather sofa in a cozy living room.\n\nShe is wearing an oversized olive-green chunky knitted turtleneck sweater with long sleeves. She is gently holding a fluffy brown tabby cat in her lap with both arms. The cat is relaxed and looking directly toward the camera with a slightly sleepy expression.\n\nThe woman has her eyes gently closed and is smiling naturally, showing her teeth. Her posture is relaxed and comfortable, creating a genuine heartwarming moment between her and her cat.\n\nThe room has a lived-in vintage atmosphere. A warm glowing table lamp sits on a wooden side table in the background. Behind her are wooden cabinets, houseplants, books, and soft household details. Another person is faintly visible sitting in the background, out of focus.\n\nIn the foreground, a wooden coffee table holds a partially visible aluminum drink can, a transparent glass, and vintage magazines.\n\nPhotography style: authentic 35mm analog film photography, nostalgic 1990s home photography, warm amber tones, soft tungsten lighting, natural film grain, slightly faded colors, gentle atmospheric haze, realistic skin texture, imperfect candid framing, shallow depth of field.\n\nCamera: medium portrait shot, eye-level perspective, natural indoor snapshot, soft direct flash mixed with warm lamp lighting.\n\nThe overall feeling should be cozy, intimate, spontaneous, nostalgic, and genuinely heartwarming.\n\nExtremely photorealistic, no CGI, no illustration, no artificial posing.",
+   "text": {
+    "en": {
+     "title": "Woman in an olive knit sweater holding a tabby cat on a leather sofa",
+     "tags": [
+      "Portrait",
+      "Film look",
+      "Animal"
+     ]
+    },
+    "zh": {
+     "title": "皮沙发上穿橄榄绿毛衣抱虎斑猫的女生，90 年代胶片感",
+     "tags": [
+      "人像",
+      "胶片感",
+      "动物"
+     ]
+    },
+    "zh-TW": {
+     "title": "皮沙發上穿橄欖綠毛衣抱虎斑貓的女生，90 年代底片感",
+     "tags": [
+      "人像",
+      "底片感",
+      "動物"
+     ]
+    },
+    "ko": {
+     "title": "가죽 소파에서 올리브색 스웨터를 입고 고양이를 안은 여성",
+     "tags": [
+      "인물",
+      "필름 룩",
+      "동물"
+     ]
+    },
+    "ja": {
+     "title": "革ソファでオリーブ色のニットを着てトラ猫を抱く女性",
+     "tags": [
+      "ポートレート",
+      "フィルム調",
+      "動物"
+     ]
+    }
+   }
+  },
+  {
+   "id": "photography-23",
+   "category": "photography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "photography-23.webp"
+    ],
+    "poster": "photography-23-sm.webp",
+    "width": 900,
+    "height": 1600
+   },
+   "ratio": "9:16",
+   "author": {
+    "name": "harboriis",
+    "url": "https://x.com/harboriis"
+   },
+   "sourceUrl": "https://x.com/harboriis/status/2121947709406117898",
+   "needsReference": false,
+   "preview": "Ultra-realistic cinematic street portrait of a beautiful young woman with short, messy dark brown bob hair, natural freckles across her nose and cheeks, soft facial features, expressive hazel eyes, and a calm, slightly melancholic expression. She is wearing an oversized, chunky",
+   "complete": false,
+   "prompt": "Ultra-realistic cinematic street portrait of a beautiful young woman with short, messy dark brown bob hair, natural freckles across her nose and cheeks, soft facial features, expressive hazel eyes, and a calm, slightly melancholic expression. She is wearing an oversized, chunky knitted beige wool turtleneck sweater with a thick folded collar covering part of her chin.\n\nShe is gently holding a fluffy, light gray Persian cat in her arms. The cat has a round face, dense soft fur, small ears, long whiskers, and striking bright amber-orange eyes, looking directly into the camera.\n\nEnvironment: A cold, foggy city street at night, with a cinematic urban atmosphere. Blurred pedestrians in the background, soft glowing streetlights, and an out-of-focus orange neon sign behind her. Subtle mist creates depth and atmosphere.\n\nComposition: Vertical portrait, medium close-up framing, subject centered, the woman looking directly into the camera while holding the cat close to her chest. The cat is prominently positioned in the lower center of the frame.\n\nPhotography: Shot on an 85mm portrait lens, f/1.8 aperture, shallow depth of field, extremely detailed skin texture, realistic freckles, individual hair strands, highly detailed cat fur, natural facial proportions, soft diffused lighting, cinematic film grain, muted earthy color grading, warm amber highlights mixed with cool greenish-gray shadows.\n\nPhotorealistic editorial fashion photography, authentic candid street photography, atmospheric cinematic lighting, subtle vintage film aesthetic, professional photography, ultra-detailed, 8K quality.\n\nAspect ratio: 9:16 portrait.",
+   "text": {
+    "en": {
+     "title": "Freckled woman holding a gray Persian cat on a foggy night street",
+     "tags": [
+      "Portrait",
+      "Night",
+      "Animal"
+     ]
+    },
+    "zh": {
+     "title": "雾夜街头穿米色高领毛衣抱灰波斯猫的雀斑女生",
+     "tags": [
+      "人像",
+      "夜景",
+      "动物"
+     ]
+    },
+    "zh-TW": {
+     "title": "霧夜街頭穿米色高領毛衣抱灰波斯貓的雀斑女生",
+     "tags": [
+      "人像",
+      "夜景",
+      "動物"
+     ]
+    },
+    "ko": {
+     "title": "안개 낀 밤거리에서 회색 페르시안 고양이를 안은 주근깨 여성",
+     "tags": [
+      "인물",
+      "야경",
+      "동물"
+     ]
+    },
+    "ja": {
+     "title": "霧の夜道で灰色のペルシャ猫を抱くそばかすの女性",
+     "tags": [
+      "ポートレート",
+      "夜景",
+      "動物"
+     ]
+    }
+   }
+  },
+  {
+   "id": "photography-24",
+   "category": "photography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "photography-24.webp"
+    ],
+    "poster": "photography-24-sm.webp",
+    "width": 900,
+    "height": 1600
+   },
+   "ratio": "9:16",
+   "author": {
+    "name": "low_sub_AI",
+    "url": "https://x.com/low_sub_AI"
+   },
+   "sourceUrl": "https://x.com/low_sub_AI/status/2123528239570428284",
+   "needsReference": false,
+   "preview": "かわいい20代前半の成人日本人女性が、自宅の明るい室内でスマートフォンのインカメラを使って何気なく撮影した近距離セルフィー。 カメラと顔の距離は約20cm。スマートフォンを目線の高さに構え、顔と上半身を画面いっぱいに大きく写したアングル。 縦4:5のポートレート写真。顔、肩までが大きく入る。スマホ自撮り特有のわずかな広角感と近距離パース。 顔のアップが主役の構図で、被写体との距離が近く、親密で自然な雰囲気。 輪郭は非常に小さく顎はシャープな丸顔。 中顔面は短く顔面の余白も少ない。 おでこも狭く頭頂部も短い。",
+   "complete": false,
+   "prompt": "かわいい20代前半の成人日本人女性が、自宅の明るい室内でスマートフォンのインカメラを使って何気なく撮影した近距離セルフィー。\n\nカメラと顔の距離は約20cm。スマートフォンを目線の高さに構え、顔と上半身を画面いっぱいに大きく写したアングル。\n縦4:5のポートレート写真。顔、肩までが大きく入る。スマホ自撮り特有のわずかな広角感と近距離パース。\n顔のアップが主役の構図で、被写体との距離が近く、親密で自然な雰囲気。\n\n輪郭は非常に小さく顎はシャープな丸顔。\n中顔面は短く顔面の余白も少ない。\nおでこも狭く頭頂部も短い。\nダークブラウンの瞳で可愛らしい大きな目をしているがやさしい印象、目力は強くない。\n幅広二重で瞼の外側は幅広い。\nたれ目。たぬき顔。瞼の外側は幅広い。\n大きな涙袋、細めで整ったブラウンの平行眉。\n長いまつ毛。\nはなすじのとおったコンパクトで短い鼻。鼻先は特に小さい。\n小さめの口元、淡いコーラルピンクのツヤのあるリップ。\nほんのりピンクのチーク。\n透明感のある色白の肌。毛穴や肌のきめ、わずかなざらつきが自然に見える、なめらかだが均一すぎないリアルな肌質。過度な美肌補正はしない。\n\n髪は黒髪の胸丈までのロングストレート。\n胸あたりまで伸びた髪。\n前髪は少し重ためのシースルーバング、顔の両側を髪が自然に包み込む。毛先はほぼストレート。\n適度なツヤ感があり、柔らかく自然な髪質。\n横髪は軽く頬を覆い、毛先は内側にカールしている。\n髪の内側や毛束の重なりには自然な陰影があり、背景からやわらかく分離して見える。\n\n布越しに伝わる強い立体感、華奢な腕、狭い肩幅、メリハリのある体型。\n不自然に誇張せず、自然な身体の厚みと立体感が伝わる。\n\n表情はカメラをまっすぐ見ながら、口をほんの少しだけ開いた自然で可愛い表情。\n作り込みすぎた笑顔ではなく、少し無防備で落ち着いた雰囲気。\n首をわずかに傾けている。\n目元はやわらかいが、視線はしっかりこちらを見ている。\n\n画面左側の手を軽く握り、口元に当てる\n袖で手首付近まで覆われた状態。\n手は顔より少し手前にあり、近距離撮影によってわずかに大きく見える。\n指は自然で整っていて、破綻がない。\n\n衣装はブラックのニットトップス。\nハイネックの薄手で柔らかい細めのニット素材。\n長い袖が手の甲付近までかかっている。\n体のラインに沿って自然な布のシワ、厚み、テンションが見える。\nフィット感はあるが不自然にタイトすぎず、やわらかい素材感が伝わる。\n\n背景はターコイズブルーのシンプルな室内。\nざらざらとした質感の塗り壁と画面左下に白いベッドシーツが少しだけ見える。\n背景の情報量は極めて少なく、生活感は控えめ。\nただし背景は白飛びしすぎず、人物よりわずかに暗めに保たれ、髪や肩、腕の輪郭が背景から自然に分離して見える。\n人物と背景の境界が淡く溶けすぎず、やわらかな明暗差で立体感が出ている。\n\n窓から入る柔らかな昼間の自然光。\n光は顔の斜め前方30〜45度ほどの位置からやさしく差し込み、全体としては明るくナチュラルだが、完全にフラットではない。\n頬の片側、鼻の脇、目のくぼみ、涙袋の下、顎下、首元、髪の内側、ニットのしわにごく自然で淡い影が入り、顔と上半身の立体感が感じられる。\n硬い影やドラマチックすぎる陰影ではなく、あくまでスマホ自撮りらしい自然な陰影。\n露出は明るめだが、白く霞みすぎず、コントラストはやや控えめながらも立体感が失われない。\n瞳には小さく自然なキャッチライト。\n明るく清潔感のある日本のスマホ自撮りらしい色調だが、眠い写りにはしない。\n\niPhoneのフロントカメラで撮影したような雰囲気。\nフォトリアスティック。\n柔らかく拡散した自然光。\n明るめの露出。\nスマートフォンらしい自然なダイナミックレンジだが、暗部を持ち上げすぎず、陰影と立体感を保った写り。\nHDR画質、甘いピント。\n肌はなめらかだが不自然すぎず、瞳はくっきり。\n髪や服はやや柔らかめの描写。\n日本のカジュアルな自撮り。\n写実的。\nリアルな写真表現。\n自然な陰影、自然な立体感、背景とのやわらかな分離感。\nプロのスタジオ撮影ではなく、一般的な日本のスマホで撮った自然なセルフィー写真。\n\nNegative\n\n濃すぎるメイク、西洋人風の顔立ち、面長の顔、縦長の顔、卵形の輪郭、\n不自然に白すぎる肌、プラスチックのような肌、ワックスのような肌、\n過剰な美肌補正、肌のディテール消失、肌質の強調しすぎ、毛穴の誇張、\n太すぎる眉、厚すぎる唇、強すぎる笑顔、\n口を大きく開けた笑顔、歯を見せた笑顔、\nショートヘア、強い巻き髪、金髪、青みの強い黒髪、\n乱れた前髪、過度な髪のツヤ、\nドラマチックすぎる照明、硬い影、映画風ライティング、\n暗い背景、情報量の多い部屋、高級感の強い室内、\nプロのファッション撮影のような雰囲気、\n一眼レフ特有の強いボケ、極端に浅い被写界深度、\n引きの構図、全身、被写体が遠い、\n魚眼のような歪み、極端な広角、\n大きすぎる手、指の破綻、指が多い、指が癒着している、\n左右非対称すぎる目、寄り目、顔の崩れ、\nのっぺりした照明、影のない顔、白く霞んだ描写、コントラスト不足、\n背景と人物が溶ける描写、過度なHDR、暗部を持ち上げすぎた写り、\nミルキーすぎる低コントラスト、眠いトーン、淡すぎる写り、\n文字、ロゴ、透かし、同じ顔\n\nn=4",
+   "text": {
+    "en": {
+     "title": "Close-up smartphone selfie by a turquoise wall in soft window light",
+     "tags": [
+      "Phone snapshot",
+      "Portrait"
+     ]
+    },
+    "zh": {
+     "title": "青绿色墙面前的日常前置自拍，柔和窗光",
+     "tags": [
+      "手机随手拍",
+      "人像"
+     ]
+    },
+    "zh-TW": {
+     "title": "青綠色牆面前的日常前鏡頭自拍，柔和窗光",
+     "tags": [
+      "手機隨手拍",
+      "人像"
+     ]
+    },
+    "ko": {
+     "title": "청록색 벽 앞 창가 빛에서 찍은 스마트폰 셀피",
+     "tags": [
+      "폰 스냅",
+      "인물"
+     ]
+    },
+    "ja": {
+     "title": "ターコイズの壁の前で撮る自然なスマホ自撮り",
+     "tags": [
+      "スマホスナップ",
+      "ポートレート"
+     ]
+    }
+   }
+  },
+  {
+   "id": "photography-25",
+   "category": "photography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "photography-25.webp",
+     "photography-25-2.webp"
+    ],
+    "poster": "photography-25-sm.webp",
+    "width": 900,
+    "height": 1600
+   },
+   "ratio": "9:16",
+   "author": {
+    "name": "johnAGI168",
+    "url": "https://x.com/johnAGI168"
+   },
+   "sourceUrl": "https://x.com/johnAGI168/status/2123084566806348175",
+   "needsReference": false,
+   "preview": "A cinematic romantic still photograph captured on a 35mm motion picture camera — a slightly low-angle medium three-quarter shot of an extraordinarily attractive, movie-star-caliber young East Asian couple embracing on a tropical beach at golden-hour sunset, capturing the joyful",
+   "complete": false,
+   "prompt": "A cinematic romantic still photograph captured on a 35mm motion picture camera — a slightly low-angle medium three-quarter shot of an extraordinarily attractive, movie-star-caliber young East Asian couple embracing on a tropical beach at golden-hour sunset, capturing the joyful moment as the man effortlessly lifts the woman high into the air against a pastel pink and gold twilight sky.\n\nThe strikingly handsome, tall, broad-shouldered man in his mid-20s possesses sculpted aristocratic bone structure, a sharp chiseled jawline, a high straight nose bridge, deep expressive eyes, and effortlessly styled tousled jet-black hair. Wearing an unbuttoned relaxed black linen shirt with rolled sleeves, his strong arms wrap securely around her thighs to lift her upward as he gazes up at her with a warm, captivating smile. The breathtakingly gorgeous, slender woman features an exquisite delicate side profile, graceful swan neck, luminous rosy-flushed porcelain skin, and a sculpted bare back. Wearing a lightweight white backless spaghetti-strap sundress tied with a large silk ribbon bow at her lower back, she rests her hands on his shoulders and looks down into his eyes with an enchanting, shy smile. Captured mid-motion, her lustrous dark chestnut hair and trailing white dress ribbons sweep dramatically through the sea breeze.\n\nThe setting is a serene tropical coastline with soft-focus palm tree silhouettes along the shore beneath a dreamy sky blending from twilight blue into warm pink and glowing sunset gold. Strong golden backlighting wraps her flying hair, bare back, and sheer flowing fabric in radiant warm rim light, while floating sun-kissed bokeh particles shimmer in the hazy sea air.\n\nCaptured with a wide-latitude cinema package and a 50mm vintage anamorphic lens at f/2.0, producing creamy oval bokeh, soft organic halation, and gentle lens flare. Flattering, fine, even real human skin with warm subsurface scattering, strand-by-strand windblown hair physics, natural linen and chiffon textures, and fine 35mm theatrical film grain — photographed on real film, never CGI, never plastic, never 3D render.",
+   "text": {
+    "en": {
+     "title": "Couple embracing on a tropical beach at sunset, 50mm anamorphic",
+     "tags": [
+      "Cinematic",
+      "Film look",
+      "Portrait"
+     ]
+    },
+    "zh": {
+     "title": "日落海滩上相拥举起的东亚情侣，50mm 变形宽银幕",
+     "tags": [
+      "电影感",
+      "胶片感",
+      "人像"
+     ]
+    },
+    "zh-TW": {
+     "title": "日落海灘上相擁舉起的東亞情侶，50mm 變形寬銀幕",
+     "tags": [
+      "電影感",
+      "底片感",
+      "人像"
+     ]
+    },
+    "ko": {
+     "title": "노을 지는 해변에서 서로를 안아 올리는 커플, 아나모픽 50mm",
+     "tags": [
+      "시네마틱",
+      "필름 룩",
+      "인물"
+     ]
+    },
+    "ja": {
+     "title": "夕暮れのビーチで抱き合うカップル、50mm アナモルフィック",
+     "tags": [
+      "シネマティック",
+      "フィルム調",
+      "ポートレート"
+     ]
+    }
+   }
+  },
+  {
+   "id": "photography-26",
+   "category": "photography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "photography-26.webp"
+    ],
+    "poster": "photography-26-sm.webp",
+    "width": 1200,
+    "height": 1600
+   },
+   "ratio": "3:4",
+   "author": {
+    "name": "johnAGI168",
+    "url": "https://x.com/johnAGI168"
+   },
+   "sourceUrl": "https://x.com/johnAGI168/status/2120506337821917644",
+   "needsReference": false,
+   "preview": "A cinematic vertical 3:4 romantic drama still photograph captured at eye level — a tight, emotional face-to-face side-profile close-up of a gorgeous young East Asian woman and an exceptionally handsome young East Asian man facing each other closely in a dimly lit room. On the",
+   "complete": false,
+   "prompt": "A cinematic vertical 3:4 romantic drama still photograph captured at eye level — a tight, emotional face-to-face side-profile close-up of a gorgeous young East Asian woman and an exceptionally handsome young East Asian man facing each other closely in a dimly lit room.\n\nOn the left in right-facing profile, the woman possesses elite K-drama lead beauty with sleek dark brown hair tucked behind her ear, delicate features, slightly furrowed brows, and softly parted lips filled with tender concern. Dressed in a light cream-beige long-sleeve cardigan over a pastel floral top with a delicate silver heart necklace, she gently lifts her hand to cup the side of the man's cheek near his ear. On the right in left-facing profile, the strikingly handsome man features soft chestnut middle-parted hair with wispy fringe strands over his brow, a clean jawline, and vulnerable, intense eyes gazing back into hers, wearing a minimalist black crewneck t-shirt.\n\nThe setting is a softly out-of-focus dark charcoal interior speckled with faint, luminous dust motes. Soft rim lighting gently illuminates the edges of their hair and facial profiles while casting deep, moody shadows behind them, evoking a bittersweet, heartfelt cinematic tension.\n\nCaptured on a 50mm cinema prime at f/1.8 with shallow depth of field, delicate highlight bloom, and fine 35mm film grain in an M1 narrative drama register. Authentic human skin with fine pores, natural biological warmth, and tangible fabric folds — cinematic frame, strictly no CGI, no 3D render, no plastic skin, no artificial smoothing.",
+   "text": {
+    "en": {
+     "title": "Close side-profile portrait of a couple in a dim room with rim light",
+     "tags": [
+      "Cinematic",
+      "Portrait",
+      "Film look"
+     ]
+    },
+    "zh": {
+     "title": "昏暗房间里捧脸对望的男女侧颜特写，轮廓光",
+     "tags": [
+      "电影感",
+      "人像",
+      "胶片感"
+     ]
+    },
+    "zh-TW": {
+     "title": "昏暗房間裡捧臉對望的男女側顏特寫，輪廓光",
+     "tags": [
+      "電影感",
+      "人像",
+      "底片感"
+     ]
+    },
+    "ko": {
+     "title": "어두운 방에서 얼굴을 마주 댄 남녀 클로즈업, 림 라이트",
+     "tags": [
+      "시네마틱",
+      "인물",
+      "필름 룩"
+     ]
+    },
+    "ja": {
+     "title": "薄暗い部屋で頬に手を添えて見つめ合う男女の横顔",
+     "tags": [
+      "シネマティック",
+      "ポートレート",
+      "フィルム調"
+     ]
+    }
+   }
+  },
+  {
+   "id": "illustration-characters-11",
+   "category": "illustration-characters",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "illustration-characters-11.webp"
+    ],
+    "poster": "illustration-characters-11-sm.webp",
+    "width": 900,
+    "height": 1600
+   },
+   "ratio": "9:16",
+   "author": {
+    "name": "JasonHeatony7",
+    "url": "https://x.com/JasonHeatony7"
+   },
+   "sourceUrl": "https://x.com/JasonHeatony7/status/2123508270409150550",
+   "needsReference": false,
+   "preview": "A vibrant, high-detail digital illustration featuring a cute, rainbow-colored alien as the central subject. The alien has large, expressive eyes, a joyful expression, and iridescent, scale-like skin. It is positioned in the center of a whimsical candy-themed landscape. The",
+   "complete": false,
+   "prompt": "A vibrant, high-detail digital illustration featuring a cute, rainbow-colored alien as the central subject. The alien has large, expressive eyes, a joyful expression, and iridescent, scale-like skin. It is positioned in the center of a whimsical candy-themed landscape. The ground is covered in a dense carpet of colorful jellybeans, gumdrops, and various sweets. Surrounding the alien are several small, adorable, round creatures in bright colors like teal, orange, and bright yellow, resembling gummy candies. The background is filled with oversized lollipops and a soft, dreamy, candy-colored sky, creating a magical, high-saturation fantasy atmosphere.",
+   "text": {
+    "en": {
+     "title": "Rainbow alien and gummy creatures in a candy landscape",
+     "tags": [
+      "Illustration",
+      "Surreal"
+     ]
+    },
+    "zh": {
+     "title": "糖果世界里的彩虹外星人与软糖小怪",
+     "tags": [
+      "插画",
+      "超现实"
+     ]
+    },
+    "zh-TW": {
+     "title": "糖果世界裡的彩虹外星人與軟糖小怪",
+     "tags": [
+      "插畫",
+      "超現實"
+     ]
+    },
+    "ko": {
+     "title": "사탕 세계 속 무지개빛 외계인과 젤리 생물들",
+     "tags": [
+      "일러스트",
+      "초현실"
+     ]
+    },
+    "ja": {
+     "title": "お菓子の国にいる虹色のエイリアンとグミの生き物",
+     "tags": [
+      "イラスト",
+      "シュール"
+     ]
+    }
+   }
+  },
+  {
+   "id": "illustration-characters-12",
+   "category": "illustration-characters",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "illustration-characters-12.webp"
+    ],
+    "poster": "illustration-characters-12-sm.webp",
+    "width": 1200,
+    "height": 806
+   },
+   "ratio": "3:2",
+   "author": {
+    "name": "heathergreen",
+    "url": "https://x.com/heathergreen"
+   },
+   "sourceUrl": "https://x.com/heathergreen/status/2124488074713260248",
+   "needsReference": false,
+   "preview": "A detailed, high-fantasy digital stop-motion style illustration featuring a majestic barn owl with bright amber eyes perched on a mossy, gnarled tree branch in the foreground. The owl is the central focus, surrounded by a dark, atmospheric forest setting during autumn. The",
+   "complete": false,
+   "prompt": "A detailed, high-fantasy digital stop-motion style illustration featuring a majestic barn owl with bright amber eyes perched on a mossy, gnarled tree branch in the foreground. The owl is the central focus, surrounded by a dark, atmospheric forest setting during autumn. The forest floor is dotted with glowing, bioluminescent mushrooms and scattered orange maple leaves. In the background, a mysterious, gothic-style castle looms under a large, luminous full moon in a misty, dark blue sky. To the left, a weathered tombstone with a skull carving stands near a wrought-iron fence and a glowing lantern, enhancing the eerie, magical, and autumnal mood of the scene. The lighting is moody and cinematic, with soft glows emanating from the mushrooms and the distant castle windows.",
+   "text": {
+    "en": {
+     "title": "Stop-motion style barn owl in a moonlit autumn forest with a gothic castle",
+     "tags": [
+      "Illustration",
+      "Night"
+     ]
+    },
+    "zh": {
+     "title": "定格动画风：月夜秋林、哥特城堡与树枝上的仓鸮",
+     "tags": [
+      "插画",
+      "夜景"
+     ]
+    },
+    "zh-TW": {
+     "title": "定格動畫風：月夜秋林、哥德城堡與樹枝上的倉鴞",
+     "tags": [
+      "插畫",
+      "夜景"
+     ]
+    },
+    "ko": {
+     "title": "스톱모션 스타일의 보름달 뜬 가을 숲과 가면올빼미",
+     "tags": [
+      "일러스트",
+      "야경"
+     ]
+    },
+    "ja": {
+     "title": "ストップモーション風、月夜の秋森とゴシック城のメンフクロウ",
+     "tags": [
+      "イラスト",
+      "夜景"
+     ]
+    }
+   }
+  },
+  {
+   "id": "illustration-characters-13",
+   "category": "illustration-characters",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "illustration-characters-13.webp"
+    ],
+    "poster": "illustration-characters-13-sm.webp",
+    "width": 1200,
+    "height": 806
+   },
+   "ratio": "3:2",
+   "author": {
+    "name": "heathergreen",
+    "url": "https://x.com/heathergreen"
+   },
+   "sourceUrl": "https://x.com/heathergreen/status/2125575233457226095",
+   "needsReference": false,
+   "preview": "A whimsical, high-detail fantasy illustration featuring a cute, anthropomorphic capybara-like creature, wearing a pink and orange striped scarf. The creature is sitting in a small, rustic wooden boat, paddling through a glowing subterranean cavern. It holds a wooden staff with a",
+   "complete": false,
+   "prompt": "A whimsical, high-detail fantasy illustration featuring a cute, anthropomorphic capybara-like creature, wearing a pink and orange striped scarf. The creature is sitting in a small, rustic wooden boat, paddling through a glowing subterranean cavern. It holds a wooden staff with a warm, golden, heart-shaped lantern hanging from the tip, casting a soft light on its face. The surrounding environment is a magical cave filled with bioluminescent pink mushrooms, sparkling water, and distant waterfalls. The lighting contrast is striking, with the warm golden glow of the lantern illuminating the creature against the cool, ethereal pink tones of the cave's magical atmosphere. The water surface shows ripples and reflections of the glowing elements.",
+   "text": {
+    "en": {
+     "title": "Capybara in a striped scarf boating through a glowing mushroom cave",
+     "tags": [
+      "Illustration",
+      "Animal"
+     ]
+    },
+    "zh": {
+     "title": "戴条纹围巾的水豚划船穿过发光蘑菇洞穴",
+     "tags": [
+      "插画",
+      "动物"
+     ]
+    },
+    "zh-TW": {
+     "title": "戴條紋圍巾的水豚划船穿過發光蘑菇洞穴",
+     "tags": [
+      "插畫",
+      "動物"
+     ]
+    },
+    "ko": {
+     "title": "줄무늬 목도리를 두르고 빛나는 버섯 동굴을 지나는 카피바라",
+     "tags": [
+      "일러스트",
+      "동물"
+     ]
+    },
+    "ja": {
+     "title": "しま模様のマフラーで光るキノコの洞窟を漕ぎ進むカピバラ",
+     "tags": [
+      "イラスト",
+      "動物"
+     ]
+    }
+   }
+  },
+  {
+   "id": "illustration-characters-14",
+   "category": "illustration-characters",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "illustration-characters-14.webp"
+    ],
+    "poster": "illustration-characters-14-sm.webp",
+    "width": 1200,
+    "height": 670
+   },
+   "ratio": "16:9",
+   "author": {
+    "name": "heathergreen",
+    "url": "https://x.com/heathergreen"
+   },
+   "sourceUrl": "https://x.com/heathergreen/status/2123868989411778801",
+   "needsReference": false,
+   "preview": "A whimsical, mixed-media style illustration featuring a dark, magical forest scene at night. The composition is dense and layered, centered around a large, detailed owl perched on a gnarled tree branch, with a smaller owlet nestled nearby. The forest is filled with vibrant",
+   "complete": false,
+   "prompt": "A whimsical, mixed-media style illustration featuring a dark, magical forest scene at night. The composition is dense and layered, centered around a large, detailed owl perched on a gnarled tree branch, with a smaller owlet nestled nearby. The forest is filled with vibrant, stylized flowers that incorporate vintage glass beads as centers. The scene is populated by several millipedes crawling over mushrooms and foliage. The background is a deep, moody blue night sky adorned with multiple stars. The overall aesthetic is textured and folk-art inspired, with a rich color palette of deep greens, earthy browns, and pops of bright red, yellow, and orange, creating a surreal, storybook atmosphere.",
+   "text": {
+    "en": {
+     "title": "Mixed-media folk-art owl and owlet with glass-bead flowers at night",
+     "tags": [
+      "Illustration",
+      "Handcraft",
+      "Night"
+     ]
+    },
+    "zh": {
+     "title": "综合材料民俗风：夜林里的猫头鹰母子与玻璃珠花朵",
+     "tags": [
+      "插画",
+      "手工质感",
+      "夜景"
+     ]
+    },
+    "zh-TW": {
+     "title": "複合媒材民俗風：夜林裡的貓頭鷹母子與玻璃珠花朵",
+     "tags": [
+      "插畫",
+      "手工質感",
+      "夜景"
+     ]
+    },
+    "ko": {
+     "title": "유리구슬 꽃과 올빼미 가족이 있는 믹스미디어 밤숲",
+     "tags": [
+      "일러스트",
+      "수공예",
+      "야경"
+     ]
+    },
+    "ja": {
+     "title": "ガラスビーズの花とフクロウ親子のミクストメディア夜森",
+     "tags": [
+      "イラスト",
+      "ハンドメイド",
+      "夜景"
+     ]
+    }
+   }
+  },
+  {
+   "id": "photography-27",
+   "category": "photography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "photography-27.webp"
+    ],
+    "poster": "photography-27-sm.webp",
+    "width": 864,
+    "height": 1152
+   },
+   "ratio": "3:4",
+   "author": {
+    "name": "kriaszone",
+    "url": "https://x.com/kriaszone"
+   },
+   "sourceUrl": "https://x.com/kriaszone/status/2125571798112915492",
+   "needsReference": false,
+   "preview": "An authentic, natural-looking travel photograph taken on an island. A woman rests in the shade by the seaside, leaning casually against the trunk of a sturdy tree. One hand lightly touches the brim of her straw hat, which is stirred ever so slightly by the sea breeze; her",
+   "complete": false,
+   "prompt": "An authentic, natural-looking travel photograph taken on an island. A woman rests in the shade by the seaside, leaning casually against the trunk of a sturdy tree. One hand lightly touches the brim of her straw hat, which is stirred ever so slightly by the sea breeze; her posture is relaxed and at ease—the kind of moment captured spontaneously during a journey. The shot is framed from the side or back, avoiding a focus on facial features and leaving age, ethnicity, or specific identity ambiguous. The subject and the tree trunk are positioned in the mid-ground, with the canopy and tropical foliage above casting a soft, dappled shade. In the foreground, a clean, light-colored sandy beach with sparse natural vegetation is visible, while the calm sea and a clear horizon stretch out in the distance, creating an open, well-layered environment. The 3:4 vertical composition establishes a natural balance between the subject, the tree, and the island seascape, while maintaining ample surrounding space. Shot from roughly eye level, the medium-to-long-range framing ensures the island setting remains clearly discernible. Soft, natural daylight filters through the leaves, creating a delicate, dappled play of light and shadow; the subject rests in a bright, comfortable patch of shade, with skin tones and environmental exposure rendered naturally—neither overexposed nor overly dramatic. The color palette is fresh and harmonious, dominated by the soft blue-greens of the sea, the warm, light tones of the sand, and the natural green of the foliage, with the straw hat revealing its authentic woven texture. The overall atmosphere is one of relaxation, tranquility, and pleasant vacation vibes. It possesses the quality of a genuine travel snapshot—natural in its details and relaxed in its composition—free from excessive retouching, exaggerated filters, intense saturation, or the staged, artificial feel of a studio photoshoot.",
+   "text": {
+    "en": {
+     "title": "Travel snapshot of a woman in a straw hat resting under seaside shade",
+     "tags": [
+      "Photography",
+      "Portrait"
+     ]
+    },
+    "zh": {
+     "title": "海边树荫下扶着草帽休息的旅拍背影",
+     "tags": [
+      "摄影",
+      "人像"
+     ]
+    },
+    "zh-TW": {
+     "title": "海邊樹蔭下扶著草帽休息的旅拍背影",
+     "tags": [
+      "攝影",
+      "人像"
+     ]
+    },
+    "ko": {
+     "title": "해변 나무 그늘에서 밀짚모자를 쓰고 쉬는 여행 스냅",
+     "tags": [
+      "사진",
+      "인물"
+     ]
+    },
+    "ja": {
+     "title": "海辺の木陰で麦わら帽子に手を添えて休む旅スナップ",
+     "tags": [
+      "写真",
+      "ポートレート"
+     ]
+    }
+   }
+  },
+  {
+   "id": "photography-28",
+   "category": "photography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "photography-28.webp"
+    ],
+    "poster": "photography-28-sm.webp",
+    "width": 864,
+    "height": 1152
+   },
+   "ratio": "3:4",
+   "author": {
+    "name": "kriaszone",
+    "url": "https://x.com/kriaszone"
+   },
+   "sourceUrl": "https://x.com/kriaszone/status/2125579631390826617",
+   "needsReference": false,
+   "preview": "A vintage-style CCD street photograph, captured in a 3:4 vertical format. A woman walks naturally along a cobblestone street in an old European town; her gait is relaxed and casual, with her body turned slightly toward the camera—as if captured spontaneously by a travel",
+   "complete": false,
+   "prompt": "A vintage-style CCD street photograph, captured in a 3:4 vertical format. A woman walks naturally along a cobblestone street in an old European town; her gait is relaxed and casual, with her body turned slightly toward the camera—as if captured spontaneously by a travel companion. She might also be glancing back while in motion, appearing completely at ease rather than posed. She wears simple, comfortable travel attire—such as a lightweight jacket, a plain top, and well-fitted trousers—complemented by a practical small bag, creating an understated, natural look. The subject is framed in a medium-to-long shot, encompassing her full figure; the composition suggests a candid, \"point-and-shoot\" aesthetic, with the subject not necessarily centered. The cobblestone path in the foreground draws the eye into the distance, flanked by architectural details typical of old European towns: light-colored stone or stucco facades, arched doorways and windows, wooden frames, wrought-iron balconies, and storefronts. The perspective offers clear depth, without identifying any specific city or landmark. Soft, natural evening light bathes the street and buildings, enhanced by the subtle use of an on-camera CCD flash; this results in natural exposure on the subject’s face and clothing, with soft shadows and a faint, ethereal glow around highlights. The image captures the distinct texture of early digital CCD cameras: a slight dreaminess, soft highlights, a fine, subtle grain, and a warm, gently faded color palette with restrained tonal shifts—all while maintaining clear definition in the subject’s silhouette, clothing, and architectural textures. The overall atmosphere is that of an authentic travel snapshot—vintage yet clean, relaxed, and possessing a subtle cinematic quality. The image should be free from severe out-of-focus blur, excessive haziness, artificial wear (such as dirt, scratches, or damage), exaggerated filters, overly saturated colors, staged posing, or text watermarks.",
+   "text": {
+    "en": {
+     "title": "Vintage CCD street shot on a European cobblestone lane at dusk",
+     "tags": [
+      "Street",
+      "Photography",
+      "Film look"
+     ]
+    },
+    "zh": {
+     "title": "复古 CCD 街拍：欧洲老城石板路上的黄昏随拍",
+     "tags": [
+      "街拍",
+      "摄影",
+      "胶片感"
+     ]
+    },
+    "zh-TW": {
+     "title": "復古 CCD 街拍：歐洲老城石板路上的黃昏隨拍",
+     "tags": [
+      "街拍",
+      "攝影",
+      "底片感"
+     ]
+    },
+    "ko": {
+     "title": "빈티지 CCD 느낌의 유럽 구시가지 돌길 저녁 스냅",
+     "tags": [
+      "거리",
+      "사진",
+      "필름 룩"
+     ]
+    },
+    "ja": {
+     "title": "夕暮れのヨーロッパ石畳を歩くレトロ CCD ストリートスナップ",
+     "tags": [
+      "ストリート",
+      "写真",
+      "フィルム調"
+     ]
+    }
+   }
+  },
+  {
+   "id": "illustration-characters-15",
+   "category": "illustration-characters",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "illustration-characters-15.webp"
+    ],
+    "poster": "illustration-characters-15-sm.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "ratio": "16:9",
+   "author": {
+    "name": "edizkan_",
+    "url": "https://x.com/edizkan_"
+   },
+   "sourceUrl": "https://x.com/edizkan_/status/2123836801706246391",
+   "needsReference": true,
+   "preview": "A loose head-to-toe wide shot of the character from the reference image, braced in a ready stance with an axe drawn, axe is in the design language of the character, with a calm, steady bearing, looking straight into the camera. The whole subject is visible head to toe with",
+   "complete": false,
+   "prompt": "A loose head-to-toe wide shot of the character from the reference image, braced in a ready stance with an axe drawn, axe is in the design language of the character, with a calm, steady bearing, looking straight into the camera. The whole subject is visible head to toe with generous space around it.\n\nPreserve the uploaded character's exact likeness: same proportions, eye shape, spacing, stylization, silhouette, colors, clothing, and material identity. Do not humanize. Do not alter anatomy or facial structure. No mouth or nose if the uploaded character doesn't have them.\n\nA horror scene; the mood is ominous, tense and mysterious. A tiny warrior holds its ground as a seething tide of monsters closes in from every side. Set in an endless black void with no visible floor or horizon, in no identifiable era, in the dead of night. Thick volumetric fog catching the light as solid glowing volumes, dust motes floating and glinting inside the light, glowing pollen and spores drifting slowly, each a soft point of light. In the foreground, the edge of a clawed, pale-eyed creature emerging from shadow. In the midground, packed ranks of horned, tentacled and winged creatures with glowing eyes, half-hidden in darkness. Far behind, a vast many-eyed shape of countless creatures filling the black. The subject tiny against the scale of the surroundings.\n\nShot from a low angle, viewpoint at ground level, on a 24mm wide-angle lens, f/2.8, two focus planes, one near and one far, the space between soft. Natural vignette, corners darkening about one stop toward the edges; veiling flare and halation, a bright source washing milky haze across the frame. With the look of clean digital cinema capture. Lit by pulsing energy glow radiating from an object beside the subject from behind at about 135°, hard light, chiaroscuro, no fill, the shadow side falls to pure black, a thin bright white rim outlining the subject from behind, cool 6500K main light with small warm 2800K accents in the scene. The far background glows in one saturated colour behind dark foreground shapes. The surroundings are desaturated grey-brown except one fully saturated accent colour. High-contrast grade with crushed blacks and bright clipped highlights. Composition: layered depth; the subject as a small figure, dwarfed for scale by its surroundings; central focus, visual weight and the brightest contrast at the centre. Rendered as a photoreal live-action film still. Towering dark architecture, candlelight and moonlight, heavy shadow, mist and cold stone. Fine film grain evenly across the image, red-orange halation glowing around the brightest highlights.\n\nAspect ratio 16:9",
+   "text": {
+    "en": {
+     "title": "Tiny reference character facing a horde of monsters in dark fog",
+     "tags": [
+      "Reference image",
+      "Cinematic"
+     ]
+    },
+    "zh": {
+     "title": "参考角色持斧独对黑雾怪潮的暗黑电影感宽画幅",
+     "tags": [
+      "参考图",
+      "电影感"
+     ]
+    },
+    "zh-TW": {
+     "title": "參考角色持斧獨對黑霧怪潮的暗黑電影感寬畫幅",
+     "tags": [
+      "參考圖",
+      "電影感"
+     ]
+    },
+    "ko": {
+     "title": "어둠 속 괴물 떼와 맞선 참고 캐릭터의 시네마틱 와이드 컷",
+     "tags": [
+      "참고 이미지",
+      "시네마틱"
+     ]
+    },
+    "ja": {
+     "title": "霧の闇で怪物の大群に立ち向かう参照キャラのシネマティック構図",
+     "tags": [
+      "参照画像",
+      "シネマティック"
+     ]
+    }
+   }
+  },
+  {
+   "id": "photography-29",
+   "category": "photography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "photography-29.webp"
+    ],
+    "poster": "photography-29-sm.webp",
+    "width": 1200,
+    "height": 1600
+   },
+   "ratio": "3:4",
+   "author": {
+    "name": "saniaspeaks_",
+    "url": "https://x.com/saniaspeaks_"
+   },
+   "sourceUrl": "https://x.com/saniaspeaks_/status/2122667263375425682",
+   "needsReference": false,
+   "preview": "Create an ultra-realistic 8K editorial fashion photograph of a young European woman standing casually beside an old, weathered vintage pickup truck on a deserted countryside dirt road. Character appearance: A young European woman with pale natural skin, delicate facial features",
+   "complete": false,
+   "prompt": "Create an ultra-realistic 8K editorial fashion photograph of a young European woman standing casually beside an old, weathered vintage pickup truck on a deserted countryside dirt road.\n\nCharacter appearance: A young European woman with pale natural skin, delicate facial features, subtle freckles, deep brown eyes, and a short messy black bob haircut with soft, uneven bangs. Her expression is calm, slightly serious, effortless and natural.\n\nOutfit: An oversized faded blue denim jacket with worn fabric and realistic stitching, a black vintage graphic band T-shirt underneath, layered black necklaces, a black belt, and loose dark charcoal jeans. Both hands casually tucked into the jacket pockets.\n\nPose and composition: She is leaning her back and hip against the side of an old rusty light-blue pickup truck, standing with one leg slightly bent. Her body is angled naturally while her face looks directly toward the camera. Capture her from approximately mid-thigh upward, with the truck occupying the left side of the frame.\n\nEnvironment: A quiet rural countryside setting with an old dirt road extending into the distance, dry grass, scattered trees, and an overcast pale grey sky. The pickup truck has faded blue paint, visible rust patches, dusty windows, and authentic vintage wear.\n\nPhotography style: Authentic 35mm analog film photography, early 2000s European indie-film aesthetic, muted earthy colors, soft natural overcast daylight, subtle film grain, realistic skin texture, natural imperfections, soft shadows, documentary-style composition, slightly imperfect candid framing.\n\nImage quality: Extremely photorealistic, 8K ultra-high resolution, finely detailed facial features, individual hair strands, realistic denim texture, authentic rust and weathering, professional photography, sharp subject focus, natural depth of field.\n\nImportant: Preserve realistic human anatomy and natural proportions. No beauty filters, no artificial skin smoothing, no exaggerated makeup, no illustration, no CGI, no text overlays, no watermark. Vertical 3:4 portrait composition.",
+   "text": {
+    "en": {
+     "title": "Young woman leaning against a rusty blue pickup on an overcast dirt road",
+     "tags": [
+      "Fashion",
+      "Film look",
+      "Portrait"
+     ]
+    },
+    "zh": {
+     "title": "阴天乡间土路旁靠在生锈蓝色皮卡上的牛仔夹克女生",
+     "tags": [
+      "时尚",
+      "胶片感",
+      "人像"
+     ]
+    },
+    "zh-TW": {
+     "title": "陰天鄉間土路旁靠在生鏽藍色皮卡車上的丹寧外套女生",
+     "tags": [
+      "時尚",
+      "底片感",
+      "人像"
+     ]
+    },
+    "ko": {
+     "title": "흐린 시골 비포장도로의 낡은 파란 픽업트럭에 기댄 여성 화보",
+     "tags": [
+      "패션",
+      "필름 룩",
+      "인물"
+     ]
+    },
+    "ja": {
+     "title": "曇天の砂利道で錆びた青いピックアップトラックにもたれる女性",
+     "tags": [
+      "ファッション",
+      "フィルム調",
+      "ポートレート"
+     ]
+    }
+   }
+  },
+  {
+   "id": "photography-30",
+   "category": "photography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "photography-30.webp"
+    ],
+    "poster": "photography-30-sm.webp",
+    "width": 1198,
+    "height": 1600
+   },
+   "ratio": "3:4",
+   "author": {
+    "name": "saniaspeaks_",
+    "url": "https://x.com/saniaspeaks_"
+   },
+   "sourceUrl": "https://x.com/saniaspeaks_/status/2124486102765515093",
+   "needsReference": false,
+   "preview": "Create an ultra-photorealistic fashion portrait of a naturally beautiful young adult woman wearing an extravagant colorful vintage-inspired outfit. Character Appearance: A young East Asian woman with delicate natural facial features, warm fair skin, soft brown almond-shaped eyes",
+   "complete": false,
+   "prompt": "Create an ultra-photorealistic fashion portrait of a naturally beautiful young adult woman wearing an extravagant colorful vintage-inspired outfit.\n\nCharacter Appearance:\nA young East Asian woman with delicate natural facial features, warm fair skin, soft brown almond-shaped eyes, naturally defined eyebrows, subtle freckles, a small beauty mark near the lower cheek, and naturally glossy muted pink lips. Her hair is dark brown, short-to-medium length, messy layered shag haircut with soft wispy bangs, natural volume and numerous loose flyaway strands.\n\nHair Details:\nBeautifully messy, voluminous dark brown hair with individual strands illuminated by sunlight. Natural movement, imperfect texture and loose strands framing both sides of her face.\n\nOutfit:\nAn oversized, richly patterned vintage bohemian jacket featuring vibrant orange, red, turquoise, emerald green, pink and cream colors. Intricate decorative motifs, embroidered-looking patterns, traditional textile-inspired prints and layered fabrics. Underneath, a colorful patterned top with a beige crossbody bag strap running diagonally across her chest.\n\nAccessories:\nLarge statement ethnic-inspired dangling earrings featuring colorful beads, miniature decorative ornaments, tassels and intricate details.\n\nPose and Expression:\nMedium close-up portrait from the waist upward. Her body is slightly turned while her face looks directly toward the camera. A calm, naturally expressive gaze with slightly parted lips. Relaxed shoulders and effortless candid posture.\n\nEnvironment:\nAn outdoor urban setting with a softly blurred architectural background, natural greenery and subtle circular bokeh highlights. Background should remain unobtrusive and beautifully out of focus.\n\nLighting:\nBright natural daylight with beautiful backlighting illuminating her messy hair. Soft sunlight highlights across her face, realistic facial shadows, delicate light reflections and natural skin tones.\n\nPhotography Style:\nPremium editorial fashion photography, authentic 85mm DSLR portrait, shallow depth of field, cinematic natural light, realistic optical bokeh, subtle film grain, lifelike colors, documentary-style candid composition.\n\nImage Quality:\nUltra-photorealistic RAW DSLR photography, 8K ultra-high resolution, incredibly detailed skin pores, natural facial imperfections, individual eyelashes, realistic hair strands, intricate fabric patterns, detailed embroidery and authentic textile textures.\n\nNegative Instructions:\nNo plastic skin, no excessive beauty filters, no artificial smoothness, no CGI, no illustration, no anime, no distorted hands, no unnatural facial proportions, no text, no typography, no watermark.\n\nVertical 3:4 portrait composition.",
+   "text": {
+    "en": {
+     "title": "Backlit portrait in a patterned boho jacket and beaded earrings",
+     "tags": [
+      "Fashion",
+      "Portrait",
+      "Photography"
+     ]
+    },
+    "zh": {
+     "title": "逆光街头穿印花波西米亚外套与串珠大耳环的人像",
+     "tags": [
+      "时尚",
+      "人像",
+      "摄影"
+     ]
+    },
+    "zh-TW": {
+     "title": "逆光街頭穿印花波西米亞外套與串珠大耳環的人像",
+     "tags": [
+      "時尚",
+      "人像",
+      "攝影"
+     ]
+    },
+    "ko": {
+     "title": "역광 속 화려한 보헤미안 재킷과 비즈 귀걸이 야외 화보",
+     "tags": [
+      "패션",
+      "인물",
+      "사진"
+     ]
+    },
+    "ja": {
+     "title": "逆光に映えるボヘミアン柄ジャケットとビーズピアスの人物写真",
+     "tags": [
+      "ファッション",
+      "ポートレート",
+      "写真"
+     ]
+    }
+   }
+  },
+  {
+   "id": "illustration-characters-16",
+   "category": "illustration-characters",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "illustration-characters-16.webp"
+    ],
+    "poster": "illustration-characters-16-sm.webp",
+    "width": 1600,
+    "height": 1600
+   },
+   "ratio": "1:1",
+   "author": {
+    "name": "Shinebynous",
+    "url": "https://x.com/Shinebynous"
+   },
+   "sourceUrl": "https://x.com/Shinebynous/status/2123418518762717435",
+   "needsReference": false,
+   "preview": "Spectacles festive jellyfish dot-art caricature",
+   "complete": true,
+   "prompt": "Spectacles festive jellyfish dot-art caricature",
+   "text": {
+    "en": {
+     "title": "Festive jellyfish wearing glasses in dot-art caricature style",
+     "tags": [
+      "Illustration",
+      "Animal"
+     ]
+    },
+    "zh": {
+     "title": "戴眼镜的节日水母点彩漫画",
+     "tags": [
+      "插画",
+      "动物"
+     ]
+    },
+    "zh-TW": {
+     "title": "戴眼鏡的節慶水母點彩漫畫",
+     "tags": [
+      "插畫",
+      "動物"
+     ]
+    },
+    "ko": {
+     "title": "안경을 쓴 축제 분위기의 점묘화 해파리 캐리커처",
+     "tags": [
+      "일러스트",
+      "동물"
+     ]
+    },
+    "ja": {
+     "title": "眼鏡をかけたお祝いムードの点描クラゲ風刺画",
+     "tags": [
+      "イラスト",
+      "動物"
+     ]
+    }
+   }
+  },
+  {
+   "id": "illustration-characters-17",
+   "category": "illustration-characters",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "illustration-characters-17.webp"
+    ],
+    "poster": "illustration-characters-17-sm.webp",
+    "width": 1066,
+    "height": 1600
+   },
+   "ratio": "2:3",
+   "author": {
+    "name": "MayorKingAI",
+    "url": "https://x.com/MayorKingAI"
+   },
+   "sourceUrl": "https://x.com/MayorKingAI/status/2125204360309121239",
+   "needsReference": true,
+   "preview": "Full body three-quarter view, 15-year-old Mongolian girl drawing a short recurved horn bow, arrow pulled to her cheek, focused narrowed eyes, two long black braids, wind-reddened cheeks, traditional rounded felt hat and thick fur trim, embroidered sheepskin coat, felt boots",
+   "complete": false,
+   "prompt": "Full body three-quarter view, 15-year-old Mongolian girl drawing a short recurved horn bow, arrow pulled to her cheek, focused narrowed eyes, two long black braids, wind-reddened cheeks, traditional rounded felt hat and thick fur trim, embroidered sheepskin coat, felt boots, long leather glove on right arm, quiver at hip, realistic proportions, hand painted 2D painterly character design, gouache texture, visible brushstrokes, cinematic animated film style, isolated on pure white background --ar 2:3 --hd",
+   "text": {
+    "en": {
+     "title": "Gouache character design of a Mongolian archer girl drawing a horn bow",
+     "tags": [
+      "Character sheet",
+      "Illustration",
+      "Reference image"
+     ]
+    },
+    "zh": {
+     "title": "水粉手绘设定：拉角弓的蒙古族少女弓箭手",
+     "tags": [
+      "角色设定",
+      "插画",
+      "参考图"
+     ]
+    },
+    "zh-TW": {
+     "title": "水粉手繪設定：拉角弓的蒙古族少女弓箭手",
+     "tags": [
+      "角色設定",
+      "插畫",
+      "參考圖"
+     ]
+    },
+    "ko": {
+     "title": "과슈 화풍의 몽골 소녀 궁수 전신 캐릭터 디자인",
+     "tags": [
+      "캐릭터 시트",
+      "일러스트",
+      "참고 이미지"
+     ]
+    },
+    "ja": {
+     "title": "ガッシュ画風の角弓を引くモンゴル少女のキャラデザイン",
+     "tags": [
+      "キャラクターシート",
+      "イラスト",
+      "参照画像"
      ]
     }
    }

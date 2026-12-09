@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedream-5.5-prompts"><img src="assets/banner.jpg" alt="Awesome Seedream 5.5 プロンプト集" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-70_cases-111111)](README_ja.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-74_cases-111111)](README_ja.md#menu)
 [![Try Seedream 5.5 on APIKO](https://img.shields.io/badge/Try_Seedream_5.5-on_APIKO-4F46E5)](https://apiko.app/ja/models/seedream-5.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedream-5.5-prompts&utm_content=model_try)
 [![Seedream 5.5 API docs](https://img.shields.io/badge/Seedream_5.5-API_docs-111111)](https://apiko.app/ja/docs/api-manual/image-series/seedream-5.5/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedream-5.5-prompts&utm_content=docs)
 
@@ -20,7 +20,7 @@
 <a id="introduction"></a>
 ## 🌟 はじめに
 
-**Seedream 5.5 のプロンプト集。ByteDance Seed、BytePlus、クリエイターによる写真、ポスター、透過 PNG、キャラクターの作例を、生成された画像付きで70件掲載しています。**
+**Seedream 5.5 のプロンプト集。ByteDance Seed、BytePlus、クリエイターによる写真、ポスター、透過 PNG、キャラクターの作例を、生成された画像付きで74件掲載しています。**
 
 Seedream 5.5 のプロンプトを、モデルがそこから生成した画像と一緒に掲載しています。コピーするか、プレイグラウンドに送って細部を変えてください。
 
@@ -82,7 +82,7 @@ done
 <a id="menu"></a>
 ## 📑 目次
 
-- [📷 写真](#photography) (30)
+- [📷 写真](#photography) (33)
   - [夜のバーの白猫、フラッシュと Provia フィルム](#photography-01)
   - [窓光の中で赤ちゃんと昼寝する父親](#photography-02)
   - [南欧の街角、レモン色の壁と紫の扉](#photography-03)
@@ -113,6 +113,9 @@ done
   - [夕暮れのヨーロッパ石畳を歩くレトロ CCD ストリートスナップ](#photography-28)
   - [曇天の砂利道で錆びた青いピックアップトラックにもたれる女性](#photography-29)
   - [逆光に映えるボヘミアン柄ジャケットとビーズピアスの人物写真](#photography-30)
+  - [中庭のカメラ位置と構図の比較ショット](#photography-31)
+  - [土星の上空、ヘルメット越しの宇宙のキス](#photography-32)
+  - [すでに起きてしまった「明日の写真」](#photography-33)
 - [🔤 文字・ポスター・デザイン](#text-design) (11)
   - [新聞紙面「The Shakespeare Chronicle」](#text-design-01)
   - [ストリート印刷がテーマのグラフィティコラージュポスター](#text-design-02)
@@ -125,7 +128,7 @@ done
   - [画面録画アプリのアイコン10スタイル](#text-design-09)
   - [暗い廊下のショートドラマ表紙「第13层」](#text-design-10)
   - [ふくらんだ立体文字「夯爆了」](#text-design-11)
-- [🧩 透過 PNG・編集](#transparent-assets) (12)
+- [🧩 透過 PNG・編集](#transparent-assets) (13)
   - [走る少女、1フレームごとに透過レイヤー](#transparent-assets-01)
   - [透過背景のカートゥーンステッカー2セット](#transparent-assets-02)
   - [青い毛糸のレタリングで「Seedream 5.5」](#transparent-assets-03)
@@ -138,6 +141,7 @@ done
   - [ストリートファッションの全身切り抜き](#transparent-assets-10)
   - [すりガラス調のアクリル板を持つ手](#transparent-assets-11)
   - [オーバーレイ用のクロームリボン型ロゴ](#transparent-assets-12)
+  - [影なしのクリーンな透過 PNG 切り抜き素材](#transparent-assets-13)
 - [🎨 イラスト・キャラクター](#illustration-characters) (17)
   - [ガッシュの絵本：雲海のグライダー工房](#illustration-characters-01)
   - [「Berry Club」ブルーベリーキャラクターボード](#illustration-characters-02)
@@ -162,7 +166,7 @@ done
 <a id="photography"></a>
 ## 📷 写真
 
-> 光、肌、素材の表現を試すストリート、ドキュメンタリー、ポートレート、スマホスナップのプロンプト。 · 30 件
+> 光、肌、素材の表現を試すストリート、ドキュメンタリー、ポートレート、スマホスナップのプロンプト。 · 33 件
 
 <a id="photography-01"></a>
 ### 1. 夜のバーの白猫、フラッシュと Provia フィルム
@@ -781,13 +785,66 @@ No plastic skin, no excessive beauty filters, no artificial smoothness, no CGI, 
 Vertical 3:4 portrait composition.
 ```
 
+<a id="photography-31"></a>
+### 31. 中庭のカメラ位置と構図の比較ショット
+
+作成者 [@FlyAIgh](https://x.com/FlyAIgh) · 4:5 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=photography-31#photography-31)** · [元の投稿](https://x.com/FlyAIgh/status/2125341188349976836)
+
+構図用語だけの指示とカメラの設置位置・前景越しを指定した指示で、中庭シーンのカメラワークを比較します。
+
+<a href="https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=photography-31#photography-31"><img src="https://media.apiko.app/prompts/seedream-5-5-prompts/photography-31.webp" width="320" alt="中庭のカメラ位置と構図の比較ショット – Seedream 5.5"></a>
+
+**プロンプト:**
+
+```text
+into an image prompt barely moved the camera. Writing where the camera sits did.
+
+Seedream 5.5 Pro, five scenes, two versions each. Left: the scene plus one composition term. Right: the same scene plus a sentence on where the camera is and what it shoots through.
+
+Courtyard.
+```
+
+<a id="photography-32"></a>
+### 32. 土星の上空、ヘルメット越しの宇宙のキス
+
+作成者 [@ImageGardener](https://x.com/ImageGardener) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=photography-32#photography-32)** · [元の投稿](https://x.com/ImageGardener/status/2123095034853564595)
+
+土星の上空で2人の宇宙飛行士がヘルメット越しに口づけを交わす、シネマティックな SF 比較シーンです。
+
+<a href="https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=photography-32#photography-32"><img src="https://media.apiko.app/prompts/seedream-5-5-prompts/photography-32.webp" width="480" alt="土星の上空、ヘルメット越しの宇宙のキス – Seedream 5.5"></a>
+
+**プロンプト:**
+
+```text
+A kiss through two helmets above Saturn. Same prompt: three Seedream 5.5 outputs (A–C) and one Seedream 5.0 Pro. Prompt developed with ChatGPT Astra.
+
+Full prompt:
+```
+
+<a id="photography-33"></a>
+### 33. すでに起きてしまった「明日の写真」
+
+作成者 [@FramezeroAI](https://x.com/FramezeroAI) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=photography-33#photography-33)** · [元の投稿](https://x.com/FramezeroAI/status/2124155148243279997)
+
+明日の写真を見つけたときにはすでにそれが起きていた、という詩的な逆説を描く雰囲気豊かなコンセプト写真です。
+
+<a href="https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=photography-33#photography-33"><img src="https://media.apiko.app/prompts/seedream-5-5-prompts/photography-33.webp" width="480" alt="すでに起きてしまった「明日の写真」 – Seedream 5.5"></a>
+
+**プロンプト:**
+
+```text
+He found a photograph of tomorrow.
+
+But tomorrow had already happened.
+```
+
 <a id="text-design"></a>
 ## 🔤 文字・ポスター・デザイン
 
 > 新聞、インフォグラフィック、表紙、ラベル、アイコンなど、文言を正確に出す必要がある画像。 · 11 件
 
 <a id="text-design-01"></a>
-### 31. 新聞紙面「The Shakespeare Chronicle」
+### 34. 新聞紙面「The Shakespeare Chronicle」
 
 作成者 [@ByteDance Seed](https://seed.bytedance.com/en/seedream5_5) · 3:2 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=text-design-01#text-design-01)** · [元の投稿](https://seed.bytedance.com/en/seedream5_5)
 
@@ -800,7 +857,7 @@ Design a landscape literary newspaper with the masthead “THE SHAKESPEARE CHRON
 ```
 
 <a id="text-design-02"></a>
-### 32. ストリート印刷がテーマのグラフィティコラージュポスター
+### 35. ストリート印刷がテーマのグラフィティコラージュポスター
 
 作成者 [@ByteDance Seed](https://seed.bytedance.com/en/seedream5_5) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=text-design-02#text-design-02)** · [元の投稿](https://seed.bytedance.com/en/seedream5_5)
 
@@ -813,7 +870,7 @@ Create a graffiti collage poster about collaborative street printing, using lime
 ```
 
 <a id="text-design-03"></a>
-### 33. インフォグラフィックポスター「From Seed to Salad」
+### 36. インフォグラフィックポスター「From Seed to Salad」
 
 作成者 [@ByteDance Seed](https://seed.bytedance.com/en/seedream5_5) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=text-design-03#text-design-03)** · [元の投稿](https://seed.bytedance.com/en/seedream5_5)
 
@@ -826,7 +883,7 @@ Create an illustrated infographic poster titled “FROM SEED TO SALAD” on warm
 ```
 
 <a id="text-design-04"></a>
-### 34. 2言語のモルフォチョウのインフォグラフィック
+### 37. 2言語のモルフォチョウのインフォグラフィック
 
 作成者 [@ByteDance Seed](https://seed.bytedance.com/en/seedream5_5) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=text-design-04#text-design-04)** · [元の投稿](https://seed.bytedance.com/en/seedream5_5)
 
@@ -839,7 +896,7 @@ A horizontal natural-history infographic titled “蓝闪蝶：一只蝴蝶的�
 ```
 
 <a id="text-design-05"></a>
-### 35. 小見出しをぎっしり詰めた雑誌の表紙
+### 38. 小見出しをぎっしり詰めた雑誌の表紙
 
 作成者 [@Dheepanratnam](https://x.com/Dheepanratnam) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=text-design-05#text-design-05)** · [元の投稿](https://x.com/Dheepanratnam/status/2119767938173387065)
 
@@ -852,7 +909,7 @@ Premium magazine cover design titled “THE FUTURE OF CREATIVE TOOLS”, with a 
 ```
 
 <a id="text-design-06"></a>
-### 36. 細かい表示まで入った美容液ラベルのモックアップ
+### 39. 細かい表示まで入った美容液ラベルのモックアップ
 
 作成者 [@Dheepanratnam](https://x.com/Dheepanratnam) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=text-design-06#text-design-06)** · [元の投稿](https://x.com/Dheepanratnam/status/2119767938173387065)
 
@@ -865,7 +922,7 @@ Minimalist skincare packaging mock-up on a pale stone pedestal. A frosted-glass 
 ```
 
 <a id="text-design-07"></a>
-### 37. スイススタイルのライブポスター「Night Signal」
+### 40. スイススタイルのライブポスター「Night Signal」
 
 作成者 [@Dheepanratnam](https://x.com/Dheepanratnam) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=text-design-07#text-design-07)** · [元の投稿](https://x.com/Dheepanratnam/status/2119767938173387065)
 
@@ -878,7 +935,7 @@ Bold gig poster for an underground electronic music night. Large headline reads 
 ```
 
 <a id="text-design-08"></a>
-### 38. 架空の深海ウナギの図鑑プレート
+### 41. 架空の深海ウナギの図鑑プレート
 
 作成者 [@ahmetmertugrul](https://x.com/ahmetmertugrul) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=text-design-08#text-design-08)** · [元の投稿](https://x.com/ahmetmertugrul/status/2119915956365369596)
 
@@ -891,7 +948,7 @@ A vintage naturalist field-guide page, aged cream paper with foxing stains, docu
 ```
 
 <a id="text-design-09"></a>
-### 39. 画面録画アプリのアイコン10スタイル
+### 42. 画面録画アプリのアイコン10スタイル
 
 作成者 [@vista8](https://x.com/vista8) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=text-design-09#text-design-09)** · [元の投稿](https://x.com/vista8/status/2120085580264714732)
 
@@ -904,7 +961,7 @@ A vintage naturalist field-guide page, aged cream paper with foxing stains, docu
 ```
 
 <a id="text-design-10"></a>
-### 40. 暗い廊下のショートドラマ表紙「第13层」
+### 43. 暗い廊下のショートドラマ表紙「第13层」
 
 作成者 [@oran_ge](https://x.com/oran_ge) · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=text-design-10#text-design-10)** · [元の投稿](https://x.com/oran_ge/status/2120037929615503812)
 
@@ -917,7 +974,7 @@ A vintage naturalist field-guide page, aged cream paper with foxing stains, docu
 ```
 
 <a id="text-design-11"></a>
-### 41. ふくらんだ立体文字「夯爆了」
+### 44. ふくらんだ立体文字「夯爆了」
 
 作成者 [@oran_ge](https://x.com/oran_ge) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=text-design-11#text-design-11)** · [元の投稿](https://x.com/oran_ge/status/2120037929615503812)
 
@@ -932,10 +989,10 @@ A vintage naturalist field-guide page, aged cream paper with foxing stains, docu
 <a id="transparent-assets"></a>
 ## 🧩 透過 PNG・編集
 
-> RGBA で直接出力したステッカー、商品の切り抜き、半透明のガラスに加え、画像のほかの部分を保つ編集。 · 12 件
+> RGBA で直接出力したステッカー、商品の切り抜き、半透明のガラスに加え、画像のほかの部分を保つ編集。 · 13 件
 
 <a id="transparent-assets-01"></a>
-### 42. 走る少女、1フレームごとに透過レイヤー
+### 45. 走る少女、1フレームごとに透過レイヤー
 
 作成者 [@ByteDance Seed](https://seed.bytedance.com/en/seedream5_5) · 2:3 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-01#transparent-assets-01)** · [元の投稿](https://seed.bytedance.com/en/seedream5_5)
 
@@ -948,7 +1005,7 @@ Generate a sequence of images showing a girl running to the right, each on a sep
 ```
 
 <a id="transparent-assets-02"></a>
-### 43. 透過背景のカートゥーンステッカー2セット
+### 46. 透過背景のカートゥーンステッカー2セット
 
 作成者 [@ByteDance Seed](https://seed.bytedance.com/en/seedream5_5) · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-02#transparent-assets-02)** · [元の投稿](https://seed.bytedance.com/en/seedream5_5)
 
@@ -961,7 +1018,7 @@ Generate two sets of cartoon stickers: one featuring ocean elements and cartoon 
 ```
 
 <a id="transparent-assets-03"></a>
-### 44. 青い毛糸のレタリングで「Seedream 5.5」
+### 47. 青い毛糸のレタリングで「Seedream 5.5」
 
 作成者 [@ByteDance Seed](https://seed.bytedance.com/en/seedream5_5) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-03#transparent-assets-03)** · [元の投稿](https://seed.bytedance.com/en/seedream5_5)
 
@@ -976,7 +1033,7 @@ Create “Seedream 5.5” inspired by the reference texture and style. Use round
 ```
 
 <a id="transparent-assets-04"></a>
-### 45. 4体のぬいぐるみキャラクターを個別の PNG で
+### 48. 4体のぬいぐるみキャラクターを個別の PNG で
 
 作成者 [@ByteDance Seed](https://seed.bytedance.com/en/seedream5_5) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-04#transparent-assets-04)** · [元の投稿](https://seed.bytedance.com/en/seedream5_5)
 
@@ -989,7 +1046,7 @@ Create a playful blue plush 3D cartoon character with a rounded body, big eyes a
 ```
 
 <a id="transparent-assets-05"></a>
-### 46. 編集：ピンクの風船ガムをふくらませ、他はそのまま
+### 49. 編集：ピンクの風船ガムをふくらませ、他はそのまま
 
 作成者 [@BytePlus ModelArk](https://docs.byteplus.com/en/docs/ModelArk/seedream-5-5) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-05#transparent-assets-05)** · [元の投稿](https://docs.byteplus.com/en/docs/ModelArk/seedream-5-5#multi-turn-editing-consistency)
 
@@ -1006,7 +1063,7 @@ Have the person blow a round, semi-transparent pink bubblegum bubble. Preserve t
 ```
 
 <a id="transparent-assets-06"></a>
-### 47. 音楽プレーヤー UI 付きのクリスマスアクリルスタンド
+### 50. 音楽プレーヤー UI 付きのクリスマスアクリルスタンド
 
 作成者 [@BytePlus ModelArk](https://docs.byteplus.com/en/docs/ModelArk/seedream-5-5) · 2:3 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-06#transparent-assets-06)** · [元の投稿](https://docs.byteplus.com/en/docs/ModelArk/seedream-5-5#transparent-background)
 
@@ -1019,7 +1076,7 @@ A transparent acrylic standee with a Christmas theme, a rectangular outline, and
 ```
 
 <a id="transparent-assets-07"></a>
-### 48. 2枚の写真からステッカーを切り出して1枚の透過シートに
+### 51. 2枚の写真からステッカーを切り出して1枚の透過シートに
 
 作成者 [@BytePlus ModelArk](https://docs.byteplus.com/en/docs/ModelArk/seedream-5-5) · 3:2 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-07#transparent-assets-07)** · [元の投稿](https://docs.byteplus.com/en/docs/ModelArk/seedream-5-5#transparent-background)
 
@@ -1036,7 +1093,7 @@ Extract the sticker elements from Image 1 and Image 2 separately, then place all
 ```
 
 <a id="transparent-assets-08"></a>
-### 49. 一部が透けるガラスのクラゲランプ
+### 52. 一部が透けるガラスのクラゲランプ
 
 作成者 [@ahmetmertugrul](https://x.com/ahmetmertugrul) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-08#transparent-assets-08)** · [元の投稿](https://x.com/ahmetmertugrul/status/2119920477535719739)
 
@@ -1049,7 +1106,7 @@ Transparent background, PNG with alpha channel. A hand-blown glass jellyfish lam
 ```
 
 <a id="transparent-assets-09"></a>
-### 50. 透過素材にした琥珀色の香水瓶
+### 53. 透過素材にした琥珀色の香水瓶
 
 作成者 [@Dheepanratnam](https://x.com/Dheepanratnam) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-09#transparent-assets-09)** · [元の投稿](https://x.com/Dheepanratnam/status/2119775195573481859)
 
@@ -1062,7 +1119,7 @@ Studio product asset of a translucent amber glass perfume bottle with a brushed-
 ```
 
 <a id="transparent-assets-10"></a>
-### 51. ストリートファッションの全身切り抜き
+### 54. ストリートファッションの全身切り抜き
 
 作成者 [@Dheepanratnam](https://x.com/Dheepanratnam) · 2:3 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-10#transparent-assets-10)** · [元の投稿](https://x.com/Dheepanratnam/status/2119775195573481859)
 
@@ -1075,7 +1132,7 @@ Full-body cut-out asset of a stylish young Black male streetwear model wearing a
 ```
 
 <a id="transparent-assets-11"></a>
-### 52. すりガラス調のアクリル板を持つ手
+### 55. すりガラス調のアクリル板を持つ手
 
 作成者 [@Dheepanratnam](https://x.com/Dheepanratnam) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-11#transparent-assets-11)** · [元の投稿](https://x.com/Dheepanratnam/status/2119775195573481859)
 
@@ -1088,7 +1145,7 @@ PNG asset of a hand holding a clear acrylic sheet with a subtle frosted edge, ph
 ```
 
 <a id="transparent-assets-12"></a>
-### 53. オーバーレイ用のクロームリボン型ロゴ
+### 56. オーバーレイ用のクロームリボン型ロゴ
 
 作成者 [@Dheepanratnam](https://x.com/Dheepanratnam) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-12#transparent-assets-12)** · [元の投稿](https://x.com/Dheepanratnam/status/2119775195573481859)
 
@@ -1100,13 +1157,28 @@ PNG asset of a hand holding a clear acrylic sheet with a subtle frosted edge, ph
 Transparent PNG asset of a floating 3D chrome ribbon logo shape, elegantly twisted like liquid metal, with realistic specular highlights and soft internal reflections. Fully transparent background, native alpha channel, crisp edges around every curve, no background glow, no rectangular bounding artefacts, no drop shadow baked in. Minimal premium brand asset, centred, suitable for overlaying on video or web design.
 ```
 
+<a id="transparent-assets-13"></a>
+### 57. 影なしのクリーンな透過 PNG 切り抜き素材
+
+作成者 [@KakiponzuX](https://x.com/KakiponzuX) · 5:4 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-13#transparent-assets-13)** · [元の投稿](https://x.com/KakiponzuX/status/2119979776651710778)
+
+背景や地面の影をなくし、きれいなアルファチャンネル付きの完全透過背景で独立した素材を生成します。
+
+<a href="https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-13#transparent-assets-13"><img src="https://media.apiko.app/prompts/seedream-5-5-prompts/transparent-assets-13.webp" width="480" alt="影なしのクリーンな透過 PNG 切り抜き素材 – Seedream 5.5"></a>
+
+**プロンプト:**
+
+```text
+isolated on a fully transparent background, no background, no ground shadow, transparent PNG with alpha channel
+```
+
 <a id="illustration-characters"></a>
 ## 🎨 イラスト・キャラクター
 
 > 絵本、キャラクターシート、絵コンテ、ミーム表、おもちゃのデザイン。 · 17 件
 
 <a id="illustration-characters-01"></a>
-### 54. ガッシュの絵本：雲海のグライダー工房
+### 58. ガッシュの絵本：雲海のグライダー工房
 
 作成者 [@ByteDance Seed](https://seed.bytedance.com/en/seedream5_5) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-01#illustration-characters-01)** · [元の投稿](https://seed.bytedance.com/en/seedream5_5)
 
@@ -1119,7 +1191,7 @@ A fantasy picture-book illustration with delicate gouache textures, set in a clo
 ```
 
 <a id="illustration-characters-02"></a>
-### 55. 「Berry Club」ブルーベリーキャラクターボード
+### 59. 「Berry Club」ブルーベリーキャラクターボード
 
 作成者 [@ByteDance Seed](https://seed.bytedance.com/en/seedream5_5) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-02#illustration-characters-02)** · [元の投稿](https://seed.bytedance.com/en/seedream5_5)
 
@@ -1132,7 +1204,7 @@ Design a vertical blueberry collectible-character board with sky-blue and cream 
 ```
 
 <a id="illustration-characters-03"></a>
-### 56. 虹色の傘を持つペーパークイリングの踊り子
+### 60. 虹色の傘を持つペーパークイリングの踊り子
 
 作成者 [@yourPlugAI](https://x.com/yourPlugAI) · 2:3 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-03#illustration-characters-03)** · [元の投稿](https://x.com/yourPlugAI/status/2120176960999403776)
 
@@ -1149,7 +1221,7 @@ The background is a solid matte dark charcoal grey cardstock, featuring subtle o
 ```
 
 <a id="illustration-characters-04"></a>
-### 57. 漢服を着た若い医師の三面図
+### 61. 漢服を着た若い医師の三面図
 
 作成者 [@oran_ge](https://x.com/oran_ge) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-04#illustration-characters-04)** · [元の投稿](https://x.com/oran_ge/status/2120037929615503812)
 
@@ -1162,7 +1234,7 @@ The background is a solid matte dark charcoal grey cardstock, featuring subtle o
 ```
 
 <a id="illustration-characters-05"></a>
-### 58. カラーパレット付きのアニメキャラクターカード
+### 62. カラーパレット付きのアニメキャラクターカード
 
 作成者 [@oran_ge](https://x.com/oran_ge) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-05#illustration-characters-05)** · [元の投稿](https://x.com/oran_ge/status/2120037929615503812)
 
@@ -1175,7 +1247,7 @@ The background is a solid matte dark charcoal grey cardstock, featuring subtle o
 ```
 
 <a id="illustration-characters-06"></a>
-### 59. ショットサイズ入りの6コマ絵コンテ
+### 63. ショットサイズ入りの6コマ絵コンテ
 
 作成者 [@oran_ge](https://x.com/oran_ge) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-06#illustration-characters-06)** · [元の投稿](https://x.com/oran_ge/status/2120037929615503812)
 
@@ -1188,7 +1260,7 @@ The background is a solid matte dark charcoal grey cardstock, featuring subtle o
 ```
 
 <a id="illustration-characters-07"></a>
-### 60. 夕暮れの村の外と中を描く二連画
+### 64. 夕暮れの村の外と中を描く二連画
 
 作成者 [@oran_ge](https://x.com/oran_ge) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-07#illustration-characters-07)** · [元の投稿](https://x.com/oran_ge/status/2120037929615503812)
 
@@ -1201,7 +1273,7 @@ The background is a solid matte dark charcoal grey cardstock, featuring subtle o
 ```
 
 <a id="illustration-characters-08"></a>
-### 61. クジラのしっぽの少女の3×3ミーム表
+### 65. クジラのしっぽの少女の3×3ミーム表
 
 作成者 [@oran_ge](https://x.com/oran_ge) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-08#illustration-characters-08)** · [元の投稿](https://x.com/oran_ge/status/2120037929615503812)
 
@@ -1214,7 +1286,7 @@ The background is a solid matte dark charcoal grey cardstock, featuring subtle o
 ```
 
 <a id="illustration-characters-09"></a>
-### 62. クジラのしっぽの少女のフェルトぬいぐるみ
+### 66. クジラのしっぽの少女のフェルトぬいぐるみ
 
 作成者 [@oran_ge](https://x.com/oran_ge) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-09#illustration-characters-09)** · [元の投稿](https://x.com/oran_ge/status/2120037929615503812)
 
@@ -1227,7 +1299,7 @@ The background is a solid matte dark charcoal grey cardstock, featuring subtle o
 ```
 
 <a id="illustration-characters-10"></a>
-### 63. 石の玉座にくつろぐ熟練騎士の3Dキャラシート
+### 67. 石の玉座にくつろぐ熟練騎士の3Dキャラシート
 
 作成者 [@ojigombadavid](https://x.com/ojigombadavid) · 3:4 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-10#illustration-characters-10)** · [元の投稿](https://x.com/ojigombadavid/status/2124813493144821979)
 
@@ -1259,7 +1331,7 @@ Sheet graphics: in the top-left corner, four vertical rounded pill-shaped color 
 ```
 
 <a id="illustration-characters-11"></a>
-### 64. お菓子の国にいる虹色のエイリアンとグミの生き物
+### 68. お菓子の国にいる虹色のエイリアンとグミの生き物
 
 作成者 [@JasonHeatony7](https://x.com/JasonHeatony7) · 9:16 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-11#illustration-characters-11)** · [元の投稿](https://x.com/JasonHeatony7/status/2123508270409150550)
 
@@ -1272,7 +1344,7 @@ A vibrant, high-detail digital illustration featuring a cute, rainbow-colored al
 ```
 
 <a id="illustration-characters-12"></a>
-### 65. ストップモーション風、月夜の秋森とゴシック城のメンフクロウ
+### 69. ストップモーション風、月夜の秋森とゴシック城のメンフクロウ
 
 作成者 [@heathergreen](https://x.com/heathergreen) · 3:2 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-12#illustration-characters-12)** · [元の投稿](https://x.com/heathergreen/status/2124488074713260248)
 
@@ -1285,7 +1357,7 @@ A detailed, high-fantasy digital stop-motion style illustration featuring a maje
 ```
 
 <a id="illustration-characters-13"></a>
-### 66. しま模様のマフラーで光るキノコの洞窟を漕ぎ進むカピバラ
+### 70. しま模様のマフラーで光るキノコの洞窟を漕ぎ進むカピバラ
 
 作成者 [@heathergreen](https://x.com/heathergreen) · 3:2 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-13#illustration-characters-13)** · [元の投稿](https://x.com/heathergreen/status/2125575233457226095)
 
@@ -1298,7 +1370,7 @@ A whimsical, high-detail fantasy illustration featuring a cute, anthropomorphic 
 ```
 
 <a id="illustration-characters-14"></a>
-### 67. ガラスビーズの花とフクロウ親子のミクストメディア夜森
+### 71. ガラスビーズの花とフクロウ親子のミクストメディア夜森
 
 作成者 [@heathergreen](https://x.com/heathergreen) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-14#illustration-characters-14)** · [元の投稿](https://x.com/heathergreen/status/2123868989411778801)
 
@@ -1311,7 +1383,7 @@ A whimsical, mixed-media style illustration featuring a dark, magical forest sce
 ```
 
 <a id="illustration-characters-15"></a>
-### 68. 霧の闇で怪物の大群に立ち向かう参照キャラのシネマティック構図
+### 72. 霧の闇で怪物の大群に立ち向かう参照キャラのシネマティック構図
 
 作成者 [@edizkan_](https://x.com/edizkan_) · 16:9 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-15#illustration-characters-15)** · [元の投稿](https://x.com/edizkan_/status/2123836801706246391)
 
@@ -1334,7 +1406,7 @@ Aspect ratio 16:9
 ```
 
 <a id="illustration-characters-16"></a>
-### 69. 眼鏡をかけたお祝いムードの点描クラゲ風刺画
+### 73. 眼鏡をかけたお祝いムードの点描クラゲ風刺画
 
 作成者 [@Shinebynous](https://x.com/Shinebynous) · 1:1 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-16#illustration-characters-16)** · [元の投稿](https://x.com/Shinebynous/status/2123418518762717435)
 
@@ -1347,7 +1419,7 @@ Spectacles festive jellyfish dot-art caricature
 ```
 
 <a id="illustration-characters-17"></a>
-### 70. ガッシュ画風の角弓を引くモンゴル少女のキャラデザイン
+### 74. ガッシュ画風の角弓を引くモンゴル少女のキャラデザイン
 
 作成者 [@MayorKingAI](https://x.com/MayorKingAI) · 2:3 · **[▶ APIKO で実行](https://apiko.app/ja/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-17#illustration-characters-17)** · [元の投稿](https://x.com/MayorKingAI/status/2125204360309121239)
 

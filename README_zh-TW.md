@@ -3,7 +3,7 @@
 <a href="https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedream-5.5-prompts"><img src="assets/banner.jpg" alt="Awesome Seedream 5.5 提示詞" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-70_cases-111111)](README_zh-TW.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-74_cases-111111)](README_zh-TW.md#menu)
 [![Try Seedream 5.5 on APIKO](https://img.shields.io/badge/Try_Seedream_5.5-on_APIKO-4F46E5)](https://apiko.app/zh-tw/models/seedream-5.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedream-5.5-prompts&utm_content=model_try)
 [![Seedream 5.5 API docs](https://img.shields.io/badge/Seedream_5.5-API_docs-111111)](https://apiko.app/zh-tw/docs/api-manual/image-series/seedream-5.5/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedream-5.5-prompts&utm_content=docs)
 
@@ -20,7 +20,7 @@
 <a id="introduction"></a>
 ## 🌟 簡介
 
-**Seedream 5.5 提示詞：70 則附效果圖的範例，來自字節跳動 Seed、BytePlus 和創作者實測，涵蓋攝影、海報文字、透明底素材和角色插畫。**
+**Seedream 5.5 提示詞：74 則附效果圖的範例，來自字節跳動 Seed、BytePlus 和創作者實測，涵蓋攝影、海報文字、透明底素材和角色插畫。**
 
 這些 Seedream 5.5 提示詞都附上了模型生成的原圖。直接複製，或送到試用台改幾處細節再跑。
 
@@ -82,7 +82,7 @@ done
 <a id="menu"></a>
 ## 📑 目錄
 
-- [📷 攝影](#photography) (30)
+- [📷 攝影](#photography) (33)
   - [夜晚酒吧裡的白貓，閃光燈加 Provia 底片色](#photography-01)
   - [窗光下抱著嬰兒小睡的父親](#photography-02)
   - [南歐街角的檸檬黃牆與紫色木門](#photography-03)
@@ -113,6 +113,9 @@ done
   - [復古 CCD 街拍：歐洲老城石板路上的黃昏隨拍](#photography-28)
   - [陰天鄉間土路旁靠在生鏽藍色皮卡車上的丹寧外套女生](#photography-29)
   - [逆光街頭穿印花波西米亞外套與串珠大耳環的人像](#photography-30)
+  - [庭院機位與前景構圖對比攝影](#photography-31)
+  - [土星光環上空隔著頭盔的太空之吻](#photography-32)
+  - [早已發生的「明日照片」敘事攝影](#photography-33)
 - [🔤 文字、海報與設計](#text-design) (11)
   - [英文文學特刊《莎士比亞紀事報》](#text-design-01)
   - [街頭印刷主題的塗鴉拼貼海報](#text-design-02)
@@ -125,7 +128,7 @@ done
   - [為錄影軟體設計 10 種風格圖示](#text-design-09)
   - [短劇封面《第13层》：昏暗走廊裡的電梯](#text-design-10)
   - [膨脹氣球立體字「夯爆了」](#text-design-11)
-- [🧩 透明底素材與改圖](#transparent-assets) (12)
+- [🧩 透明底素材與改圖](#transparent-assets) (13)
   - [奔跑女孩連續動作，每格一張透明圖層](#transparent-assets-01)
   - [透明底的兩套卡通貼紙](#transparent-assets-02)
   - [藍色毛線纏繞的 Seedream 5.5 字樣](#transparent-assets-03)
@@ -138,6 +141,7 @@ done
   - [全身街頭穿搭去背素材](#transparent-assets-10)
   - [手持霧面壓克力板的半透明素材](#transparent-assets-11)
   - [用於疊加的鍍鉻緞帶標誌](#transparent-assets-12)
+  - [純透明背景無陰影去背素材](#transparent-assets-13)
 - [🎨 插畫與角色](#illustration-characters) (17)
   - [水粉繪本：雲海滑翔機工坊](#illustration-characters-01)
   - [藍莓收藏角色設定板 BERRY CLUB](#illustration-characters-02)
@@ -162,7 +166,7 @@ done
 <a id="photography"></a>
 ## 📷 攝影
 
-> 街拍、紀實、人像和手機隨手拍，看光線、皮膚和材質。 · 30 則
+> 街拍、紀實、人像和手機隨手拍，看光線、皮膚和材質。 · 33 則
 
 <a id="photography-01"></a>
 ### 1. 夜晚酒吧裡的白貓，閃光燈加 Provia 底片色
@@ -781,13 +785,66 @@ No plastic skin, no excessive beauty filters, no artificial smoothness, no CGI, 
 Vertical 3:4 portrait composition.
 ```
 
+<a id="photography-31"></a>
+### 31. 庭院機位與前景構圖對比攝影
+
+作者 [@FlyAIgh](https://x.com/FlyAIgh) · 4:5 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=photography-31#photography-31)** · [原帖](https://x.com/FlyAIgh/status/2125341188349976836)
+
+對比僅用構圖詞與明確寫出機位及前景遮擋的庭院場景，展現鏡頭位置描述對畫面的控制力。
+
+<a href="https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=photography-31#photography-31"><img src="https://media.apiko.app/prompts/seedream-5-5-prompts/photography-31.webp" width="320" alt="庭院機位與前景構圖對比攝影 – Seedream 5.5"></a>
+
+**提示詞:**
+
+```text
+into an image prompt barely moved the camera. Writing where the camera sits did.
+
+Seedream 5.5 Pro, five scenes, two versions each. Left: the scene plus one composition term. Right: the same scene plus a sentence on where the camera is and what it shoots through.
+
+Courtyard.
+```
+
+<a id="photography-32"></a>
+### 32. 土星光環上空隔著頭盔的太空之吻
+
+作者 [@ImageGardener](https://x.com/ImageGardener) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=photography-32#photography-32)** · [原帖](https://x.com/ImageGardener/status/2123095034853564595)
+
+以多組模型對比呈現兩名太空人懸浮於土星上方、隔著頭盔相吻的科幻電影感畫面。
+
+<a href="https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=photography-32#photography-32"><img src="https://media.apiko.app/prompts/seedream-5-5-prompts/photography-32.webp" width="480" alt="土星光環上空隔著頭盔的太空之吻 – Seedream 5.5"></a>
+
+**提示詞:**
+
+```text
+A kiss through two helmets above Saturn. Same prompt: three Seedream 5.5 outputs (A–C) and one Seedream 5.0 Pro. Prompt developed with ChatGPT Astra.
+
+Full prompt:
+```
+
+<a id="photography-33"></a>
+### 33. 早已發生的「明日照片」敘事攝影
+
+作者 [@FramezeroAI](https://x.com/FramezeroAI) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=photography-33#photography-33)** · [原帖](https://x.com/FramezeroAI/status/2124155148243279997)
+
+圍繞「發現明日照片卻早已發生」的詩意悖論，營造富有故事張力的氛圍感概念攝影。
+
+<a href="https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=photography-33#photography-33"><img src="https://media.apiko.app/prompts/seedream-5-5-prompts/photography-33.webp" width="480" alt="早已發生的「明日照片」敘事攝影 – Seedream 5.5"></a>
+
+**提示詞:**
+
+```text
+He found a photograph of tomorrow.
+
+But tomorrow had already happened.
+```
+
 <a id="text-design"></a>
 ## 🔤 文字、海報與設計
 
 > 報紙、資訊圖表、封面、包裝標籤和圖示，字要一個不錯。 · 11 則
 
 <a id="text-design-01"></a>
-### 31. 英文文學特刊《莎士比亞紀事報》
+### 34. 英文文學特刊《莎士比亞紀事報》
 
 作者 [@ByteDance Seed](https://seed.bytedance.com/en/seedream5_5) · 3:2 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=text-design-01#text-design-01)** · [原帖](https://seed.bytedance.com/en/seedream5_5)
 
@@ -800,7 +857,7 @@ Design a landscape literary newspaper with the masthead “THE SHAKESPEARE CHRON
 ```
 
 <a id="text-design-02"></a>
-### 32. 街頭印刷主題的塗鴉拼貼海報
+### 35. 街頭印刷主題的塗鴉拼貼海報
 
 作者 [@ByteDance Seed](https://seed.bytedance.com/en/seedream5_5) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=text-design-02#text-design-02)** · [原帖](https://seed.bytedance.com/en/seedream5_5)
 
@@ -813,7 +870,7 @@ Create a graffiti collage poster about collaborative street printing, using lime
 ```
 
 <a id="text-design-03"></a>
-### 33. 資訊圖表海報〈從種子到沙拉〉
+### 36. 資訊圖表海報〈從種子到沙拉〉
 
 作者 [@ByteDance Seed](https://seed.bytedance.com/en/seedream5_5) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=text-design-03#text-design-03)** · [原帖](https://seed.bytedance.com/en/seedream5_5)
 
@@ -826,7 +883,7 @@ Create an illustrated infographic poster titled “FROM SEED TO SALAD” on warm
 ```
 
 <a id="text-design-04"></a>
-### 34. 中英雙語藍閃蝶科普資訊圖表
+### 37. 中英雙語藍閃蝶科普資訊圖表
 
 作者 [@ByteDance Seed](https://seed.bytedance.com/en/seedream5_5) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=text-design-04#text-design-04)** · [原帖](https://seed.bytedance.com/en/seedream5_5)
 
@@ -839,7 +896,7 @@ A horizontal natural-history infographic titled “蓝闪蝶：一只蝴蝶的�
 ```
 
 <a id="text-design-05"></a>
-### 35. 滿是小字欄目的雜誌封面
+### 38. 滿是小字欄目的雜誌封面
 
 作者 [@Dheepanratnam](https://x.com/Dheepanratnam) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=text-design-05#text-design-05)** · [原帖](https://x.com/Dheepanratnam/status/2119767938173387065)
 
@@ -852,7 +909,7 @@ Premium magazine cover design titled “THE FUTURE OF CREATIVE TOOLS”, with a 
 ```
 
 <a id="text-design-06"></a>
-### 36. 帶細小文字的精華液包裝樣機
+### 39. 帶細小文字的精華液包裝樣機
 
 作者 [@Dheepanratnam](https://x.com/Dheepanratnam) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=text-design-06#text-design-06)** · [原帖](https://x.com/Dheepanratnam/status/2119767938173387065)
 
@@ -865,7 +922,7 @@ Minimalist skincare packaging mock-up on a pale stone pedestal. A frosted-glass 
 ```
 
 <a id="text-design-07"></a>
-### 37. 瑞士風格演出海報 Night Signal
+### 40. 瑞士風格演出海報 Night Signal
 
 作者 [@Dheepanratnam](https://x.com/Dheepanratnam) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=text-design-07#text-design-07)** · [原帖](https://x.com/Dheepanratnam/status/2119767938173387065)
 
@@ -878,7 +935,7 @@ Bold gig poster for an underground electronic music night. Large headline reads 
 ```
 
 <a id="text-design-08"></a>
-### 38. 虛構深海鰻魚的博物圖鑑頁
+### 41. 虛構深海鰻魚的博物圖鑑頁
 
 作者 [@ahmetmertugrul](https://x.com/ahmetmertugrul) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=text-design-08#text-design-08)** · [原帖](https://x.com/ahmetmertugrul/status/2119915956365369596)
 
@@ -891,7 +948,7 @@ A vintage naturalist field-guide page, aged cream paper with foxing stains, docu
 ```
 
 <a id="text-design-09"></a>
-### 39. 為錄影軟體設計 10 種風格圖示
+### 42. 為錄影軟體設計 10 種風格圖示
 
 作者 [@vista8](https://x.com/vista8) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=text-design-09#text-design-09)** · [原帖](https://x.com/vista8/status/2120085580264714732)
 
@@ -904,7 +961,7 @@ A vintage naturalist field-guide page, aged cream paper with foxing stains, docu
 ```
 
 <a id="text-design-10"></a>
-### 40. 短劇封面《第13层》：昏暗走廊裡的電梯
+### 43. 短劇封面《第13层》：昏暗走廊裡的電梯
 
 作者 [@oran_ge](https://x.com/oran_ge) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=text-design-10#text-design-10)** · [原帖](https://x.com/oran_ge/status/2120037929615503812)
 
@@ -917,7 +974,7 @@ A vintage naturalist field-guide page, aged cream paper with foxing stains, docu
 ```
 
 <a id="text-design-11"></a>
-### 41. 膨脹氣球立體字「夯爆了」
+### 44. 膨脹氣球立體字「夯爆了」
 
 作者 [@oran_ge](https://x.com/oran_ge) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=text-design-11#text-design-11)** · [原帖](https://x.com/oran_ge/status/2120037929615503812)
 
@@ -932,10 +989,10 @@ A vintage naturalist field-guide page, aged cream paper with foxing stains, docu
 <a id="transparent-assets"></a>
 ## 🧩 透明底素材與改圖
 
-> 原生 RGBA 輸出：貼紙、商品去背、半透明玻璃，以及只改一處、其餘不動的編輯。 · 12 則
+> 原生 RGBA 輸出：貼紙、商品去背、半透明玻璃，以及只改一處、其餘不動的編輯。 · 13 則
 
 <a id="transparent-assets-01"></a>
-### 42. 奔跑女孩連續動作，每格一張透明圖層
+### 45. 奔跑女孩連續動作，每格一張透明圖層
 
 作者 [@ByteDance Seed](https://seed.bytedance.com/en/seedream5_5) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-01#transparent-assets-01)** · [原帖](https://seed.bytedance.com/en/seedream5_5)
 
@@ -948,7 +1005,7 @@ Generate a sequence of images showing a girl running to the right, each on a sep
 ```
 
 <a id="transparent-assets-02"></a>
-### 43. 透明底的兩套卡通貼紙
+### 46. 透明底的兩套卡通貼紙
 
 作者 [@ByteDance Seed](https://seed.bytedance.com/en/seedream5_5) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-02#transparent-assets-02)** · [原帖](https://seed.bytedance.com/en/seedream5_5)
 
@@ -961,7 +1018,7 @@ Generate two sets of cartoon stickers: one featuring ocean elements and cartoon 
 ```
 
 <a id="transparent-assets-03"></a>
-### 44. 藍色毛線纏繞的 Seedream 5.5 字樣
+### 47. 藍色毛線纏繞的 Seedream 5.5 字樣
 
 作者 [@ByteDance Seed](https://seed.bytedance.com/en/seedream5_5) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-03#transparent-assets-03)** · [原帖](https://seed.bytedance.com/en/seedream5_5)
 
@@ -976,7 +1033,7 @@ Create “Seedream 5.5” inspired by the reference texture and style. Use round
 ```
 
 <a id="transparent-assets-04"></a>
-### 45. 四個毛絨角色，各自一張透明圖
+### 48. 四個毛絨角色，各自一張透明圖
 
 作者 [@ByteDance Seed](https://seed.bytedance.com/en/seedream5_5) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-04#transparent-assets-04)** · [原帖](https://seed.bytedance.com/en/seedream5_5)
 
@@ -989,7 +1046,7 @@ Create a playful blue plush 3D cartoon character with a rounded body, big eyes a
 ```
 
 <a id="transparent-assets-05"></a>
-### 46. 改圖：吹出粉紅泡泡糖，其餘不變
+### 49. 改圖：吹出粉紅泡泡糖，其餘不變
 
 作者 [@BytePlus ModelArk](https://docs.byteplus.com/en/docs/ModelArk/seedream-5-5) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-05#transparent-assets-05)** · [原帖](https://docs.byteplus.com/en/docs/ModelArk/seedream-5-5#multi-turn-editing-consistency)
 
@@ -1006,7 +1063,7 @@ Have the person blow a round, semi-transparent pink bubblegum bubble. Preserve t
 ```
 
 <a id="transparent-assets-06"></a>
-### 47. 帶播放器介面的聖誕壓克力立牌
+### 50. 帶播放器介面的聖誕壓克力立牌
 
 作者 [@BytePlus ModelArk](https://docs.byteplus.com/en/docs/ModelArk/seedream-5-5) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-06#transparent-assets-06)** · [原帖](https://docs.byteplus.com/en/docs/ModelArk/seedream-5-5#transparent-background)
 
@@ -1019,7 +1076,7 @@ A transparent acrylic standee with a Christmas theme, a rectangular outline, and
 ```
 
 <a id="transparent-assets-07"></a>
-### 48. 從兩張圖裡擷取貼紙，合成一張透明圖
+### 51. 從兩張圖裡擷取貼紙，合成一張透明圖
 
 作者 [@BytePlus ModelArk](https://docs.byteplus.com/en/docs/ModelArk/seedream-5-5) · 3:2 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-07#transparent-assets-07)** · [原帖](https://docs.byteplus.com/en/docs/ModelArk/seedream-5-5#transparent-background)
 
@@ -1036,7 +1093,7 @@ Extract the sticker elements from Image 1 and Image 2 separately, then place all
 ```
 
 <a id="transparent-assets-08"></a>
-### 49. 半透明的玻璃水母燈
+### 52. 半透明的玻璃水母燈
 
 作者 [@ahmetmertugrul](https://x.com/ahmetmertugrul) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-08#transparent-assets-08)** · [原帖](https://x.com/ahmetmertugrul/status/2119920477535719739)
 
@@ -1049,7 +1106,7 @@ Transparent background, PNG with alpha channel. A hand-blown glass jellyfish lam
 ```
 
 <a id="transparent-assets-09"></a>
-### 50. 琥珀色香水瓶透明素材
+### 53. 琥珀色香水瓶透明素材
 
 作者 [@Dheepanratnam](https://x.com/Dheepanratnam) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-09#transparent-assets-09)** · [原帖](https://x.com/Dheepanratnam/status/2119775195573481859)
 
@@ -1062,7 +1119,7 @@ Studio product asset of a translucent amber glass perfume bottle with a brushed-
 ```
 
 <a id="transparent-assets-10"></a>
-### 51. 全身街頭穿搭去背素材
+### 54. 全身街頭穿搭去背素材
 
 作者 [@Dheepanratnam](https://x.com/Dheepanratnam) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-10#transparent-assets-10)** · [原帖](https://x.com/Dheepanratnam/status/2119775195573481859)
 
@@ -1075,7 +1132,7 @@ Full-body cut-out asset of a stylish young Black male streetwear model wearing a
 ```
 
 <a id="transparent-assets-11"></a>
-### 52. 手持霧面壓克力板的半透明素材
+### 55. 手持霧面壓克力板的半透明素材
 
 作者 [@Dheepanratnam](https://x.com/Dheepanratnam) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-11#transparent-assets-11)** · [原帖](https://x.com/Dheepanratnam/status/2119775195573481859)
 
@@ -1088,7 +1145,7 @@ PNG asset of a hand holding a clear acrylic sheet with a subtle frosted edge, ph
 ```
 
 <a id="transparent-assets-12"></a>
-### 53. 用於疊加的鍍鉻緞帶標誌
+### 56. 用於疊加的鍍鉻緞帶標誌
 
 作者 [@Dheepanratnam](https://x.com/Dheepanratnam) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-12#transparent-assets-12)** · [原帖](https://x.com/Dheepanratnam/status/2119775195573481859)
 
@@ -1100,13 +1157,28 @@ PNG asset of a hand holding a clear acrylic sheet with a subtle frosted edge, ph
 Transparent PNG asset of a floating 3D chrome ribbon logo shape, elegantly twisted like liquid metal, with realistic specular highlights and soft internal reflections. Fully transparent background, native alpha channel, crisp edges around every curve, no background glow, no rectangular bounding artefacts, no drop shadow baked in. Minimal premium brand asset, centred, suitable for overlaying on video or web design.
 ```
 
+<a id="transparent-assets-13"></a>
+### 57. 純透明背景無陰影去背素材
+
+作者 [@KakiponzuX](https://x.com/KakiponzuX) · 5:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-13#transparent-assets-13)** · [原帖](https://x.com/KakiponzuX/status/2119979776651710778)
+
+生成置於純透明背景上的獨立主體素材，無地面陰影並具備乾淨的 Alpha 透明通道。
+
+<a href="https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-13#transparent-assets-13"><img src="https://media.apiko.app/prompts/seedream-5-5-prompts/transparent-assets-13.webp" width="480" alt="純透明背景無陰影去背素材 – Seedream 5.5"></a>
+
+**提示詞:**
+
+```text
+isolated on a fully transparent background, no background, no ground shadow, transparent PNG with alpha channel
+```
+
 <a id="illustration-characters"></a>
 ## 🎨 插畫與角色
 
 > 繪本、角色設定、分鏡、九宮格貼圖和公仔設計。 · 17 則
 
 <a id="illustration-characters-01"></a>
-### 54. 水粉繪本：雲海滑翔機工坊
+### 58. 水粉繪本：雲海滑翔機工坊
 
 作者 [@ByteDance Seed](https://seed.bytedance.com/en/seedream5_5) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-01#illustration-characters-01)** · [原帖](https://seed.bytedance.com/en/seedream5_5)
 
@@ -1119,7 +1191,7 @@ A fantasy picture-book illustration with delicate gouache textures, set in a clo
 ```
 
 <a id="illustration-characters-02"></a>
-### 55. 藍莓收藏角色設定板 BERRY CLUB
+### 59. 藍莓收藏角色設定板 BERRY CLUB
 
 作者 [@ByteDance Seed](https://seed.bytedance.com/en/seedream5_5) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-02#illustration-characters-02)** · [原帖](https://seed.bytedance.com/en/seedream5_5)
 
@@ -1132,7 +1204,7 @@ Design a vertical blueberry collectible-character board with sky-blue and cream 
 ```
 
 <a id="illustration-characters-03"></a>
-### 56. 撐彩虹傘的衍紙舞者
+### 60. 撐彩虹傘的衍紙舞者
 
 作者 [@yourPlugAI](https://x.com/yourPlugAI) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-03#illustration-characters-03)** · [原帖](https://x.com/yourPlugAI/status/2120176960999403776)
 
@@ -1149,7 +1221,7 @@ The background is a solid matte dark charcoal grey cardstock, featuring subtle o
 ```
 
 <a id="illustration-characters-04"></a>
-### 57. 漢服女醫的三視圖設定稿
+### 61. 漢服女醫的三視圖設定稿
 
 作者 [@oran_ge](https://x.com/oran_ge) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-04#illustration-characters-04)** · [原帖](https://x.com/oran_ge/status/2120037929615503812)
 
@@ -1162,7 +1234,7 @@ The background is a solid matte dark charcoal grey cardstock, featuring subtle o
 ```
 
 <a id="illustration-characters-05"></a>
-### 58. 帶色卡的動漫人設卡
+### 62. 帶色卡的動漫人設卡
 
 作者 [@oran_ge](https://x.com/oran_ge) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-05#illustration-characters-05)** · [原帖](https://x.com/oran_ge/status/2120037929615503812)
 
@@ -1175,7 +1247,7 @@ The background is a solid matte dark charcoal grey cardstock, featuring subtle o
 ```
 
 <a id="illustration-characters-06"></a>
-### 59. 標註景別的六格分鏡
+### 63. 標註景別的六格分鏡
 
 作者 [@oran_ge](https://x.com/oran_ge) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-06#illustration-characters-06)** · [原帖](https://x.com/oran_ge/status/2120037929615503812)
 
@@ -1188,7 +1260,7 @@ The background is a solid matte dark charcoal grey cardstock, featuring subtle o
 ```
 
 <a id="illustration-characters-07"></a>
-### 60. 同一時刻的村落內外雙格圖
+### 64. 同一時刻的村落內外雙格圖
 
 作者 [@oran_ge](https://x.com/oran_ge) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-07#illustration-characters-07)** · [原帖](https://x.com/oran_ge/status/2120037929615503812)
 
@@ -1201,7 +1273,7 @@ The background is a solid matte dark charcoal grey cardstock, featuring subtle o
 ```
 
 <a id="illustration-characters-08"></a>
-### 61. 鯨魚尾少女的九宮格貼圖
+### 65. 鯨魚尾少女的九宮格貼圖
 
 作者 [@oran_ge](https://x.com/oran_ge) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-08#illustration-characters-08)** · [原帖](https://x.com/oran_ge/status/2120037929615503812)
 
@@ -1214,7 +1286,7 @@ The background is a solid matte dark charcoal grey cardstock, featuring subtle o
 ```
 
 <a id="illustration-characters-09"></a>
-### 62. 毛氈質感的鯨魚尾少女公仔
+### 66. 毛氈質感的鯨魚尾少女公仔
 
 作者 [@oran_ge](https://x.com/oran_ge) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-09#illustration-characters-09)** · [原帖](https://x.com/oran_ge/status/2120037929615503812)
 
@@ -1227,7 +1299,7 @@ The background is a solid matte dark charcoal grey cardstock, featuring subtle o
 ```
 
 <a id="illustration-characters-10"></a>
-### 63. 石座上的老練騎士 3D 角色設定稿
+### 67. 石座上的老練騎士 3D 角色設定稿
 
 作者 [@ojigombadavid](https://x.com/ojigombadavid) · 3:4 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-10#illustration-characters-10)** · [原帖](https://x.com/ojigombadavid/status/2124813493144821979)
 
@@ -1259,7 +1331,7 @@ Sheet graphics: in the top-left corner, four vertical rounded pill-shaped color 
 ```
 
 <a id="illustration-characters-11"></a>
-### 64. 糖果世界裡的彩虹外星人與軟糖小怪
+### 68. 糖果世界裡的彩虹外星人與軟糖小怪
 
 作者 [@JasonHeatony7](https://x.com/JasonHeatony7) · 9:16 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-11#illustration-characters-11)** · [原帖](https://x.com/JasonHeatony7/status/2123508270409150550)
 
@@ -1272,7 +1344,7 @@ A vibrant, high-detail digital illustration featuring a cute, rainbow-colored al
 ```
 
 <a id="illustration-characters-12"></a>
-### 65. 定格動畫風：月夜秋林、哥德城堡與樹枝上的倉鴞
+### 69. 定格動畫風：月夜秋林、哥德城堡與樹枝上的倉鴞
 
 作者 [@heathergreen](https://x.com/heathergreen) · 3:2 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-12#illustration-characters-12)** · [原帖](https://x.com/heathergreen/status/2124488074713260248)
 
@@ -1285,7 +1357,7 @@ A detailed, high-fantasy digital stop-motion style illustration featuring a maje
 ```
 
 <a id="illustration-characters-13"></a>
-### 66. 戴條紋圍巾的水豚划船穿過發光蘑菇洞穴
+### 70. 戴條紋圍巾的水豚划船穿過發光蘑菇洞穴
 
 作者 [@heathergreen](https://x.com/heathergreen) · 3:2 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-13#illustration-characters-13)** · [原帖](https://x.com/heathergreen/status/2125575233457226095)
 
@@ -1298,7 +1370,7 @@ A whimsical, high-detail fantasy illustration featuring a cute, anthropomorphic 
 ```
 
 <a id="illustration-characters-14"></a>
-### 67. 複合媒材民俗風：夜林裡的貓頭鷹母子與玻璃珠花朵
+### 71. 複合媒材民俗風：夜林裡的貓頭鷹母子與玻璃珠花朵
 
 作者 [@heathergreen](https://x.com/heathergreen) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-14#illustration-characters-14)** · [原帖](https://x.com/heathergreen/status/2123868989411778801)
 
@@ -1311,7 +1383,7 @@ A whimsical, mixed-media style illustration featuring a dark, magical forest sce
 ```
 
 <a id="illustration-characters-15"></a>
-### 68. 參考角色持斧獨對黑霧怪潮的暗黑電影感寬畫幅
+### 72. 參考角色持斧獨對黑霧怪潮的暗黑電影感寬畫幅
 
 作者 [@edizkan_](https://x.com/edizkan_) · 16:9 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-15#illustration-characters-15)** · [原帖](https://x.com/edizkan_/status/2123836801706246391)
 
@@ -1334,7 +1406,7 @@ Aspect ratio 16:9
 ```
 
 <a id="illustration-characters-16"></a>
-### 69. 戴眼鏡的節慶水母點彩漫畫
+### 73. 戴眼鏡的節慶水母點彩漫畫
 
 作者 [@Shinebynous](https://x.com/Shinebynous) · 1:1 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-16#illustration-characters-16)** · [原帖](https://x.com/Shinebynous/status/2123418518762717435)
 
@@ -1347,7 +1419,7 @@ Spectacles festive jellyfish dot-art caricature
 ```
 
 <a id="illustration-characters-17"></a>
-### 70. 水粉手繪設定：拉角弓的蒙古族少女弓箭手
+### 74. 水粉手繪設定：拉角弓的蒙古族少女弓箭手
 
 作者 [@MayorKingAI](https://x.com/MayorKingAI) · 2:3 · **[▶ 在 APIKO 執行](https://apiko.app/zh-tw/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-17#illustration-characters-17)** · [原帖](https://x.com/MayorKingAI/status/2125204360309121239)
 

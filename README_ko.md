@@ -3,7 +3,7 @@
 <a href="https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedream-5.5-prompts"><img src="assets/banner.jpg" alt="Awesome Seedream 5.5 프롬프트" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-70_cases-111111)](README_ko.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-74_cases-111111)](README_ko.md#menu)
 [![Try Seedream 5.5 on APIKO](https://img.shields.io/badge/Try_Seedream_5.5-on_APIKO-4F46E5)](https://apiko.app/ko/models/seedream-5.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedream-5.5-prompts&utm_content=model_try)
 [![Seedream 5.5 API docs](https://img.shields.io/badge/Seedream_5.5-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/seedream-5.5/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedream-5.5-prompts&utm_content=docs)
 
@@ -20,7 +20,7 @@
 <a id="introduction"></a>
 ## 🌟 소개
 
-**Seedream 5.5 프롬프트: ByteDance Seed, BytePlus, 크리에이터 실사용 예시 70개와 결과 이미지. 사진, 포스터 글자, 투명 PNG, 캐릭터 일러스트까지.**
+**Seedream 5.5 프롬프트: ByteDance Seed, BytePlus, 크리에이터 실사용 예시 74개와 결과 이미지. 사진, 포스터 글자, 투명 PNG, 캐릭터 일러스트까지.**
 
 모든 Seedream 5.5 프롬프트에 모델이 만든 결과 이미지가 함께 있습니다. 그대로 복사하거나 플레이그라운드로 보내 세부만 바꿔 보세요.
 
@@ -82,7 +82,7 @@ done
 <a id="menu"></a>
 ## 📑 목차
 
-- [📷 사진](#photography) (30)
+- [📷 사진](#photography) (33)
   - [밤 바의 흰 고양이, 플래시와 프로비아 필름](#photography-01)
   - [창가 빛 속 아기를 안고 쉬는 아빠](#photography-02)
   - [남유럽 골목의 레몬색 벽과 보라색 문](#photography-03)
@@ -113,6 +113,9 @@ done
   - [빈티지 CCD 느낌의 유럽 구시가지 돌길 저녁 스냅](#photography-28)
   - [흐린 시골 비포장도로의 낡은 파란 픽업트럭에 기댄 여성 화보](#photography-29)
   - [역광 속 화려한 보헤미안 재킷과 비즈 귀걸이 야외 화보](#photography-30)
+  - [안뜰 카메라 위치 및 구도 비교 사진](#photography-31)
+  - [토성 고리 위 우주복 헬멧 너머의 키스](#photography-32)
+  - [이미 지나가 버린 내일의 사진](#photography-33)
 - [🔤 글자, 포스터, 디자인](#text-design) (11)
   - [문학 특집 신문 셰익스피어 크로니클](#text-design-01)
   - [거리 인쇄 주제의 그라피티 콜라주 포스터](#text-design-02)
@@ -125,7 +128,7 @@ done
   - [화면 녹화 앱 아이콘 10가지 스타일](#text-design-09)
   - [숏드라마 표지 '13층': 어두운 복도](#text-design-10)
   - [부푼 풍선 3D 글자 '夯爆了'](#text-design-11)
-- [🧩 투명 PNG와 편집](#transparent-assets) (12)
+- [🧩 투명 PNG와 편집](#transparent-assets) (13)
   - [달리는 소녀, 프레임마다 투명 레이어](#transparent-assets-01)
   - [투명 배경의 만화 스티커 두 세트](#transparent-assets-02)
   - [파란 털실로 감은 Seedream 5.5 글자](#transparent-assets-03)
@@ -138,6 +141,7 @@ done
   - [전신 스트리트웨어 누끼 소스](#transparent-assets-10)
   - [반투명 아크릴판을 든 손](#transparent-assets-11)
   - [오버레이용 크롬 리본 로고](#transparent-assets-12)
+  - [그림자 없는 깔끔한 투명 PNG 누끼 에셋](#transparent-assets-13)
 - [🎨 일러스트와 캐릭터](#illustration-characters) (17)
   - [과슈 그림책: 구름바다 글라이더 공방](#illustration-characters-01)
   - [블루베리 캐릭터 보드 BERRY CLUB](#illustration-characters-02)
@@ -162,7 +166,7 @@ done
 <a id="photography"></a>
 ## 📷 사진
 
-> 거리, 다큐, 인물, 폰 스냅으로 빛과 피부, 재질을 봅니다. · 30개
+> 거리, 다큐, 인물, 폰 스냅으로 빛과 피부, 재질을 봅니다. · 33개
 
 <a id="photography-01"></a>
 ### 1. 밤 바의 흰 고양이, 플래시와 프로비아 필름
@@ -781,13 +785,66 @@ No plastic skin, no excessive beauty filters, no artificial smoothness, no CGI, 
 Vertical 3:4 portrait composition.
 ```
 
+<a id="photography-31"></a>
+### 31. 안뜰 카메라 위치 및 구도 비교 사진
+
+작성자 [@FlyAIgh](https://x.com/FlyAIgh) · 4:5 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=photography-31#photography-31)** · [원본 게시물](https://x.com/FlyAIgh/status/2125341188349976836)
+
+단순 구도 키워드만 쓴 경우와 카메라 위치·전경 프레이밍을 구체적으로 지정한 안뜰 장면을 나란히 비교합니다.
+
+<a href="https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=photography-31#photography-31"><img src="https://media.apiko.app/prompts/seedream-5-5-prompts/photography-31.webp" width="320" alt="안뜰 카메라 위치 및 구도 비교 사진 – Seedream 5.5"></a>
+
+**프롬프트:**
+
+```text
+into an image prompt barely moved the camera. Writing where the camera sits did.
+
+Seedream 5.5 Pro, five scenes, two versions each. Left: the scene plus one composition term. Right: the same scene plus a sentence on where the camera is and what it shoots through.
+
+Courtyard.
+```
+
+<a id="photography-32"></a>
+### 32. 토성 고리 위 우주복 헬멧 너머의 키스
+
+작성자 [@ImageGardener](https://x.com/ImageGardener) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=photography-32#photography-32)** · [원본 게시물](https://x.com/ImageGardener/status/2123095034853564595)
+
+토성 상공에 떠 있는 두 우주비행사가 헬멧 너머로 입맞춤을 나누는 장면을 시네마틱 SF 화풍으로 비교합니다.
+
+<a href="https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=photography-32#photography-32"><img src="https://media.apiko.app/prompts/seedream-5-5-prompts/photography-32.webp" width="480" alt="토성 고리 위 우주복 헬멧 너머의 키스 – Seedream 5.5"></a>
+
+**프롬프트:**
+
+```text
+A kiss through two helmets above Saturn. Same prompt: three Seedream 5.5 outputs (A–C) and one Seedream 5.0 Pro. Prompt developed with ChatGPT Astra.
+
+Full prompt:
+```
+
+<a id="photography-33"></a>
+### 33. 이미 지나가 버린 내일의 사진
+
+작성자 [@FramezeroAI](https://x.com/FramezeroAI) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=photography-33#photography-33)** · [원본 게시물](https://x.com/FramezeroAI/status/2124155148243279997)
+
+내일이 찍힌 사진을 발견했지만 그 내일이 이미 일어나 버렸다는 시적 역설을 담은 분위기 있는 콘셉트 사진입니다.
+
+<a href="https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=photography-33#photography-33"><img src="https://media.apiko.app/prompts/seedream-5-5-prompts/photography-33.webp" width="480" alt="이미 지나가 버린 내일의 사진 – Seedream 5.5"></a>
+
+**프롬프트:**
+
+```text
+He found a photograph of tomorrow.
+
+But tomorrow had already happened.
+```
+
 <a id="text-design"></a>
 ## 🔤 글자, 포스터, 디자인
 
 > 신문, 인포그래픽, 표지, 라벨, 아이콘처럼 글자가 정확해야 하는 작업. · 11개
 
 <a id="text-design-01"></a>
-### 31. 문학 특집 신문 셰익스피어 크로니클
+### 34. 문학 특집 신문 셰익스피어 크로니클
 
 작성자 [@ByteDance Seed](https://seed.bytedance.com/en/seedream5_5) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=text-design-01#text-design-01)** · [원본 게시물](https://seed.bytedance.com/en/seedream5_5)
 
@@ -800,7 +857,7 @@ Design a landscape literary newspaper with the masthead “THE SHAKESPEARE CHRON
 ```
 
 <a id="text-design-02"></a>
-### 32. 거리 인쇄 주제의 그라피티 콜라주 포스터
+### 35. 거리 인쇄 주제의 그라피티 콜라주 포스터
 
 작성자 [@ByteDance Seed](https://seed.bytedance.com/en/seedream5_5) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=text-design-02#text-design-02)** · [원본 게시물](https://seed.bytedance.com/en/seedream5_5)
 
@@ -813,7 +870,7 @@ Create a graffiti collage poster about collaborative street printing, using lime
 ```
 
 <a id="text-design-03"></a>
-### 33. 인포그래픽 포스터 From Seed to Salad
+### 36. 인포그래픽 포스터 From Seed to Salad
 
 작성자 [@ByteDance Seed](https://seed.bytedance.com/en/seedream5_5) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=text-design-03#text-design-03)** · [원본 게시물](https://seed.bytedance.com/en/seedream5_5)
 
@@ -826,7 +883,7 @@ Create an illustrated infographic poster titled “FROM SEED TO SALAD” on warm
 ```
 
 <a id="text-design-04"></a>
-### 34. 중영 이중 언어 모르포나비 인포그래픽
+### 37. 중영 이중 언어 모르포나비 인포그래픽
 
 작성자 [@ByteDance Seed](https://seed.bytedance.com/en/seedream5_5) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=text-design-04#text-design-04)** · [원본 게시물](https://seed.bytedance.com/en/seedream5_5)
 
@@ -839,7 +896,7 @@ A horizontal natural-history infographic titled “蓝闪蝶：一只蝴蝶的�
 ```
 
 <a id="text-design-05"></a>
-### 35. 작은 글자가 빼곡한 잡지 표지
+### 38. 작은 글자가 빼곡한 잡지 표지
 
 작성자 [@Dheepanratnam](https://x.com/Dheepanratnam) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=text-design-05#text-design-05)** · [원본 게시물](https://x.com/Dheepanratnam/status/2119767938173387065)
 
@@ -852,7 +909,7 @@ Premium magazine cover design titled “THE FUTURE OF CREATIVE TOOLS”, with a 
 ```
 
 <a id="text-design-06"></a>
-### 36. 작은 글자가 있는 세럼 패키지 목업
+### 39. 작은 글자가 있는 세럼 패키지 목업
 
 작성자 [@Dheepanratnam](https://x.com/Dheepanratnam) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=text-design-06#text-design-06)** · [원본 게시물](https://x.com/Dheepanratnam/status/2119767938173387065)
 
@@ -865,7 +922,7 @@ Minimalist skincare packaging mock-up on a pale stone pedestal. A frosted-glass 
 ```
 
 <a id="text-design-07"></a>
-### 37. 스위스 스타일 공연 포스터 Night Signal
+### 40. 스위스 스타일 공연 포스터 Night Signal
 
 작성자 [@Dheepanratnam](https://x.com/Dheepanratnam) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=text-design-07#text-design-07)** · [원본 게시물](https://x.com/Dheepanratnam/status/2119767938173387065)
 
@@ -878,7 +935,7 @@ Bold gig poster for an underground electronic music night. Large headline reads 
 ```
 
 <a id="text-design-08"></a>
-### 38. 가상의 심해 장어 도감 페이지
+### 41. 가상의 심해 장어 도감 페이지
 
 작성자 [@ahmetmertugrul](https://x.com/ahmetmertugrul) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=text-design-08#text-design-08)** · [원본 게시물](https://x.com/ahmetmertugrul/status/2119915956365369596)
 
@@ -891,7 +948,7 @@ A vintage naturalist field-guide page, aged cream paper with foxing stains, docu
 ```
 
 <a id="text-design-09"></a>
-### 39. 화면 녹화 앱 아이콘 10가지 스타일
+### 42. 화면 녹화 앱 아이콘 10가지 스타일
 
 작성자 [@vista8](https://x.com/vista8) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=text-design-09#text-design-09)** · [원본 게시물](https://x.com/vista8/status/2120085580264714732)
 
@@ -904,7 +961,7 @@ A vintage naturalist field-guide page, aged cream paper with foxing stains, docu
 ```
 
 <a id="text-design-10"></a>
-### 40. 숏드라마 표지 '13층': 어두운 복도
+### 43. 숏드라마 표지 '13층': 어두운 복도
 
 작성자 [@oran_ge](https://x.com/oran_ge) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=text-design-10#text-design-10)** · [원본 게시물](https://x.com/oran_ge/status/2120037929615503812)
 
@@ -917,7 +974,7 @@ A vintage naturalist field-guide page, aged cream paper with foxing stains, docu
 ```
 
 <a id="text-design-11"></a>
-### 41. 부푼 풍선 3D 글자 '夯爆了'
+### 44. 부푼 풍선 3D 글자 '夯爆了'
 
 작성자 [@oran_ge](https://x.com/oran_ge) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=text-design-11#text-design-11)** · [원본 게시물](https://x.com/oran_ge/status/2120037929615503812)
 
@@ -932,10 +989,10 @@ A vintage naturalist field-guide page, aged cream paper with foxing stains, docu
 <a id="transparent-assets"></a>
 ## 🧩 투명 PNG와 편집
 
-> 네이티브 RGBA 출력: 스티커, 제품 누끼, 반투명 유리, 그리고 한 곳만 바꾸고 나머지는 그대로 두는 편집. · 12개
+> 네이티브 RGBA 출력: 스티커, 제품 누끼, 반투명 유리, 그리고 한 곳만 바꾸고 나머지는 그대로 두는 편집. · 13개
 
 <a id="transparent-assets-01"></a>
-### 42. 달리는 소녀, 프레임마다 투명 레이어
+### 45. 달리는 소녀, 프레임마다 투명 레이어
 
 작성자 [@ByteDance Seed](https://seed.bytedance.com/en/seedream5_5) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-01#transparent-assets-01)** · [원본 게시물](https://seed.bytedance.com/en/seedream5_5)
 
@@ -948,7 +1005,7 @@ Generate a sequence of images showing a girl running to the right, each on a sep
 ```
 
 <a id="transparent-assets-02"></a>
-### 43. 투명 배경의 만화 스티커 두 세트
+### 46. 투명 배경의 만화 스티커 두 세트
 
 작성자 [@ByteDance Seed](https://seed.bytedance.com/en/seedream5_5) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-02#transparent-assets-02)** · [원본 게시물](https://seed.bytedance.com/en/seedream5_5)
 
@@ -961,7 +1018,7 @@ Generate two sets of cartoon stickers: one featuring ocean elements and cartoon 
 ```
 
 <a id="transparent-assets-03"></a>
-### 44. 파란 털실로 감은 Seedream 5.5 글자
+### 47. 파란 털실로 감은 Seedream 5.5 글자
 
 작성자 [@ByteDance Seed](https://seed.bytedance.com/en/seedream5_5) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-03#transparent-assets-03)** · [원본 게시물](https://seed.bytedance.com/en/seedream5_5)
 
@@ -976,7 +1033,7 @@ Create “Seedream 5.5” inspired by the reference texture and style. Use round
 ```
 
 <a id="transparent-assets-04"></a>
-### 45. 봉제 캐릭터 넷, 각각 투명 PNG
+### 48. 봉제 캐릭터 넷, 각각 투명 PNG
 
 작성자 [@ByteDance Seed](https://seed.bytedance.com/en/seedream5_5) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-04#transparent-assets-04)** · [원본 게시물](https://seed.bytedance.com/en/seedream5_5)
 
@@ -989,7 +1046,7 @@ Create a playful blue plush 3D cartoon character with a rounded body, big eyes a
 ```
 
 <a id="transparent-assets-05"></a>
-### 46. 편집: 분홍 풍선껌 불기, 나머지 유지
+### 49. 편집: 분홍 풍선껌 불기, 나머지 유지
 
 작성자 [@BytePlus ModelArk](https://docs.byteplus.com/en/docs/ModelArk/seedream-5-5) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-05#transparent-assets-05)** · [원본 게시물](https://docs.byteplus.com/en/docs/ModelArk/seedream-5-5#multi-turn-editing-consistency)
 
@@ -1006,7 +1063,7 @@ Have the person blow a round, semi-transparent pink bubblegum bubble. Preserve t
 ```
 
 <a id="transparent-assets-06"></a>
-### 47. 음악 플레이어 UI가 있는 크리스마스 아크릴 스탠드
+### 50. 음악 플레이어 UI가 있는 크리스마스 아크릴 스탠드
 
 작성자 [@BytePlus ModelArk](https://docs.byteplus.com/en/docs/ModelArk/seedream-5-5) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-06#transparent-assets-06)** · [원본 게시물](https://docs.byteplus.com/en/docs/ModelArk/seedream-5-5#transparent-background)
 
@@ -1019,7 +1076,7 @@ A transparent acrylic standee with a Christmas theme, a rectangular outline, and
 ```
 
 <a id="transparent-assets-07"></a>
-### 48. 두 사진에서 스티커를 뽑아 투명 시트로
+### 51. 두 사진에서 스티커를 뽑아 투명 시트로
 
 작성자 [@BytePlus ModelArk](https://docs.byteplus.com/en/docs/ModelArk/seedream-5-5) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-07#transparent-assets-07)** · [원본 게시물](https://docs.byteplus.com/en/docs/ModelArk/seedream-5-5#transparent-background)
 
@@ -1036,7 +1093,7 @@ Extract the sticker elements from Image 1 and Image 2 separately, then place all
 ```
 
 <a id="transparent-assets-08"></a>
-### 49. 반투명 유리 해파리 램프
+### 52. 반투명 유리 해파리 램프
 
 작성자 [@ahmetmertugrul](https://x.com/ahmetmertugrul) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-08#transparent-assets-08)** · [원본 게시물](https://x.com/ahmetmertugrul/status/2119920477535719739)
 
@@ -1049,7 +1106,7 @@ Transparent background, PNG with alpha channel. A hand-blown glass jellyfish lam
 ```
 
 <a id="transparent-assets-09"></a>
-### 50. 호박색 향수병 투명 소스
+### 53. 호박색 향수병 투명 소스
 
 작성자 [@Dheepanratnam](https://x.com/Dheepanratnam) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-09#transparent-assets-09)** · [원본 게시물](https://x.com/Dheepanratnam/status/2119775195573481859)
 
@@ -1062,7 +1119,7 @@ Studio product asset of a translucent amber glass perfume bottle with a brushed-
 ```
 
 <a id="transparent-assets-10"></a>
-### 51. 전신 스트리트웨어 누끼 소스
+### 54. 전신 스트리트웨어 누끼 소스
 
 작성자 [@Dheepanratnam](https://x.com/Dheepanratnam) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-10#transparent-assets-10)** · [원본 게시물](https://x.com/Dheepanratnam/status/2119775195573481859)
 
@@ -1075,7 +1132,7 @@ Full-body cut-out asset of a stylish young Black male streetwear model wearing a
 ```
 
 <a id="transparent-assets-11"></a>
-### 52. 반투명 아크릴판을 든 손
+### 55. 반투명 아크릴판을 든 손
 
 작성자 [@Dheepanratnam](https://x.com/Dheepanratnam) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-11#transparent-assets-11)** · [원본 게시물](https://x.com/Dheepanratnam/status/2119775195573481859)
 
@@ -1088,7 +1145,7 @@ PNG asset of a hand holding a clear acrylic sheet with a subtle frosted edge, ph
 ```
 
 <a id="transparent-assets-12"></a>
-### 53. 오버레이용 크롬 리본 로고
+### 56. 오버레이용 크롬 리본 로고
 
 작성자 [@Dheepanratnam](https://x.com/Dheepanratnam) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-12#transparent-assets-12)** · [원본 게시물](https://x.com/Dheepanratnam/status/2119775195573481859)
 
@@ -1100,13 +1157,28 @@ PNG asset of a hand holding a clear acrylic sheet with a subtle frosted edge, ph
 Transparent PNG asset of a floating 3D chrome ribbon logo shape, elegantly twisted like liquid metal, with realistic specular highlights and soft internal reflections. Fully transparent background, native alpha channel, crisp edges around every curve, no background glow, no rectangular bounding artefacts, no drop shadow baked in. Minimal premium brand asset, centred, suitable for overlaying on video or web design.
 ```
 
+<a id="transparent-assets-13"></a>
+### 57. 그림자 없는 깔끔한 투명 PNG 누끼 에셋
+
+작성자 [@KakiponzuX](https://x.com/KakiponzuX) · 5:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-13#transparent-assets-13)** · [원본 게시물](https://x.com/KakiponzuX/status/2119979776651710778)
+
+배경과 바닥 그림자 없이 깔끔한 알파 채널을 갖춘 완전 투명 배경의 단독 피사체를 생성합니다.
+
+<a href="https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-13#transparent-assets-13"><img src="https://media.apiko.app/prompts/seedream-5-5-prompts/transparent-assets-13.webp" width="480" alt="그림자 없는 깔끔한 투명 PNG 누끼 에셋 – Seedream 5.5"></a>
+
+**프롬프트:**
+
+```text
+isolated on a fully transparent background, no background, no ground shadow, transparent PNG with alpha channel
+```
+
 <a id="illustration-characters"></a>
 ## 🎨 일러스트와 캐릭터
 
 > 그림책, 캐릭터 시트, 스토리보드, 3×3 밈 시트, 피규어 디자인. · 17개
 
 <a id="illustration-characters-01"></a>
-### 54. 과슈 그림책: 구름바다 글라이더 공방
+### 58. 과슈 그림책: 구름바다 글라이더 공방
 
 작성자 [@ByteDance Seed](https://seed.bytedance.com/en/seedream5_5) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-01#illustration-characters-01)** · [원본 게시물](https://seed.bytedance.com/en/seedream5_5)
 
@@ -1119,7 +1191,7 @@ A fantasy picture-book illustration with delicate gouache textures, set in a clo
 ```
 
 <a id="illustration-characters-02"></a>
-### 55. 블루베리 캐릭터 보드 BERRY CLUB
+### 59. 블루베리 캐릭터 보드 BERRY CLUB
 
 작성자 [@ByteDance Seed](https://seed.bytedance.com/en/seedream5_5) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-02#illustration-characters-02)** · [원본 게시물](https://seed.bytedance.com/en/seedream5_5)
 
@@ -1132,7 +1204,7 @@ Design a vertical blueberry collectible-character board with sky-blue and cream 
 ```
 
 <a id="illustration-characters-03"></a>
-### 56. 무지개 우산을 든 페이퍼 퀼링 무용수
+### 60. 무지개 우산을 든 페이퍼 퀼링 무용수
 
 작성자 [@yourPlugAI](https://x.com/yourPlugAI) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-03#illustration-characters-03)** · [원본 게시물](https://x.com/yourPlugAI/status/2120176960999403776)
 
@@ -1149,7 +1221,7 @@ The background is a solid matte dark charcoal grey cardstock, featuring subtle o
 ```
 
 <a id="illustration-characters-04"></a>
-### 57. 한푸 차림 여의사 턴어라운드 시트
+### 61. 한푸 차림 여의사 턴어라운드 시트
 
 작성자 [@oran_ge](https://x.com/oran_ge) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-04#illustration-characters-04)** · [원본 게시물](https://x.com/oran_ge/status/2120037929615503812)
 
@@ -1162,7 +1234,7 @@ The background is a solid matte dark charcoal grey cardstock, featuring subtle o
 ```
 
 <a id="illustration-characters-05"></a>
-### 58. 컬러 팔레트가 있는 애니 캐릭터 카드
+### 62. 컬러 팔레트가 있는 애니 캐릭터 카드
 
 작성자 [@oran_ge](https://x.com/oran_ge) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-05#illustration-characters-05)** · [원본 게시물](https://x.com/oran_ge/status/2120037929615503812)
 
@@ -1175,7 +1247,7 @@ The background is a solid matte dark charcoal grey cardstock, featuring subtle o
 ```
 
 <a id="illustration-characters-06"></a>
-### 59. 샷 크기를 적은 6컷 스토리보드
+### 63. 샷 크기를 적은 6컷 스토리보드
 
 작성자 [@oran_ge](https://x.com/oran_ge) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-06#illustration-characters-06)** · [원본 게시물](https://x.com/oran_ge/status/2120037929615503812)
 
@@ -1188,7 +1260,7 @@ The background is a solid matte dark charcoal grey cardstock, featuring subtle o
 ```
 
 <a id="illustration-characters-07"></a>
-### 60. 같은 시각 마을 안팎 2컷
+### 64. 같은 시각 마을 안팎 2컷
 
 작성자 [@oran_ge](https://x.com/oran_ge) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-07#illustration-characters-07)** · [원본 게시물](https://x.com/oran_ge/status/2120037929615503812)
 
@@ -1201,7 +1273,7 @@ The background is a solid matte dark charcoal grey cardstock, featuring subtle o
 ```
 
 <a id="illustration-characters-08"></a>
-### 61. 고래꼬리 소녀 3×3 밈 시트
+### 65. 고래꼬리 소녀 3×3 밈 시트
 
 작성자 [@oran_ge](https://x.com/oran_ge) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-08#illustration-characters-08)** · [원본 게시물](https://x.com/oran_ge/status/2120037929615503812)
 
@@ -1214,7 +1286,7 @@ The background is a solid matte dark charcoal grey cardstock, featuring subtle o
 ```
 
 <a id="illustration-characters-09"></a>
-### 62. 펠트 질감 고래꼬리 소녀 피규어
+### 66. 펠트 질감 고래꼬리 소녀 피규어
 
 작성자 [@oran_ge](https://x.com/oran_ge) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-09#illustration-characters-09)** · [원본 게시물](https://x.com/oran_ge/status/2120037929615503812)
 
@@ -1227,7 +1299,7 @@ The background is a solid matte dark charcoal grey cardstock, featuring subtle o
 ```
 
 <a id="illustration-characters-10"></a>
-### 63. 석조 왕좌에 기댄 중년 기사 3D 캐릭터 시트
+### 67. 석조 왕좌에 기댄 중년 기사 3D 캐릭터 시트
 
 작성자 [@ojigombadavid](https://x.com/ojigombadavid) · 3:4 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-10#illustration-characters-10)** · [원본 게시물](https://x.com/ojigombadavid/status/2124813493144821979)
 
@@ -1259,7 +1331,7 @@ Sheet graphics: in the top-left corner, four vertical rounded pill-shaped color 
 ```
 
 <a id="illustration-characters-11"></a>
-### 64. 사탕 세계 속 무지개빛 외계인과 젤리 생물들
+### 68. 사탕 세계 속 무지개빛 외계인과 젤리 생물들
 
 작성자 [@JasonHeatony7](https://x.com/JasonHeatony7) · 9:16 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-11#illustration-characters-11)** · [원본 게시물](https://x.com/JasonHeatony7/status/2123508270409150550)
 
@@ -1272,7 +1344,7 @@ A vibrant, high-detail digital illustration featuring a cute, rainbow-colored al
 ```
 
 <a id="illustration-characters-12"></a>
-### 65. 스톱모션 스타일의 보름달 뜬 가을 숲과 가면올빼미
+### 69. 스톱모션 스타일의 보름달 뜬 가을 숲과 가면올빼미
 
 작성자 [@heathergreen](https://x.com/heathergreen) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-12#illustration-characters-12)** · [원본 게시물](https://x.com/heathergreen/status/2124488074713260248)
 
@@ -1285,7 +1357,7 @@ A detailed, high-fantasy digital stop-motion style illustration featuring a maje
 ```
 
 <a id="illustration-characters-13"></a>
-### 66. 줄무늬 목도리를 두르고 빛나는 버섯 동굴을 지나는 카피바라
+### 70. 줄무늬 목도리를 두르고 빛나는 버섯 동굴을 지나는 카피바라
 
 작성자 [@heathergreen](https://x.com/heathergreen) · 3:2 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-13#illustration-characters-13)** · [원본 게시물](https://x.com/heathergreen/status/2125575233457226095)
 
@@ -1298,7 +1370,7 @@ A whimsical, high-detail fantasy illustration featuring a cute, anthropomorphic 
 ```
 
 <a id="illustration-characters-14"></a>
-### 67. 유리구슬 꽃과 올빼미 가족이 있는 믹스미디어 밤숲
+### 71. 유리구슬 꽃과 올빼미 가족이 있는 믹스미디어 밤숲
 
 작성자 [@heathergreen](https://x.com/heathergreen) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-14#illustration-characters-14)** · [원본 게시물](https://x.com/heathergreen/status/2123868989411778801)
 
@@ -1311,7 +1383,7 @@ A whimsical, mixed-media style illustration featuring a dark, magical forest sce
 ```
 
 <a id="illustration-characters-15"></a>
-### 68. 어둠 속 괴물 떼와 맞선 참고 캐릭터의 시네마틱 와이드 컷
+### 72. 어둠 속 괴물 떼와 맞선 참고 캐릭터의 시네마틱 와이드 컷
 
 작성자 [@edizkan_](https://x.com/edizkan_) · 16:9 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-15#illustration-characters-15)** · [원본 게시물](https://x.com/edizkan_/status/2123836801706246391)
 
@@ -1334,7 +1406,7 @@ Aspect ratio 16:9
 ```
 
 <a id="illustration-characters-16"></a>
-### 69. 안경을 쓴 축제 분위기의 점묘화 해파리 캐리커처
+### 73. 안경을 쓴 축제 분위기의 점묘화 해파리 캐리커처
 
 작성자 [@Shinebynous](https://x.com/Shinebynous) · 1:1 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-16#illustration-characters-16)** · [원본 게시물](https://x.com/Shinebynous/status/2123418518762717435)
 
@@ -1347,7 +1419,7 @@ Spectacles festive jellyfish dot-art caricature
 ```
 
 <a id="illustration-characters-17"></a>
-### 70. 과슈 화풍의 몽골 소녀 궁수 전신 캐릭터 디자인
+### 74. 과슈 화풍의 몽골 소녀 궁수 전신 캐릭터 디자인
 
 작성자 [@MayorKingAI](https://x.com/MayorKingAI) · 2:3 · **[▶ APIKO에서 실행](https://apiko.app/ko/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-17#illustration-characters-17)** · [원본 게시물](https://x.com/MayorKingAI/status/2125204360309121239)
 

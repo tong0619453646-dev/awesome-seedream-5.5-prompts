@@ -12,7 +12,7 @@
    "transparent-assets",
    "illustration-characters"
   ],
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-09",
   "cover": "/imgs/prompts/seedream-5-5-prompts.jpg"
  },
  "featured": [
@@ -5043,6 +5043,290 @@
       "キャラクターシート",
       "イラスト",
       "参照画像"
+     ]
+    }
+   }
+  },
+  {
+   "id": "transparent-assets-13",
+   "category": "transparent-assets",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "transparent-assets-13.webp"
+    ],
+    "poster": "transparent-assets-13-sm.webp",
+    "width": 1252,
+    "height": 974
+   },
+   "ratio": "5:4",
+   "author": {
+    "name": "KakiponzuX",
+    "url": "https://x.com/KakiponzuX"
+   },
+   "sourceUrl": "https://x.com/KakiponzuX/status/2119979776651710778",
+   "needsReference": false,
+   "preview": "isolated on a fully transparent background, no background, no ground shadow, transparent PNG with alpha channel",
+   "complete": true,
+   "prompt": "isolated on a fully transparent background, no background, no ground shadow, transparent PNG with alpha channel",
+   "text": {
+    "en": {
+     "title": "Clean transparent PNG asset cutout",
+     "summary": "Generates an isolated subject on a pure transparent background with no ground shadow and a clean alpha channel.",
+     "tags": [
+      "Transparent PNG",
+      "Asset cutout",
+      "No background"
+     ]
+    },
+    "zh": {
+     "title": "纯透明背景无阴影抠图素材",
+     "summary": "生成置于纯透明背景上的独立主体素材，无地面阴影并带有干净的 Alpha 透明通道。",
+     "tags": [
+      "透明背景",
+      "素材抠图",
+      "免扣素材"
+     ]
+    },
+    "zh-TW": {
+     "title": "純透明背景無陰影去背素材",
+     "summary": "生成置於純透明背景上的獨立主體素材，無地面陰影並具備乾淨的 Alpha 透明通道。",
+     "tags": [
+      "透明背景",
+      "素材去背",
+      "免去背"
+     ]
+    },
+    "ko": {
+     "title": "그림자 없는 깔끔한 투명 PNG 누끼 에셋",
+     "summary": "배경과 바닥 그림자 없이 깔끔한 알파 채널을 갖춘 완전 투명 배경의 단독 피사체를 생성합니다.",
+     "tags": [
+      "투명 배경",
+      "누끼 에셋",
+      "PNG"
+     ]
+    },
+    "ja": {
+     "title": "影なしのクリーンな透過 PNG 切り抜き素材",
+     "summary": "背景や地面の影をなくし、きれいなアルファチャンネル付きの完全透過背景で独立した素材を生成します。",
+     "tags": [
+      "透過 PNG",
+      "切り抜き素材",
+      "背景なし"
+     ]
+    }
+   }
+  },
+  {
+   "id": "photography-31",
+   "category": "photography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "photography-31.webp"
+    ],
+    "poster": "photography-31-sm.webp",
+    "width": 1393,
+    "height": 1600
+   },
+   "ratio": "4:5",
+   "author": {
+    "name": "FlyAIgh",
+    "url": "https://x.com/FlyAIgh"
+   },
+   "sourceUrl": "https://x.com/FlyAIgh/status/2125341188349976836",
+   "needsReference": false,
+   "preview": "into an image prompt barely moved the camera. Writing where the camera sits did.\n\nSeedream 5.5 Pro, five scenes, two versions each. Left: the scene plus one composition term. Right: the same scene plus a sentence on where the camera is and what it shoots through.\n\nCourtyard.",
+   "complete": true,
+   "prompt": "into an image prompt barely moved the camera. Writing where the camera sits did.\n\nSeedream 5.5 Pro, five scenes, two versions each. Left: the scene plus one composition term. Right: the same scene plus a sentence on where the camera is and what it shoots through.\n\nCourtyard.",
+   "text": {
+    "en": {
+     "title": "Courtyard camera-placement comparison shot",
+     "summary": "Compares a minimal composition-term courtyard prompt against one specifying exact camera placement and foreground framing.",
+     "tags": [
+      "Photography",
+      "Composition",
+      "Comparison"
+     ]
+    },
+    "zh": {
+     "title": "庭院机位与前景构图对比摄影",
+     "summary": "对比仅用构图词与明确写出机位及前景遮挡的庭院场景，展现镜头位置描述对画面的控制力。",
+     "tags": [
+      "摄影",
+      "构图对比",
+      "机位控制"
+     ]
+    },
+    "zh-TW": {
+     "title": "庭院機位與前景構圖對比攝影",
+     "summary": "對比僅用構圖詞與明確寫出機位及前景遮擋的庭院場景，展現鏡頭位置描述對畫面的控制力。",
+     "tags": [
+      "攝影",
+      "構圖對比",
+      "機位控制"
+     ]
+    },
+    "ko": {
+     "title": "안뜰 카메라 위치 및 구도 비교 사진",
+     "summary": "단순 구도 키워드만 쓴 경우와 카메라 위치·전경 프레이밍을 구체적으로 지정한 안뜰 장면을 나란히 비교합니다.",
+     "tags": [
+      "사진",
+      "구도 비교",
+      "카메라 위치"
+     ]
+    },
+    "ja": {
+     "title": "中庭のカメラ位置と構図の比較ショット",
+     "summary": "構図用語だけの指示とカメラの設置位置・前景越しを指定した指示で、中庭シーンのカメラワークを比較します。",
+     "tags": [
+      "写真",
+      "構図比較",
+      "カメラワーク"
+     ]
+    }
+   }
+  },
+  {
+   "id": "photography-32",
+   "category": "photography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "photography-32.webp"
+    ],
+    "poster": "photography-32-sm.webp",
+    "width": 1600,
+    "height": 906
+   },
+   "ratio": "16:9",
+   "author": {
+    "name": "ImageGardener",
+    "url": "https://x.com/ImageGardener"
+   },
+   "sourceUrl": "https://x.com/ImageGardener/status/2123095034853564595",
+   "needsReference": false,
+   "preview": "A kiss through two helmets above Saturn. Same prompt: three Seedream 5.5 outputs (A–C) and one Seedream 5.0 Pro. Prompt developed with ChatGPT Astra.\n\nFull prompt:",
+   "complete": true,
+   "prompt": "A kiss through two helmets above Saturn. Same prompt: three Seedream 5.5 outputs (A–C) and one Seedream 5.0 Pro. Prompt developed with ChatGPT Astra.\n\nFull prompt:",
+   "text": {
+    "en": {
+     "title": "Astronauts kissing above Saturn's rings",
+     "summary": "Sci-fi cinematic comparison featuring two space-helmeted figures sharing a kiss suspended above Saturn.",
+     "tags": [
+      "Sci-fi",
+      "Cinematic",
+      "Space"
+     ]
+    },
+    "zh": {
+     "title": "土星光环上空隔着头盔的太空之吻",
+     "summary": "以多组模型对比呈现两名宇航员悬浮于土星上方、隔着头盔相吻的科幻电影感画面。",
+     "tags": [
+      "科幻",
+      "电影感",
+      "太空"
+     ]
+    },
+    "zh-TW": {
+     "title": "土星光環上空隔著頭盔的太空之吻",
+     "summary": "以多組模型對比呈現兩名太空人懸浮於土星上方、隔著頭盔相吻的科幻電影感畫面。",
+     "tags": [
+      "科幻",
+      "電影感",
+      "太空"
+     ]
+    },
+    "ko": {
+     "title": "토성 고리 위 우주복 헬멧 너머의 키스",
+     "summary": "토성 상공에 떠 있는 두 우주비행사가 헬멧 너머로 입맞춤을 나누는 장면을 시네마틱 SF 화풍으로 비교합니다.",
+     "tags": [
+      "SF",
+      "시네마틱",
+      "우주"
+     ]
+    },
+    "ja": {
+     "title": "土星の上空、ヘルメット越しの宇宙のキス",
+     "summary": "土星の上空で2人の宇宙飛行士がヘルメット越しに口づけを交わす、シネマティックな SF 比較シーンです。",
+     "tags": [
+      "SF",
+      "シネマティック",
+      "宇宙"
+     ]
+    }
+   }
+  },
+  {
+   "id": "photography-33",
+   "category": "photography",
+   "kind": "prompt",
+   "media": {
+    "type": "image",
+    "files": [
+     "photography-33.webp"
+    ],
+    "poster": "photography-33-sm.webp",
+    "width": 1600,
+    "height": 900
+   },
+   "ratio": "16:9",
+   "author": {
+    "name": "FramezeroAI",
+    "url": "https://x.com/FramezeroAI"
+   },
+   "sourceUrl": "https://x.com/FramezeroAI/status/2124155148243279997",
+   "needsReference": false,
+   "preview": "He found a photograph of tomorrow.\n\nBut tomorrow had already happened.",
+   "complete": true,
+   "prompt": "He found a photograph of tomorrow.\n\nBut tomorrow had already happened.",
+   "text": {
+    "en": {
+     "title": "A photograph of tomorrow already passed",
+     "summary": "Conceptual atmospheric photography built around the poetic paradox of finding a photo from tomorrow after it already happened.",
+     "tags": [
+      "Photography",
+      "Conceptual",
+      "Atmospheric"
+     ]
+    },
+    "zh": {
+     "title": "早已发生的“明日照片”叙事摄影",
+     "summary": "围绕“发现明日照片却早已发生”的诗意悖论，营造富有故事张力的氛围感概念摄影。",
+     "tags": [
+      "摄影",
+      "概念叙事",
+      "氛围感"
+     ]
+    },
+    "zh-TW": {
+     "title": "早已發生的「明日照片」敘事攝影",
+     "summary": "圍繞「發現明日照片卻早已發生」的詩意悖論，營造富有故事張力的氛圍感概念攝影。",
+     "tags": [
+      "攝影",
+      "概念敘事",
+      "氛圍感"
+     ]
+    },
+    "ko": {
+     "title": "이미 지나가 버린 내일의 사진",
+     "summary": "내일이 찍힌 사진을 발견했지만 그 내일이 이미 일어나 버렸다는 시적 역설을 담은 분위기 있는 콘셉트 사진입니다.",
+     "tags": [
+      "사진",
+      "콘셉트",
+      "서사"
+     ]
+    },
+    "ja": {
+     "title": "すでに起きてしまった「明日の写真」",
+     "summary": "明日の写真を見つけたときにはすでにそれが起きていた、という詩的な逆説を描く雰囲気豊かなコンセプト写真です。",
+     "tags": [
+      "写真",
+      "コンセプト",
+      "ストーリー"
      ]
     }
    }

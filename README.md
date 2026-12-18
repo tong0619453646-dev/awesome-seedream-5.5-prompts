@@ -3,7 +3,7 @@
 <a href="https://apiko.app/seedream-5-5-prompts?utm_source=github&utm_medium=banner&utm_campaign=awesome-seedream-5.5-prompts"><img src="assets/banner.jpg" alt="Awesome Seedream 5.5 Prompts" width="100%"></a>
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey)](LICENSE)
-[![Prompts](https://img.shields.io/badge/Prompts-74_cases-111111)](README.md#menu)
+[![Prompts](https://img.shields.io/badge/Prompts-75_cases-111111)](README.md#menu)
 [![Try Seedream 5.5 on APIKO](https://img.shields.io/badge/Try_Seedream_5.5-on_APIKO-4F46E5)](https://apiko.app/models/seedream-5.5?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedream-5.5-prompts&utm_content=model_try)
 [![Seedream 5.5 API docs](https://img.shields.io/badge/Seedream_5.5-API_docs-111111)](https://apiko.app/docs/api-manual/image-series/seedream-5.5/images?utm_source=github&utm_medium=badge&utm_campaign=awesome-seedream-5.5-prompts&utm_content=docs)
 
@@ -11,7 +11,6 @@
 [![🇨🇳 简体中文](https://img.shields.io/badge/%F0%9F%87%A8%F0%9F%87%B3_%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](README_zh-CN.md)
 [![🇹🇼 繁體中文](https://img.shields.io/badge/%F0%9F%87%B9%F0%9F%87%BC_%E7%B9%81%E9%AB%94%E4%B8%AD%E6%96%87-%E6%9F%A5%E7%9C%8B-4F46E5)](README_zh-TW.md)
 [![🇰🇷 한국어](https://img.shields.io/badge/%F0%9F%87%B0%F0%9F%87%B7_%ED%95%9C%EA%B5%AD%EC%96%B4-%EB%B3%B4%EA%B8%B0-4F46E5)](README_ko.md)
-[![🇯🇵 日本語](https://img.shields.io/badge/%F0%9F%87%AF%F0%9F%87%B5_%E6%97%A5%E6%9C%AC%E8%AA%9E-%E8%A6%8B%E3%82%8B-4F46E5)](README_ja.md)
 
 </div>
 
@@ -20,7 +19,7 @@
 <a id="introduction"></a>
 ## 🌟 Introduction
 
-**Seedream 5.5 prompts: 74 examples with the images they made, from ByteDance Seed, BytePlus and creators: photos, posters, transparent PNGs, characters.**
+**Seedream 5.5 prompts: 75 examples with the images they made, from ByteDance Seed, BytePlus and creators: photos, posters, transparent PNGs, characters.**
 
 Seedream 5.5 prompts that each come with the image the model made from them. Copy one, or send it to the playground and change the details.
 
@@ -82,7 +81,7 @@ Four structures that recur in the prompts on this page.
 <a id="menu"></a>
 ## 📑 Menu
 
-- [📷 Photography](#photography) (33)
+- [• Photography](#photography) (33)
   - [White cat in a night bar, flash and Provia film](#photography-01)
   - [Father napping with his baby in window light](#photography-02)
   - [Lemon wall and purple door on a southern European corner](#photography-03)
@@ -116,7 +115,7 @@ Four structures that recur in the prompts on this page.
   - [Courtyard camera-placement comparison shot](#photography-31)
   - [Astronauts kissing above Saturn's rings](#photography-32)
   - [A photograph of tomorrow already passed](#photography-33)
-- [🔤 Text, posters and design](#text-design) (11)
+- [• Text, posters and design](#text-design) (11)
   - [Newspaper page "The Shakespeare Chronicle"](#text-design-01)
   - [Graffiti collage poster about street printing](#text-design-02)
   - [Infographic poster "From Seed to Salad"](#text-design-03)
@@ -128,7 +127,7 @@ Four structures that recur in the prompts on this page.
   - [Ten icon styles for a screen-recording app](#text-design-09)
   - [Short-drama cover "第13层" in a dark hallway](#text-design-10)
   - [Inflated 3D lettering "夯爆了"](#text-design-11)
-- [🧩 Transparent PNGs and edits](#transparent-assets) (13)
+- [• Transparent PNGs and edits](#transparent-assets) (14)
   - [Running girl, one transparent layer per frame](#transparent-assets-01)
   - [Two cartoon sticker sets on a transparent background](#transparent-assets-02)
   - ["Seedream 5.5" in blue yarn lettering](#transparent-assets-03)
@@ -142,7 +141,8 @@ Four structures that recur in the prompts on this page.
   - [Hand holding a frosted acrylic sheet](#transparent-assets-11)
   - [Chrome ribbon logo shape for overlays](#transparent-assets-12)
   - [Clean transparent PNG asset cutout](#transparent-assets-13)
-- [🎨 Illustration and characters](#illustration-characters) (17)
+  - [Crystal Butterfly Glow Portrait Retouch](#transparent-assets-14)
+- [• Illustration and characters](#illustration-characters) (17)
   - [Gouache picture book: a cloud-sea glider workshop](#illustration-characters-01)
   - ["Berry Club" blueberry character board](#illustration-characters-02)
   - [Paper-quilling dancer with a rainbow umbrella](#illustration-characters-03)
@@ -164,7 +164,7 @@ Four structures that recur in the prompts on this page.
 - [🔗 Related](#related)
 
 <a id="photography"></a>
-## 📷 Photography
+## • Photography
 
 > Street, documentary, portrait and phone-snapshot prompts that test light, skin and materials. · 33 cases
 
@@ -839,7 +839,7 @@ But tomorrow had already happened.
 ```
 
 <a id="text-design"></a>
-## 🔤 Text, posters and design
+## • Text, posters and design
 
 > Newspapers, infographics, covers, labels and icons where the words have to come out right. · 11 cases
 
@@ -987,9 +987,9 @@ by [@oran_ge](https://x.com/oran_ge) · 3:4 · **[▶ Run on APIKO](https://apik
 ```
 
 <a id="transparent-assets"></a>
-## 🧩 Transparent PNGs and edits
+## • Transparent PNGs and edits
 
-> Native RGBA output: stickers, product cut-outs, semi-transparent glass, plus edits that keep the rest of the image. · 13 cases
+> Native RGBA output: stickers, product cut-outs, semi-transparent glass, plus edits that keep the rest of the image. · 14 cases
 
 <a id="transparent-assets-01"></a>
 ### 45. Running girl, one transparent layer per frame
@@ -1172,13 +1172,68 @@ Generates an isolated subject on a pure transparent background with no ground sh
 isolated on a fully transparent background, no background, no ground shadow, transparent PNG with alpha channel
 ```
 
+<a id="transparent-assets-14"></a>
+### 58. Crystal Butterfly Glow Portrait Retouch
+
+by [@haruuraeadss](https://x.com/haruuraeadss) · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-14#transparent-assets-14)** · [Original post](https://x.com/haruuraeadss/status/2075035201391255593)
+
+Preserves a pastel anime girl's profile and wisteria backdrop while transforming the butterfly into a jewel-like luminous creature with soft light trails.
+
+<a href="https://apiko.app/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=transparent-assets-14#transparent-assets-14"><img src="https://media.apiko.app/prompts/seedream-5-5-prompts/transparent-assets-14.webp" width="320" alt="Crystal Butterfly Glow Portrait Retouch – Seedream 5.5"></a>
+
+**Prompt:**
+
+```text
+① 左上の蝶
+
+元画像より、蝶が少しだけ変化しています。
+
+羽の発光が強くなった
+紫〜ラベンダーの透明感が増えた
+輪郭が少しはっきりした
+宝石っぽい光が追加された
+
+② 少女の頬まわり
+
+少女の頬に、小さな光の粒が追加されています。
+
+頬の前にキラキラした点光
+蝶から流れてきたような光の軌跡
+肌のハイライトが少し増加
+
+③ 全体の光の入り方
+
+画像全体が少し明るく、柔らかくなっています。
+
+左上からの光がやや強い
+全体が少し白っぽい
+コントラストが少し弱くなった
+ふんわり感が増えた
+
+プロンプト
+
+元画像の構図、人物の横顔、顔の輪郭、髪型、花飾り、白いドレス、藤の花の背景、全体の淡いピンクとラベンダーの幻想的な雰囲気はそのまま維持してください。
+
+局所的に、少女の視線の先にいる紫の蝶を、より美しく印象的な「光をまとった宝石のような蝶」に変更してください。蝶の羽は透明感のある紫、水晶、ラベンダー、淡いピンクのグラデーションで、細かな発光粒子と繊細な羽脈を持たせてください。
+
+蝶から少女の瞳へ向かって、細い光の粒子と柔らかな魔法の軌跡を追加してください。光は強すぎず、白飛びさせず、既存の明るく儚い花園の空気感に自然に溶け込ませてください。
+
+少女の紫色の瞳には、蝶の光が小さく反射しているような宝石風のハイライトを少しだけ追加してください。瞳の形、顔立ち、表情、年齢感は変えないでください。
+
+前髪の一部にも、蝶の淡い紫光がわずかに反射しているようにしてください。ただし髪色全体は変えず、ピンクブロンドの柔らかさを維持してください。
+
+全体は高品質な日本アニメイラスト、幻想的、透明感、春の花園、上品、繊細、儚い美しさ。過度な発光、派手な魔法陣、強いコントラスト、顔の変形、衣装変更、背景変更は避けてください。
+
+顔を変えない、横顔を変えない、鼻を変えない、口を変えない、顎を変えない、髪型を変えない、花飾りを変えない、服を変えない、背景全体を変えない、暗くしない、ホラーにしない、強すぎる発光にしない、魔法陣を追加しない、羽を大きくしすぎない、蝶を主役にしすぎない、白飛びさせない、彩度を上げすぎない
+```
+
 <a id="illustration-characters"></a>
-## 🎨 Illustration and characters
+## • Illustration and characters
 
 > Picture books, character sheets, storyboards, meme grids and toy designs. · 17 cases
 
 <a id="illustration-characters-01"></a>
-### 58. Gouache picture book: a cloud-sea glider workshop
+### 59. Gouache picture book: a cloud-sea glider workshop
 
 by [@ByteDance Seed](https://seed.bytedance.com/en/seedream5_5) · 3:4 · **[▶ Run on APIKO](https://apiko.app/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-01#illustration-characters-01)** · [Original post](https://seed.bytedance.com/en/seedream5_5)
 
@@ -1191,7 +1246,7 @@ A fantasy picture-book illustration with delicate gouache textures, set in a clo
 ```
 
 <a id="illustration-characters-02"></a>
-### 59. "Berry Club" blueberry character board
+### 60. "Berry Club" blueberry character board
 
 by [@ByteDance Seed](https://seed.bytedance.com/en/seedream5_5) · 3:4 · **[▶ Run on APIKO](https://apiko.app/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-02#illustration-characters-02)** · [Original post](https://seed.bytedance.com/en/seedream5_5)
 
@@ -1204,7 +1259,7 @@ Design a vertical blueberry collectible-character board with sky-blue and cream 
 ```
 
 <a id="illustration-characters-03"></a>
-### 60. Paper-quilling dancer with a rainbow umbrella
+### 61. Paper-quilling dancer with a rainbow umbrella
 
 by [@yourPlugAI](https://x.com/yourPlugAI) · 2:3 · **[▶ Run on APIKO](https://apiko.app/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-03#illustration-characters-03)** · [Original post](https://x.com/yourPlugAI/status/2120176960999403776)
 
@@ -1221,7 +1276,7 @@ The background is a solid matte dark charcoal grey cardstock, featuring subtle o
 ```
 
 <a id="illustration-characters-04"></a>
-### 61. Turnaround sheet of a young physician in hanfu
+### 62. Turnaround sheet of a young physician in hanfu
 
 by [@oran_ge](https://x.com/oran_ge) · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-04#illustration-characters-04)** · [Original post](https://x.com/oran_ge/status/2120037929615503812)
 
@@ -1234,7 +1289,7 @@ by [@oran_ge](https://x.com/oran_ge) · 16:9 · **[▶ Run on APIKO](https://api
 ```
 
 <a id="illustration-characters-05"></a>
-### 62. Anime character card with a color palette
+### 63. Anime character card with a color palette
 
 by [@oran_ge](https://x.com/oran_ge) · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-05#illustration-characters-05)** · [Original post](https://x.com/oran_ge/status/2120037929615503812)
 
@@ -1247,7 +1302,7 @@ by [@oran_ge](https://x.com/oran_ge) · 16:9 · **[▶ Run on APIKO](https://api
 ```
 
 <a id="illustration-characters-06"></a>
-### 63. Six-panel storyboard with shot sizes
+### 64. Six-panel storyboard with shot sizes
 
 by [@oran_ge](https://x.com/oran_ge) · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-06#illustration-characters-06)** · [Original post](https://x.com/oran_ge/status/2120037929615503812)
 
@@ -1260,7 +1315,7 @@ by [@oran_ge](https://x.com/oran_ge) · 16:9 · **[▶ Run on APIKO](https://api
 ```
 
 <a id="illustration-characters-07"></a>
-### 64. Village at dusk, outside and inside, in one diptych
+### 65. Village at dusk, outside and inside, in one diptych
 
 by [@oran_ge](https://x.com/oran_ge) · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-07#illustration-characters-07)** · [Original post](https://x.com/oran_ge/status/2120037929615503812)
 
@@ -1273,7 +1328,7 @@ by [@oran_ge](https://x.com/oran_ge) · 16:9 · **[▶ Run on APIKO](https://api
 ```
 
 <a id="illustration-characters-08"></a>
-### 65. 3×3 meme sheet of a whale-tail girl
+### 66. 3×3 meme sheet of a whale-tail girl
 
 by [@oran_ge](https://x.com/oran_ge) · 1:1 · **[▶ Run on APIKO](https://apiko.app/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-08#illustration-characters-08)** · [Original post](https://x.com/oran_ge/status/2120037929615503812)
 
@@ -1286,7 +1341,7 @@ by [@oran_ge](https://x.com/oran_ge) · 1:1 · **[▶ Run on APIKO](https://apik
 ```
 
 <a id="illustration-characters-09"></a>
-### 66. Felt plush figure of a whale-tail girl
+### 67. Felt plush figure of a whale-tail girl
 
 by [@oran_ge](https://x.com/oran_ge) · 1:1 · **[▶ Run on APIKO](https://apiko.app/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-09#illustration-characters-09)** · [Original post](https://x.com/oran_ge/status/2120037929615503812)
 
@@ -1299,7 +1354,7 @@ by [@oran_ge](https://x.com/oran_ge) · 1:1 · **[▶ Run on APIKO](https://apik
 ```
 
 <a id="illustration-characters-10"></a>
-### 67. Stylized 3D character sheet of a veteran knight on a stone throne
+### 68. Stylized 3D character sheet of a veteran knight on a stone throne
 
 by [@ojigombadavid](https://x.com/ojigombadavid) · 3:4 · **[▶ Run on APIKO](https://apiko.app/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-10#illustration-characters-10)** · [Original post](https://x.com/ojigombadavid/status/2124813493144821979)
 
@@ -1331,7 +1386,7 @@ Sheet graphics: in the top-left corner, four vertical rounded pill-shaped color 
 ```
 
 <a id="illustration-characters-11"></a>
-### 68. Rainbow alien and gummy creatures in a candy landscape
+### 69. Rainbow alien and gummy creatures in a candy landscape
 
 by [@JasonHeatony7](https://x.com/JasonHeatony7) · 9:16 · **[▶ Run on APIKO](https://apiko.app/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-11#illustration-characters-11)** · [Original post](https://x.com/JasonHeatony7/status/2123508270409150550)
 
@@ -1344,7 +1399,7 @@ A vibrant, high-detail digital illustration featuring a cute, rainbow-colored al
 ```
 
 <a id="illustration-characters-12"></a>
-### 69. Stop-motion style barn owl in a moonlit autumn forest with a gothic castle
+### 70. Stop-motion style barn owl in a moonlit autumn forest with a gothic castle
 
 by [@heathergreen](https://x.com/heathergreen) · 3:2 · **[▶ Run on APIKO](https://apiko.app/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-12#illustration-characters-12)** · [Original post](https://x.com/heathergreen/status/2124488074713260248)
 
@@ -1357,7 +1412,7 @@ A detailed, high-fantasy digital stop-motion style illustration featuring a maje
 ```
 
 <a id="illustration-characters-13"></a>
-### 70. Capybara in a striped scarf boating through a glowing mushroom cave
+### 71. Capybara in a striped scarf boating through a glowing mushroom cave
 
 by [@heathergreen](https://x.com/heathergreen) · 3:2 · **[▶ Run on APIKO](https://apiko.app/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-13#illustration-characters-13)** · [Original post](https://x.com/heathergreen/status/2125575233457226095)
 
@@ -1370,7 +1425,7 @@ A whimsical, high-detail fantasy illustration featuring a cute, anthropomorphic 
 ```
 
 <a id="illustration-characters-14"></a>
-### 71. Mixed-media folk-art owl and owlet with glass-bead flowers at night
+### 72. Mixed-media folk-art owl and owlet with glass-bead flowers at night
 
 by [@heathergreen](https://x.com/heathergreen) · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-14#illustration-characters-14)** · [Original post](https://x.com/heathergreen/status/2123868989411778801)
 
@@ -1383,7 +1438,7 @@ A whimsical, mixed-media style illustration featuring a dark, magical forest sce
 ```
 
 <a id="illustration-characters-15"></a>
-### 72. Tiny reference character facing a horde of monsters in dark fog
+### 73. Tiny reference character facing a horde of monsters in dark fog
 
 by [@edizkan_](https://x.com/edizkan_) · 16:9 · **[▶ Run on APIKO](https://apiko.app/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-15#illustration-characters-15)** · [Original post](https://x.com/edizkan_/status/2123836801706246391)
 
@@ -1406,7 +1461,7 @@ Aspect ratio 16:9
 ```
 
 <a id="illustration-characters-16"></a>
-### 73. Festive jellyfish wearing glasses in dot-art caricature style
+### 74. Festive jellyfish wearing glasses in dot-art caricature style
 
 by [@Shinebynous](https://x.com/Shinebynous) · 1:1 · **[▶ Run on APIKO](https://apiko.app/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-16#illustration-characters-16)** · [Original post](https://x.com/Shinebynous/status/2123418518762717435)
 
@@ -1419,7 +1474,7 @@ Spectacles festive jellyfish dot-art caricature
 ```
 
 <a id="illustration-characters-17"></a>
-### 74. Gouache character design of a Mongolian archer girl drawing a horn bow
+### 75. Gouache character design of a Mongolian archer girl drawing a horn bow
 
 by [@MayorKingAI](https://x.com/MayorKingAI) · 2:3 · **[▶ Run on APIKO](https://apiko.app/seedream-5-5-prompts?utm_source=github&utm_medium=case&utm_campaign=awesome-seedream-5.5-prompts&utm_content=illustration-characters-17#illustration-characters-17)** · [Original post](https://x.com/MayorKingAI/status/2125204360309121239)
 
@@ -1484,6 +1539,8 @@ Send the prompt to POST /v1/images/generations with model "seedream-5.5" and you
 
 **More prompt collections**
 
+- [Awesome Kling 4.5 Prompts](https://github.com/tong0619453646-dev/awesome-kling-4.5-prompts)
+- [Awesome HappyWan Prompts](https://github.com/tong0619453646-dev/awesome-happywan-prompts)
 - [Awesome Seedance 2.5 Prompts](https://github.com/tong0619453646-dev/awesome-seedance-2.5-prompts)
 - [Awesome Seedance 2.0 Prompts](https://github.com/tong0619453646-dev/awesome-seedance-2.0-prompts)
 - [Awesome Kling 4.0 Prompts](https://github.com/tong0619453646-dev/awesome-kling-4.0-prompts)
